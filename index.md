@@ -1,22 +1,9 @@
-<header class="site-header">
-  <div class="topbar">
-    <div class="topbar-left">
-      <a class="brand" href="./">Erik Hogset</a>
-      <span class="brand-sub">Mechanical Engineering · Boston University</span>
-    </div>
+---
+layout: default
+title: Erik Hogset
+---
 
-    <nav class="topbar-right" aria-label="Main navigation">
-      <a class="toplink" href="projects.html">Projects</a>
-      <a class="toplink" href="coursework.html">Academic Focus</a>
-      <a class="toplink" href="about.html">About</a>
-      <a class="toplink" href="resume.pdf" target="_blank" rel="noopener">
-        Resume <span class="visually-hidden">(opens in a new tab)</span>
-      </a>
-    </nav>
-  </div>
-</header>
-
-<main class="home-page">
+<div class="home-page">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-left">
       <h1 id="hero-title">I’m Erik.</h1>
@@ -158,4 +145,4 @@
       </a>
     </article>
   </section>
-</main> 
+</div>
