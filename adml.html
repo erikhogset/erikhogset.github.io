@@ -2,246 +2,279 @@
 layout: default
 title: Compact Fishing Kit Prototype
 ---
- 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-L9ET9WREFZ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'G-L9ET9WREFZ');
-</script>
+<main class="project-wrapper fishing-page">
+  <nav class="proj-breadcrumb" aria-label="Breadcrumb">
+    <a href="projects.html">Projects</a>
+    <span class="dot" aria-hidden="true">/</span>
+    <span aria-current="page">Manufacturing and automation</span>
+  </nav>
 
-<div class="topbar">
-  <div class="topbar-left">
-    <a class="brand" href="./">Erik Hogset</a>
-    <span class="brand-sub">Mechanical Engineering • Boston University</span>
-  </div>
-  <div class="topbar-right">
-    <a class="toplink" href="projects.html">Projects</a>
-    <a class="toplink" href="coursework.html">Academic Focus</a>
-    <a class="toplink" href="about.html">About</a>
-    <a class="toplink" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-  </div>
-</div>
-
-<hr />
-
-<div class="project-wrapper fishing-page">
-  <div class="project-header">
-    <p class="proj-breadcrumb">
-      <a href="projects.html">Projects</a>
-      <span class="dot">•</span>
-      Manufacturing / Automation
-    </p>
-
+  <header class="project-header">
     <h1>Compact Fishing Kit Prototype</h1>
-
     <p class="project-subtitle">
-      Compact two-part product developed for ME345 Automation & Manufacturing Methods, combining CNC process planning,
-      product design, robotic handling, and automated manufacturing cell integration.
+      A portable two-part product and an automated manufacturing workflow
+      developed for ME345: Automation and Manufacturing Methods.
     </p>
 
-    <div class="project-meta">
-      <span class="pill">ME345</span>
-      <span class="pill">Automation & Manufacturing</span>
-      <span class="pill">CNC Machining</span>
-      <span class="pill">ADML</span>
-      <span class="pill">Product Design</span>
-    </div>
-  </div>
+    <ul class="project-meta" aria-label="Project topics">
+      <li class="pill">ME345</li>
+      <li class="pill">CNC machining</li>
+      <li class="pill">Automation</li>
+      <li class="pill">ADML</li>
+      <li class="pill">Product design</li>
+    </ul>
+  </header>
 
-  <section class="card">
-    <h2>System Overview</h2>
-
-<p class="muted">
-  The final workflow combined CAD design, CAM toolpaths, robot waypoints, intermediate inventory, and
-  <strong>Boston University Manufacturing Execution System (BUMES)</strong> control logic used to coordinate
-  machining operations, robotic handling, routing, and assembly throughout the ADML production sequence.
-</p>
-   
-    <p class="muted">
-      The final workflow combined CAD design, CAM toolpaths, robot waypoints, intermediate inventory, and
-      <strong>BUMES</strong> cell-level control logic to coordinate the full ADML production sequence.
-    </p>
-  </section>
-
-  <section class="card">
-    <h2>Final Product</h2>
-
-    <p class="muted">
-      The compact fishing kit is a portable two-part product consisting of a machined body and lid. It stores hooks,
-      sinkers, and fishing line in a compact form while remaining easy to open, close, and carry.
-    </p>
+  <section class="card fishing-section" aria-labelledby="product-title">
+    <header class="section-header">
+      <h2 id="product-title">The product</h2>
+      <p class="muted">
+        A compact, two-part fishing kit with a machined body and lid. The body
+        organizes hooks, sinkers, and fishing line in a portable form.
+      </p>
+    </header>
 
     <div class="fishing-hero-grid">
       <figure class="photo">
-        <img src="images/final-product-1.jpg" alt="Compact fishing kit closed">
-        <figcaption>Final assembled compact fishing kit with machined lid in place.</figcaption>
+        <img
+          src="images/final-product-1.jpg"
+          alt="Compact fishing kit assembled with the machined lid in place"
+          loading="lazy"
+        />
+        <figcaption>Completed kit with the lid in place.</figcaption>
       </figure>
 
       <figure class="photo">
-        <img src="images/final-product-2.jpg" alt="Compact fishing kit open">
-        <figcaption>Opened product showing hook storage, sinker storage, and compact line organization.</figcaption>
+        <img
+          src="images/final-product-2.jpg"
+          alt="Open fishing kit showing its internal storage features"
+          loading="lazy"
+        />
+        <figcaption>
+          Open kit showing storage for hooks, sinkers, and fishing line.
+        </figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="card">
-    <h2>My Role</h2>
-
-<p class="muted">
-  This project was completed as part of a <strong>6-person team</strong>. I took a leading role in the manufacturing
-  and automation implementation of the project, working closely with my teammate Ranely on machining strategy,
-  automation integration, and system debugging.
-</p>
+  <section class="card fishing-section" aria-labelledby="role-title">
+    <header class="section-header">
+      <h2 id="role-title">My role</h2>
+      <p class="muted">
+        I worked on a six-person team and took a leading role in the
+        manufacturing and automation work, collaborating closely with my
+        teammate Ranely on machining strategy, cell integration, and debugging.
+      </p>
+    </header>
 
     <ul class="list">
-      <li>Developed CNC toolpaths and process plans for the body and lid components.</li>
-      <li>Helped define robot waypoints and supported robot programming within the ADML workflow.</li>
-      <li>Created final cell-level control logic coordinating machining, robot motion, routing, and assembly using BUMES.</li>
-      <li>Supported tolerance adjustments, hole sizing decisions, and manufacturability improvements.</li>
-      <li>Led later-stage integration, debugging, and testing to improve system reliability.</li>
+      <li>Developed CNC toolpaths and process plans for the body and lid.</li>
+      <li>Helped define robot waypoints and supported robot programming.</li>
+      <li>
+        Created cell-level BUMES control logic for machining, robot motion,
+        routing, and assembly.
+      </li>
+      <li>
+        Supported tolerance adjustments, hole sizing, and manufacturability
+        improvements.
+      </li>
+      <li>
+        Led later-stage integration, debugging, and testing to improve system
+        reliability.
+      </li>
     </ul>
   </section>
 
-  <section class="card">
-    <h2>Product Design</h2>
-
-    <p class="muted">
-      The design consists of a main body with storage features for hooks, sinkers, and fishing line, plus a machined lid
-      with an engraved fish graphic and alignment holes for assembly. Because the part had to move through an automated
-      cell, design decisions also had to account for machining accessibility, tolerances, and downstream handling.
-    </p>
+  <section class="card fishing-section" aria-labelledby="design-title">
+    <header class="section-header">
+      <h2 id="design-title">Product design</h2>
+      <p class="muted">
+        The body contains features for organizing hooks, sinkers, and fishing
+        line. The machined lid has an engraved fish graphic and alignment holes
+        for assembly. Since the parts moved through an automated cell, the
+        design also had to account for machining access, tolerances, and
+        handling.
+      </p>
+    </header>
 
     <div class="fishing-cad-grid">
       <figure class="photo">
-        <img src="images/ADML-cad3.png" alt="Main body CAD of compact fishing kit">
-        <figcaption>Main body CAD showing the hook holder, sinker holder, line holder, and assist tab features.</figcaption>
+        <img
+          src="images/ADML-cad3.png"
+          alt="CAD model of the fishing kit body and its storage features"
+          loading="lazy"
+        />
+        <figcaption>
+          Body CAD showing the hook, sinker, line, and assist-tab features.
+        </figcaption>
       </figure>
 
       <figure class="photo">
-        <img src="images/ADML-cad1.png" alt="Front side CAD of fishing kit lid">
-        <figcaption>Lid front CAD showing the engraved fish design on the exterior face.</figcaption>
+        <img
+          src="images/ADML-cad1.png"
+          alt="Front view of the fishing kit lid CAD with its engraved fish graphic"
+          loading="lazy"
+        />
+        <figcaption>Lid front with the engraved fish graphic.</figcaption>
       </figure>
 
       <figure class="photo">
-        <img src="images/ADML-cad2.png" alt="Back side CAD of fishing kit lid">
-        <figcaption>Lid back CAD showing reverse-side geometry and assembly hole pattern.</figcaption>
+        <img
+          src="images/ADML-cad2.png"
+          alt="Back view of the fishing kit lid CAD showing its assembly holes"
+          loading="lazy"
+        />
+        <figcaption>Lid back showing the assembly hole pattern.</figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="card">
-    <h2>Manufacturing Strategy</h2>
-
-    <p class="muted">
-      The body and lid were planned as separate machining workflows. The body required pocketing, contouring, and
-      chamfering operations, while the lid required hole machining, chamfering, and front-side engraving.
-    </p>
+  <section class="card fishing-section" aria-labelledby="manufacturing-title">
+    <header class="section-header">
+      <h2 id="manufacturing-title">Manufacturing strategy</h2>
+      <p class="muted">
+        The body and lid used separate machining workflows. The body required
+        pocketing, contouring, and chamfering. The lid required hole machining,
+        chamfering, and engraving on its front face.
+      </p>
+    </header>
 
     <div class="fishing-manufacturing-grid">
       <figure class="photo strategy-figure">
-        <img src="images/body-strategy.png" alt="Body manufacturing strategy" class="strategy-img">
-        <figcaption>Body manufacturing strategy showing major machining operations and sequencing.</figcaption>
+        <img
+          src="images/body-strategy.png"
+          alt="Manufacturing strategy for machining the fishing kit body"
+          class="strategy-img"
+          loading="lazy"
+        />
+        <figcaption>
+          Body machining operations and their sequence.
+        </figcaption>
       </figure>
 
       <figure class="photo strategy-figure">
-        <img src="images/lid-strategy.png" alt="Lid manufacturing strategy" class="strategy-img">
-        <figcaption>Lid manufacturing strategy showing back-side hole operations and front-side engraving.</figcaption>
+        <img
+          src="images/lid-strategy.png"
+          alt="Manufacturing strategy for machining the fishing kit lid"
+          class="strategy-img"
+          loading="lazy"
+        />
+        <figcaption>
+          Lid machining plan, including backside holes and front-side engraving.
+        </figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="card">
-    <h2>ADML Routing Plan</h2>
-
-    <p class="muted">
-      The routing plan coordinated machining, robotic handling, pallet transport, intermediate inventory, and final
-      assembly. The product had to function not only as a physical object, but also as a part moving through a
-      multi-step automated manufacturing environment.
-    </p>
+  <section class="card fishing-section" aria-labelledby="routing-title">
+    <header class="section-header">
+      <h2 id="routing-title">ADML routing plan</h2>
+      <p class="muted">
+        The routing plan coordinated machining, robotic handling, pallet
+        transport, intermediate inventory, and final assembly. The kit had to
+        work as both a product and a part moving through a multi-step
+        manufacturing cell.
+      </p>
+    </header>
 
     <figure class="photo routing-figure">
-      <img src="images/ADML-layout.svg"
-           alt="ADML routing and manufacturing system layout"
-           class="routing-img">
+      <img
+        src="images/ADML-layout.svg"
+        alt="ADML layout showing the routing plan for machining, robotic handling, pallet transport, and assembly"
+        class="routing-img"
+        loading="lazy"
+      />
       <figcaption>
-        ADML system layout and routing plan used to coordinate machining, robotic handling, pallet transport, and assembly.
+        Cell layout and routing plan for the manufacturing sequence.
       </figcaption>
     </figure>
   </section>
 
-  <section class="card">
-    <h2>ADML Manufacturing & Assembly</h2>
+  <section class="card fishing-section" aria-labelledby="workflow-title">
+    <header class="section-header">
+      <h2 id="workflow-title">Manufacturing and assembly workflow</h2>
+      <p class="muted">
+        The final workflow brought CNC machining, collaborative robot handling,
+        pallet transport, and assembly into one production sequence. This
+        required the machining plans, robot motions, routing, and BUMES control
+        logic to work together.
+      </p>
+    </header>
 
-    <p class="muted">
-      The final workflow integrated CNC machining, collaborative robot handling, pallet transport, and automated assembly
-      into a coordinated production sequence. This required aligning machining paths, robot motions, routing logic, and
-      BUMES control logic so the product could move through the cell reliably.
-    </p>
-
-    <div class="video-frame">
+    <figure class="video-frame">
       <iframe
         src="https://www.youtube.com/embed/Jm7UW1R1tGo"
-        title="ADML Manufacturing and Assembly"
-        frameborder="0"
+        title="Video of the ADML fishing kit manufacturing and assembly workflow"
+        loading="lazy"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        allowfullscreen>
-      </iframe>
-    </div>
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+      <figcaption class="visually-hidden">
+        Video showing the fishing kit manufacturing and assembly workflow at ADML.
+      </figcaption>
+    </figure>
   </section>
 
-  <section class="card">
-    <h2>Engineering Challenges</h2>
+  <section class="card fishing-section" aria-labelledby="challenges-title">
+    <header class="section-header">
+      <h2 id="challenges-title">Engineering challenges</h2>
+    </header>
 
     <div class="notes-grid">
-      <div class="notes-card">
-        <h3 class="notes-title">Manufacturing & Tolerancing</h3>
+      <article class="notes-card">
+        <h3 class="notes-title">Manufacturing and tolerancing</h3>
         <p class="muted">
-          Feature sizing, hole geometry, and tolerances had to work for both machining and later handling/assembly.
-          Design decisions had to support real production constraints rather than only part appearance in CAD.
+          Feature sizes, hole geometry, and tolerances had to work for both
+          machining and downstream handling and assembly. Design decisions had
+          to account for production constraints as well as the part’s function.
         </p>
-      </div>
+      </article>
 
-      <div class="notes-card">
-        <h3 class="notes-title">Automation & Integration</h3>
+      <article class="notes-card">
+        <h3 class="notes-title">Automation and integration</h3>
         <p class="muted">
-          Machining plans, robot waypoints, routing logic, and cell-level control software had to work together as one
-          coordinated manufacturing cell rather than as isolated operations.
+          Machining plans, robot waypoints, routing, and cell-level control
+          logic had to operate as one coordinated system rather than as
+          independent steps.
         </p>
-      </div>
+      </article>
     </div>
   </section>
 
-  <section class="card">
-    <h2>Outcome & Takeaways</h2>
-
-    <p class="muted">
-      The project resulted in a completed compact fishing kit prototype and a full automated manufacturing strategy for
-      producing it within the ADML environment. It strengthened my experience in CNC process planning, manufacturable
-      product design, tolerancing, robot integration, automation logic development, and system-level manufacturing planning.
-    </p>
+  <section class="card fishing-section" aria-labelledby="outcome-title">
+    <header class="section-header">
+      <h2 id="outcome-title">Outcome and takeaways</h2>
+      <p class="muted">
+        The project produced a compact fishing kit prototype and an automated
+        manufacturing strategy for producing it in the ADML environment. It
+        gave me experience connecting product design to CNC process planning,
+        tolerancing, robot integration, control logic, and system-level
+        manufacturing.
+      </p>
+    </header>
 
     <div class="notes-grid">
-      <div class="notes-card">
-        <h3 class="notes-title">Design for Manufacturing</h3>
+      <article class="notes-card">
+        <h3 class="notes-title">Design for manufacturing</h3>
         <p class="muted">
-          The project reinforced how part geometry must align with tooling, fixturing, tolerances, and assembly requirements.
+          Part geometry needs to account for tooling, fixturing, tolerances,
+          handling, and assembly from the start.
         </p>
-      </div>
+      </article>
 
-      <div class="notes-card">
-        <h3 class="notes-title">Automation Planning</h3>
+      <article class="notes-card">
+        <h3 class="notes-title">Automation planning</h3>
         <p class="muted">
-          The work connected product design to CAM, routing logic, robot coordination, and automated assembly sequencing.
+          Product design connects directly to CAM, routing logic, robot
+          coordination, and assembly sequencing.
         </p>
-      </div>
+      </article>
     </div>
   </section>
 
-  <div class="project-footer">
-    <a class="btn btn-ghost" href="projects.html">← Back to Projects</a>
-  </div>
-</div>
+  <nav class="project-footer" aria-label="Project navigation">
+    <a class="btn btn-ghost" href="projects.html">Back to projects</a>
+  </nav>
+</main>
