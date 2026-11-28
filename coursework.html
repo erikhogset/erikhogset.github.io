@@ -2,126 +2,133 @@
 layout: default
 ---
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-L9ET9WREFZ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-L9ET9WREFZ');
-</script>
-
-<!-- TOPBAR -->
-<div class="topbar">
-  <div class="topbar-left">
-    <a class="brand" href="./">Erik Hogset</a>
-    <span class="brand-sub">Mechanical Engineering • Boston University</span>
-  </div>
-  <div class="topbar-right">
-    <a class="toplink" href="projects.html">Projects</a>
-    <a class="toplink" href="coursework.html">Academic Focus</a>
-    <a class="toplink" href="about.html">About</a>
-    <a class="toplink" href="resume.pdf">Resume</a>
-  </div>
-</div>
-<hr />
-<div class="coursework-wrapper">
-
-  <h1>Academic Focus</h1>
-  <p class="coursework-intro">
-    A selection of core engineering, manufacturing, and energy systems courses that define my technical foundation from Boston University.
-  </p>
+<main class="coursework-wrapper">
+  <header class="coursework-header">
+    <h1>Academic Focus</h1>
+    <p class="coursework-intro">
+      Selected courses that shaped my technical foundation in mechanical
+      engineering, manufacturing, and energy systems at Boston University.
+    </p>
+  </header>
 
   <div class="coursework-grid">
+    <section class="course-block" aria-labelledby="mechanical-title">
+      <h2 id="mechanical-title">Mechanical and Structural Engineering</h2>
 
-  <div class="course-block">
-  <h3>Mechanical & Structural Engineering</h3>
+      <ul class="course-list">
+        <li>Engineering Mechanics I and II</li>
+        <li>Mechanics of Materials</li>
+        <li>Materials Science</li>
+      </ul>
 
-  <ul>
-    <li>Engineering Mechanics I & II</li>
-    <li>Mechanics of Materials</li>
-    <li>Materials Science  </li>
-  </ul>
+      <p class="course-desc">
+        Solid mechanics, stress and strain, beam bending, rigid-body dynamics,
+        and material properties used in mechanical design and analysis.
+      </p>
 
-  <p class="course-desc">
-    Solid mechanics, stress–strain behavior, beam bending, rigid body dynamics, and
-    material properties used in mechanical design and analysis.
-  </p>
-    
-<p class="applied-label">Applied in project:</p>
-<div class="applied">
-<a href="road-sign-system.html">Reactive Road Sign System</a>
-</div>
-    </div>
+      <nav class="applied-projects" aria-label="Related project">
+        <h3 class="applied-label">Applied in</h3>
+        <ul class="applied">
+          <li>
+            <a href="road-sign-system.html">Reactive Road Sign System</a>
+          </li>
+        </ul>
+      </nav>
+    </section>
 
-<div class="course-block">
-  <h3>Thermal & Energy Systems</h3>
+    <section class="course-block" aria-labelledby="thermal-title">
+      <h2 id="thermal-title">Thermal and Energy Systems</h2>
 
-  <ul>
-    <li>Energy & Thermodynamics</li>
-    <li>Fluid Mechanics</li>
-    <li>Heat Transfer  </li>
-    <li>Introduction to Clean Energy</li>
-  </ul>
+      <ul class="course-list">
+        <li>Energy and Thermodynamics</li>
+        <li>Fluid Mechanics</li>
+        <li>Heat Transfer</li>
+        <li>Introduction to Clean Energy</li>
+      </ul>
 
-  <p class="course-desc">
-    Energy balances, fluid flow, heat transfer, and renewable energy systems including
-    wind power and grid integration.
-  </p>
-</div>
+      <p class="course-desc">
+        Energy balances, fluid flow, heat transfer, and renewable energy
+        systems, including wind power and grid integration.
+      </p>
+    </section>
 
+    <section class="course-block" aria-labelledby="manufacturing-title">
+      <h2 id="manufacturing-title">Manufacturing and Design</h2>
 
-    <div class="course-block">
-      <h3>Manufacturing & Design</h3>
-      <ul>
-        <li>Automation & Manufacturing Methods</li>
+      <ul class="course-list">
+        <li>Automation and Manufacturing Methods</li>
         <li>Additive Manufacturing</li>
         <li>Manufacturing Processes</li>
-        <li>Senior Design I & II  </li>
+        <li>Senior Design I and II</li>
       </ul>
-      <p>
-        CNC machining, robotics and automation, additive manufacturing, CAD-driven design, and full product development.
-      </p>
-<p class="applied-label">Applied in projects:</p>
-<div class="applied">
-<a href="adml.html">Compact Fishing Kit (Manufacturing Cell)</a>
-<a href="additive.html">Additive Manufacturing Projects</a>
-    </div>
-          </div>
 
-    <div class="course-block">
-      <h3>Controls, Electronics & Data</h3>
-      <ul>
+      <p class="course-desc">
+        CNC machining, robotics and automation, additive manufacturing,
+        CAD-driven design, and product development.
+      </p>
+
+      <nav class="applied-projects" aria-label="Related projects">
+        <h3 class="applied-label">Applied in</h3>
+        <ul class="applied">
+          <li>
+            <a href="adml.html">Compact Fishing Kit</a>
+          </li>
+          <li>
+            <a href="additive.html">Additive Manufacturing Projects</a>
+          </li>
+        </ul>
+      </nav>
+    </section>
+
+    <section class="course-block" aria-labelledby="controls-title">
+      <h2 id="controls-title">Controls, Electronics, and Data</h2>
+
+      <ul class="course-list">
         <li>Electromechanical Design</li>
         <li>Engineering Circuits</li>
-        <li>Instrumentation  </li>
+        <li>Instrumentation</li>
       </ul>
-      <p>
-        Sensors, circuits, electromechanical systems, engineering computation, and data-driven analysis for experimental and design work.
-      </p>
-<p class="applied-label">Applied in projects:</p>
-<div class="applied">
-<a href="ouija.html">Interactive Ouija Board</a>
-<a href="lamp.html">Motion Activated Desk Lamp</a>
-    </div>
-          </div>
 
-    <div class="course-block">
-      <h3>Sustainability, Policy & Systems</h3>
-      <ul>
+      <p class="course-desc">
+        Sensors, circuits, electromechanical systems, engineering computation,
+        and data analysis for experimental and design work.
+      </p>
+
+      <nav class="applied-projects" aria-label="Related projects">
+        <h3 class="applied-label">Applied in</h3>
+        <ul class="applied">
+          <li>
+            <a href="ouija.html">Automated Electromechanical Ouija Board</a>
+          </li>
+          <li>
+            <a href="lamp.html">Smart Desk Lamp</a>
+          </li>
+        </ul>
+      </nav>
+    </section>
+
+    <section class="course-block" aria-labelledby="sustainability-title">
+      <h2 id="sustainability-title">Sustainability, Policy, and Systems</h2>
+
+      <ul class="course-list">
         <li>Environmental Engineering</li>
-        <li>Climate Change & Development Policy</li>
-        <li>Green Manufacturing  </li>
+        <li>Climate Change and Development Policy</li>
+        <li>Green Manufacturing</li>
       </ul>
-      <p>
-        Engineering-driven sustainability, environmental systems, and the intersection of technology, manufacturing, and climate policy.
-      </p>
-<p class="applied-label">Applied in project:</p>
-<div class="applied">
-<a href="blender.html">Sustainable Blender Redesign</a>
-    </div>
-    </div>
 
+      <p class="course-desc">
+        Engineering approaches to sustainability, environmental systems, and
+        the intersection of technology, manufacturing, and climate policy.
+      </p>
+
+      <nav class="applied-projects" aria-label="Related project">
+        <h3 class="applied-label">Applied in</h3>
+        <ul class="applied">
+          <li>
+            <a href="blender.html">Sustainable Blender Redesign</a>
+          </li>
+        </ul>
+      </nav>
+    </section>
   </div>
-</div>
+</main>
