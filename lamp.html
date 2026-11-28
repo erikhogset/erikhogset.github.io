@@ -2,325 +2,361 @@
 layout: default
 ---
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-L9ET9WREFZ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-L9ET9WREFZ');
-</script>
-
-<!-- TOPBAR -->
-<div class="topbar">
-  <div class="topbar-left">
-    <a class="brand" href="./">Erik Hogset</a>
-    <span class="brand-sub">Mechanical Engineering • Boston University</span>
-  </div>
-
-  <div class="topbar-right">
-    <a class="toplink" href="projects.html">Projects</a>
-    <a class="toplink" href="coursework.html">Academic Focus</a>
-    <a class="toplink" href="about.html">About</a>
-    <a class="toplink" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-  </div>
-</div>
-
-<hr />
-
-<div class="project-wrapper lamp-page">
-
-  <p class="proj-breadcrumb">
+<main class="project-wrapper lamp-page">
+  <nav class="proj-breadcrumb" aria-label="Breadcrumb">
     <a href="projects.html">Projects</a>
-    <span class="dot">•</span>
-    Product Design / Sensing
-  </p>
+    <span class="dot" aria-hidden="true">/</span>
+    <span aria-current="page">Product design and sensing</span>
+  </nav>
 
-  <div class="project-header">
+  <header class="project-header">
     <h1>Smart Desk Lamp</h1>
     <p class="project-subtitle">
-      A smart lighting prototype designed to improve accessibility and user comfort through
-      sensor-based interaction, adaptive brightness control, and time-based blue-light reduction.
+      A desk lamp prototype combining gesture input, automatic brightness
+      control, time-based lighting behavior, and a manually adjustable head.
     </p>
 
-    <div class="project-meta">
-      <span class="pill">EK210</span>
-      <span class="pill">Product Design</span>
-      <span class="pill">Sensors</span>
-      <span class="pill">Microcontrollers</span>
-      <span class="pill">Prototyping</span>
-    </div>
-  </div>
+    <ul class="project-meta" aria-label="Project topics">
+      <li class="pill">EK210</li>
+      <li class="pill">Product design</li>
+      <li class="pill">Sensors</li>
+      <li class="pill">Microcontrollers</li>
+      <li class="pill">Prototyping</li>
+    </ul>
+  </header>
 
-  <!-- HERO -->
-  <div class="card lamp-hero-card">
-    <h2>Prototype Demonstration</h2>
+  <section class="card lamp-hero-card" aria-labelledby="demo-title">
+    <header class="section-header">
+      <h2 id="demo-title">Prototype demonstration</h2>
+    </header>
 
     <div class="lamp-hero-layout">
-      <div class="lamp-video-frame">
+      <figure class="lamp-video-frame">
         <video controls playsinline preload="metadata">
-          <source src="images/lamp.mp4" type="video/mp4">
-          Your browser does not support the video tag.
+          <source src="images/lamp.mp4" type="video/mp4" />
+          Your browser does not support the video.
         </video>
-      </div>
+        <figcaption class="visually-hidden">
+          Demonstration of the smart desk lamp prototype.
+        </figcaption>
+      </figure>
 
       <div class="lamp-hero-text">
         <p class="muted">
-          This project explored how a desk lamp could become more accessible and responsive by combining
-          <strong>mechanical product design</strong> with <strong>sensing and control logic</strong>.
+          This project explored how a desk lamp could respond to user input and
+          changing room conditions by combining mechanical product design with
+          sensing and control logic.
         </p>
 
         <ul class="list lamp-feature-list">
-          <li><strong>Gesture input:</strong> an ultrasonic sensor detects a hand wave to cycle between operating modes.</li>
-          <li><strong>Five operating modes:</strong> dim, normal, bright, automatic brightness, and off.</li>
-          <li><strong>Adaptive lighting:</strong> an ambient light sensor adjusts output automatically in changing room conditions.</li>
-          <li><strong>Blue-light reduction:</strong> a real-time clock changes lighting behavior over the course of the day.</li>
-          <li><strong>Mechanical adjustability:</strong> the lamp head can be repositioned manually with low effort.</li>
+          <li>
+            <strong>Gesture input:</strong> an ultrasonic sensor detects a hand
+            wave to cycle through operating modes.
+          </li>
+          <li>
+            <strong>Five modes:</strong> dim, normal, bright, automatic
+            brightness, and off.
+          </li>
+          <li>
+            <strong>Adaptive lighting:</strong> an ambient light sensor adjusts
+            output to changing room conditions.
+          </li>
+          <li>
+            <strong>Time-based behavior:</strong> a real-time clock changes the
+            lighting behavior later in the day to reduce blue-light output.
+          </li>
+          <li>
+            <strong>Manual adjustment:</strong> the lamp head can be
+            repositioned with low effort and holds its position.
+          </li>
         </ul>
-
-        <p class="muted lamp-hero-note">
-          The final prototype demonstrates a complete physical system rather than only an electronics proof of concept.
-        </p>
       </div>
     </div>
-  </div>
+  </section>
 
-  <!-- PROBLEM -->
-  <div class="card">
-    <h2>Problem</h2>
-    <p class="muted">
-      Standard desk lamps often rely on small manual switches and fixed brightness settings, which can make
-      them less convenient for users with limited dexterity and less responsive to changing lighting conditions.
-      They also do little to account for visual comfort throughout the day.
-    </p>
-    <p class="muted">
-      This project was developed to explore a more user-centered lighting system that could respond to
-      gesture input, room brightness, and time of day while still functioning as a stable and adjustable
-      physical product.
-    </p>
-  </div>
+  <section class="card lamp-section" aria-labelledby="problem-title">
+    <header class="section-header">
+      <h2 id="problem-title">Design challenge</h2>
+      <p class="muted">
+        Small switches and fixed brightness settings can be inconvenient for
+        some users and do not respond to changing room light. The project
+        explored a desk lamp with gesture-based mode changes, automatic
+        brightness adjustment, and time-based lighting behavior, while
+        maintaining a stable, adjustable physical design.
+      </p>
+    </header>
 
-  <!-- GOALS -->
-  <div class="card">
-    <h2>Design Goals</h2>
     <div class="grid-2">
-      <div>
-        <h3 class="h3">User Experience Goals</h3>
+      <article>
+        <h3 class="h3">User experience goals</h3>
         <ul class="list">
-          <li>Reduce reliance on small manual controls</li>
-          <li>Allow simple mode changes through gesture input</li>
-          <li>Improve accessibility for users with limited dexterity</li>
-          <li>Provide lighting modes suitable for different desk tasks</li>
+          <li>Reduce reliance on small manual controls.</li>
+          <li>Allow mode changes through a simple hand gesture.</li>
+          <li>Offer lighting modes for different desk tasks.</li>
+          <li>Respond to ambient light and time of day.</li>
         </ul>
-      </div>
+      </article>
 
-      <div>
-        <h3 class="h3">Engineering Goals</h3>
+      <article>
+        <h3 class="h3">Engineering goals</h3>
         <ul class="list">
-          <li>Integrate sensing, control, and mechanical adjustment into one system</li>
-          <li>Create a stable lamp base and adjustable upper assembly</li>
-          <li>Use sensor feedback to automatically adapt brightness</li>
-          <li>Incorporate time-based control logic to reduce blue-light output later in the day</li>
+          <li>Integrate sensing, control, and mechanical adjustment.</li>
+          <li>Create a stable base and adjustable upper assembly.</li>
+          <li>Adapt lamp output using sensor feedback.</li>
+          <li>Package the electronics within a functional lamp form.</li>
         </ul>
-      </div>
+      </article>
     </div>
-  </div>
+  </section>
 
-  <!-- MY ROLE -->
-  <div class="card">
-    <h2>My Role</h2>
-    <p class="muted">
-      My primary contribution was the <strong>mechanical and product design</strong> of the lamp system,
-      while also supporting broader integration of the sensing and electronics into the final prototype.
-      I was responsible for developing the CAD architecture, refining the adjustable head mechanism,
-      and helping ensure the physical design could accommodate the overall control system.
-    </p>
+  <section class="card lamp-section" aria-labelledby="role-title">
+    <header class="section-header">
+      <h2 id="role-title">My role</h2>
+      <p class="muted">
+        My primary contribution was the mechanical and product design. I
+        developed the CAD architecture, refined the adjustable head mechanism,
+        and supported integration of the sensing hardware and electronics into
+        the prototype.
+      </p>
+    </header>
 
     <ul class="list">
-      <li>Designed the full mechanical assembly in CAD, including the base, vertical support structure, and adjustable lamp head.</li>
-      <li>Iterated through multiple hinge concepts to balance smooth motion with stable positioning of the lamp head.</li>
-      <li>Selected and implemented a <strong>lock-washer friction hinge</strong> that keeps the head in place while still requiring low force to reposition.</li>
-      <li>Contributed to overall system integration by helping package the sensing hardware, electronics, and mechanical components into a coherent product layout.</li>
-      <li>Supported prototype refinement by evaluating usability, adjustability, and how the physical design worked with the sensing features.</li>
+      <li>
+        Designed the base, vertical support, and adjustable lamp head in CAD.
+      </li>
+      <li>
+        Iterated on hinge concepts to balance smooth movement with stable
+        positioning.
+      </li>
+      <li>
+        Selected a lock-washer friction hinge to hold the head while allowing
+        low-force adjustment.
+      </li>
+      <li>
+        Helped package the sensing hardware, electronics, and mechanical
+        components into the product layout.
+      </li>
+      <li>
+        Refined the prototype based on adjustability, usability, and system
+        integration needs.
+      </li>
     </ul>
-  </div>
+  </section>
 
-  <!-- SYSTEM DESIGN -->
-  <div class="card">
-    <h2>System Design</h2>
+  <section class="card lamp-section" aria-labelledby="system-title">
+    <header class="section-header">
+      <h2 id="system-title">System design</h2>
+    </header>
 
     <div class="grid-2">
-      <div>
-        <h3 class="h3">Interaction & Control</h3>
+      <article>
+        <h3 class="h3">Interaction and control</h3>
         <ul class="list">
-          <li>Ultrasonic sensor detects a hand wave to change operating mode.</li>
-          <li>Ambient light sensor supports automatic brightness adjustment.</li>
-          <li>Real-time clock enables time-based blue-light reduction behavior.</li>
-          <li>Microcontroller coordinates sensor input and lamp output logic.</li>
-          <li>The final prototype required close integration between the control features and the physical lamp architecture.</li>
+          <li>An ultrasonic sensor detects a hand wave to change modes.</li>
+          <li>An ambient light sensor supports automatic brightness adjustment.</li>
+          <li>A real-time clock enables time-based lighting behavior.</li>
+          <li>A microcontroller coordinates sensor input and lamp output.</li>
         </ul>
-      </div>
+      </article>
 
-      <div>
-        <h3 class="h3">Mechanical Product Design</h3>
+      <article>
+        <h3 class="h3">Mechanical design</h3>
         <ul class="list">
-          <li>Stable base supports the electronics and lower housing.</li>
-          <li>Vertical support structure connects the base to the adjustable head.</li>
-          <li>An iterated hinge design allows manual repositioning while maintaining head stability.</li>
-          <li>The final form factor was designed to house hardware while maintaining a clean and functional desk-lamp profile.</li>
+          <li>The base houses and supports the electronics.</li>
+          <li>A vertical support connects the base to the adjustable head.</li>
+          <li>An iterated hinge holds the head in position during use.</li>
+          <li>
+            The layout accommodates hardware while retaining a desk-lamp form.
+          </li>
         </ul>
-      </div>
+      </article>
     </div>
-  </div>
+  </section>
 
-  <!-- FINAL PRODUCT -->
-  <div class="card">
-    <h2>Final Prototype</h2>
-    <p class="muted">
-      The final prototype integrated the physical lamp structure, adjustable head, sensing hardware,
-      and control electronics into a single functional assembly.
-    </p>
+  <section class="card lamp-section" aria-labelledby="prototype-title">
+    <header class="section-header">
+      <h2 id="prototype-title">Prototype development</h2>
+      <p class="muted">
+        Earlier iterations helped evaluate the interaction concept, lighting
+        behavior, and physical adjustability before the final integrated
+        prototype was completed.
+      </p>
+    </header>
+
+    <div class="photo-grid">
+      <figure class="photo">
+        <img
+          src="images/lamp_proto.png"
+          alt="Early smart lamp prototype"
+          loading="lazy"
+        />
+        <figcaption>
+          Early iteration used to explore the concept, interaction, and layout.
+        </figcaption>
+      </figure>
+
+      <figure class="tech-figure">
+        <img
+          src="images/lamp_sensor_test.png"
+          alt="Graph from lamp light intensity testing at different distances from the LED"
+          class="tech-img"
+          loading="lazy"
+        />
+        <figcaption>
+          Light intensity testing at different distances from the LED.
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="card lamp-section" aria-labelledby="final-title">
+    <header class="section-header">
+      <h2 id="final-title">Final prototype</h2>
+      <p class="muted">
+        The final prototype brought together the lamp structure, adjustable
+        head, sensing hardware, and control electronics.
+      </p>
+    </header>
 
     <div class="photo-grid one-row">
       <figure class="tech-figure">
-        <img src="images/lamp_design.jpeg" alt="Final smart lamp prototype" class="tech-img">
-        <figcaption>Final assembled smart lamp prototype showing the completed housing, base, and adjustable head.</figcaption>
+        <img
+          src="images/lamp_design.jpeg"
+          alt="Assembled smart desk lamp prototype"
+          class="tech-img"
+          loading="lazy"
+        />
+        <figcaption>
+          Assembled prototype showing the base, housing, and adjustable head.
+        </figcaption>
       </figure>
 
       <figure class="tech-figure">
-        <img src="images/lamp_design_2.png" alt="Final lamp CAD assembly" class="tech-img">
-        <figcaption>CAD assembly of the final lamp design showing the integrated product layout.</figcaption>
+        <img
+          src="images/lamp_design_2.png"
+          alt="CAD assembly of the smart desk lamp"
+          class="tech-img"
+          loading="lazy"
+        />
+        <figcaption>CAD assembly showing the integrated product layout.</figcaption>
       </figure>
     </div>
-  </div>
+  </section>
 
-  <!-- ENGINEERING CHALLENGES -->
-  <div class="card">
-    <h2>Engineering Challenges</h2>
-    <div class="grid-2">
-      <div>
-        <h3 class="h3">Physical Integration</h3>
-        <ul class="list">
-          <li>Packaging sensors and control hardware into a compact desk-lamp form.</li>
-          <li>Balancing a stable base with an adjustable upper assembly.</li>
-          <li>Maintaining a design that felt like a usable product rather than a bench-top prototype.</li>
-        </ul>
-      </div>
-
-      <div>
-        <h3 class="h3">Mechanism & Usability</h3>
-        <ul class="list">
-          <li>Developing a head adjustment mechanism that felt smooth but still held position reliably.</li>
-          <li>Balancing low repositioning force with sufficient holding friction.</li>
-          <li>Ensuring the sensing features improved usability without overwhelming the physical product design.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-
-  <!-- PROTOTYPE DEVELOPMENT -->
-  <div class="card">
-    <h2>Prototype Development</h2>
-    <p class="muted">
-      Earlier iterations were used to validate the concept, test the interaction style, and evaluate
-      both lighting behavior and physical adjustability before the final integrated design was completed.
-    </p>
+  <section class="card lamp-section" aria-labelledby="cad-title">
+    <header class="section-header">
+      <h2 id="cad-title">CAD and mechanical design</h2>
+      <p class="muted">
+        CAD development focused on the overall assembly, internal hardware
+        packaging, and adjustable head. Hinge iteration was a key part of
+        balancing stable positioning with low-effort adjustment.
+      </p>
+    </header>
 
     <div class="photo-grid">
       <figure class="photo">
-        <img src="images/lamp_proto.png" alt="Earlier lamp prototype">
-        <figcaption>Early prototype iteration used to test the overall concept, interaction style, and physical layout.</figcaption>
+        <img
+          src="images/lamp_cad_2.png"
+          alt="Overall lamp CAD drawing showing the assembled geometry and dimensions"
+          loading="lazy"
+        />
+        <figcaption>Overall assembly and key dimensions.</figcaption>
       </figure>
 
-      <figure class="tech-figure">
-        <img src="images/lamp_sensor_test.png" alt="Lamp light intensity test graph" class="tech-img">
-        <figcaption>Light intensity testing used to evaluate lamp output as a function of distance from the LED source.</figcaption>
+      <figure class="photo">
+        <img
+          src="images/lamp_cad_4.png"
+          alt="Lamp head CAD drawing showing the shade, LED, heat sink, and lens"
+          loading="lazy"
+        />
+        <figcaption>Lamp head assembly and lighting components.</figcaption>
+      </figure>
+
+      <figure class="photo">
+        <img
+          src="images/lamp_cad_3.png"
+          alt="Lamp base CAD drawing showing the motion sensor and electronics"
+          loading="lazy"
+        />
+        <figcaption>Base layout and electronics packaging.</figcaption>
+      </figure>
+
+      <figure class="photo">
+        <img
+          src="images/lamp_cad_1.png"
+          alt="CAD drawing of the lamp support members, hinge, and adjustable head"
+          loading="lazy"
+        />
+        <figcaption>Support structure and adjustable head connection.</figcaption>
       </figure>
     </div>
-  </div>
+  </section>
 
-  <!-- CAD -->
-  <div class="card">
-    <h2>CAD & Mechanical Design</h2>
-    <p class="muted">
-      CAD development focused on turning the concept into a physically coherent product, with attention
-      given to overall assembly layout, internal hardware packaging, and the adjustable head mechanism.
-      A major part of the design process was iterating on the hinge connection to achieve both stable positioning
-      and low-effort user adjustment.
-    </p>
-
-    <div class="photo-grid">
-      <figure class="photo">
-        <img src="images/lamp_cad_2.png" alt="Overall lamp CAD drawing">
-        <figcaption>Overall CAD drawing showing the lamp form, key dimensions, and assembled geometry.</figcaption>
-      </figure>
-
-      <figure class="photo">
-        <img src="images/lamp_cad_4.png" alt="Lamp head CAD drawing">
-        <figcaption>Lamp head assembly showing the shade, LED, heat sink, and lens configuration.</figcaption>
-      </figure>
-
-      <figure class="photo">
-        <img src="images/lamp_cad_3.png" alt="Lamp base CAD drawing">
-        <figcaption>Base assembly showing packaging of the motion sensor, electronics, and lower housing.</figcaption>
-      </figure>
-
-      <figure class="photo">
-        <img src="images/lamp_cad_1.png" alt="Lamp hinge and upper assembly CAD drawing">
-        <figcaption>Upper assembly showing the support members, hinge geometry, and adjustable head connection developed through hinge iteration.</figcaption>
-      </figure>
-    </div>
-  </div>
-
-  <!-- OUTCOME -->
-  <div class="card">
-    <h2>Outcome</h2>
-    <p class="muted">
-      This project resulted in a working smart lamp prototype that combined mechanical design, embedded sensing,
-      and user-focused functionality in a single system. It also served as one of my earliest full product design
-      projects, helping build my interest in physical prototyping, sensor integration, and user-centered engineering.
-    </p>
-    <p class="muted">
-      The project strengthened my experience in CAD development, mechanism iteration, product integration,
-      and designing hardware that had to function both as a physical object and as an interactive device.
-    </p>
-  </div>
-
-  <!-- TECHNICAL SUMMARY -->
-  <div class="card">
-    <h2>Technical Summary</h2>
+  <section class="card lamp-section" aria-labelledby="challenges-title">
+    <header class="section-header">
+      <h2 id="challenges-title">Engineering challenges</h2>
+    </header>
 
     <div class="grid-2">
-      <div>
+      <article>
+        <h3 class="h3">Physical integration</h3>
+        <ul class="list">
+          <li>Package sensors and control hardware within the lamp.</li>
+          <li>Balance a stable base with an adjustable upper assembly.</li>
+          <li>Make the prototype function as a usable desk product.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3 class="h3">Mechanism and usability</h3>
+        <ul class="list">
+          <li>Develop a head joint that moves smoothly and holds position.</li>
+          <li>Balance adjustment force with sufficient holding friction.</li>
+          <li>Integrate sensing features without complicating the product.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="card lamp-section" aria-labelledby="outcome-title">
+    <header class="section-header">
+      <h2 id="outcome-title">Outcome and takeaways</h2>
+      <p class="muted">
+        The project produced a smart lamp prototype combining a mechanical
+        structure, adjustable head, sensors, and control electronics. As an
+        early full product design project, it helped me build experience in
+        CAD development, mechanism iteration, physical prototyping, and
+        integrating hardware around user needs.
+      </p>
+    </header>
+
+    <div class="grid-2">
+      <article>
         <h3 class="h3">Hardware</h3>
         <ul class="list">
-          <li>Ultrasonic motion sensor</li>
+          <li>Ultrasonic sensor</li>
           <li>Ambient light sensor</li>
           <li>Real-time clock</li>
           <li>Microcontroller-based control system</li>
           <li>LED lighting output</li>
           <li>Adjustable mechanical lamp head</li>
         </ul>
-      </div>
+      </article>
 
-      <div>
-        <h3 class="h3">Key Skills Demonstrated</h3>
+      <article>
+        <h3 class="h3">Skills demonstrated</h3>
         <ul class="list">
-          <li>Product design</li>
-          <li>Mechanical layout and CAD</li>
+          <li>Product design and CAD</li>
           <li>Mechanism iteration</li>
           <li>System integration</li>
           <li>Prototype development</li>
           <li>Human-centered design</li>
         </ul>
-      </div>
+      </article>
     </div>
-  </div>
+  </section>
 
-  <!-- FOOTER -->
-  <div class="project-footer">
-    <a class="btn btn-ghost" href="projects.html">← Back to Projects</a>
-  </div>
-
-</div>
+  <nav class="project-footer" aria-label="Project navigation">
+    <a class="btn btn-ghost" href="projects.html">Back to projects</a>
+  </nav>
+</main>
