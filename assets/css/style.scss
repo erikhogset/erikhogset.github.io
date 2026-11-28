@@ -13,6 +13,8 @@
   --color-surface: #fff;
   --color-surface-muted: #f7f7f8;
   --color-text: #171717;
+  --color-heading: #303944;
+  --color-nav: #59636f;
   --color-muted: #5f6368;
   --color-border: #e2e5e9;
   --color-accent: #a8211b;
@@ -81,6 +83,29 @@ a:hover {
   color: var(--color-accent-hover);
 }
 
+/* The Cayman theme sets link and heading styles on .main-content. Match its
+   selector weight here so these site styles remain consistent on every page. */
+.main-content a,
+.main-content a:visited,
+.main-content a:hover,
+.main-content a:active,
+.site-header a,
+.site-header a:visited,
+.site-header a:hover,
+.site-header a:active,
+.site-footer a,
+.site-footer a:visited,
+.site-footer a:hover,
+.site-footer a:active {
+  text-decoration: none;
+}
+
+.main-content a:hover,
+.site-header a:hover,
+.site-footer a:hover {
+  color: var(--color-accent-hover);
+}
+
 a:focus-visible,
 button:focus-visible,
 video:focus-visible,
@@ -120,6 +145,31 @@ h3 {
 h4 {
   margin-bottom: var(--space-2);
   font-size: 1rem;
+}
+
+.main-content h1,
+.main-content h2,
+.main-content h3,
+.main-content h4 {
+  color: var(--color-heading);
+  font-weight: 750;
+}
+
+.main-content h1 {
+  font-size: clamp(2.35rem, 4.5vw, 3.35rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.main-content h2 {
+  font-size: clamp(1.65rem, 2.8vw, 2.15rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.main-content h3 {
+  font-size: clamp(1.12rem, 1.7vw, 1.3rem);
+  font-weight: 750;
 }
 
 p {
@@ -251,7 +301,7 @@ address {
   align-items: center;
   padding: 0.45rem 0.65rem;
   border-radius: var(--radius-small);
-  color: var(--color-text);
+  color: var(--color-nav);
   font-size: 0.95rem;
   font-weight: 650;
   text-decoration: none;
@@ -259,7 +309,7 @@ address {
 
 .toplink:hover {
   background: var(--color-accent-soft);
-  color: var(--color-accent-hover);
+  color: var(--color-accent-hover) !important;
 }
 
 /* =========================================================
@@ -518,7 +568,9 @@ address {
 }
 
 .featured > h2 {
-  margin-bottom: var(--space-4);
+  margin-bottom: var(--space-5);
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--color-border);
 }
 
 .feat-item {
@@ -567,6 +619,12 @@ address {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: transform 220ms ease, opacity 180ms ease;
+}
+
+.feat-image:hover img,
+.feat-image:focus-visible img {
+  transform: scale(1.045);
 }
 
 .feat-image.is-cad img {
