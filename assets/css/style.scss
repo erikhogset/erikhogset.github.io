@@ -291,6 +291,11 @@ address {
   color: var(--color-text);
 }
 
+.topbar-left:hover .brand,
+.topbar-left:focus-visible .brand {
+  color: var(--color-accent);
+}
+
 .brand {
   width: fit-content;
   color: #343d48;
