@@ -451,6 +451,11 @@ address {
   color: #fff;
 }
 
+.main-content .btn-primary:hover,
+.main-content .btn-primary:focus-visible {
+  color: #fff;
+}
+
 .btn-ghost {
   border-color: var(--color-border);
   background: var(--color-surface);
@@ -460,6 +465,11 @@ address {
 .btn-ghost:hover {
   border-color: #b8bdc4;
   background: var(--color-surface-muted);
+  color: var(--color-text);
+}
+
+.main-content .btn-ghost:hover,
+.main-content .btn-ghost:focus-visible {
   color: var(--color-text);
 }
 
