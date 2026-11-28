@@ -3,291 +3,305 @@ layout: default
 title: Sustainable Blender Redesign
 ---
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-L9ET9WREFZ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-L9ET9WREFZ');
-</script>
-
-<div class="topbar">
-  <div class="topbar-left">
-    <a class="brand" href="./">Erik Hogset</a>
-    <span class="brand-sub">Mechanical Engineering • Boston University</span>
-  </div>
-
-  <div class="topbar-right">
-    <a class="toplink" href="projects.html">Projects</a>
-    <a class="toplink" href="coursework.html">Academic Focus</a>
-    <a class="toplink" href="about.html">About</a>
-    <a class="toplink" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-  </div>
-</div>
-
-<hr />
-
-<div class="project-wrapper blender-page">
-
-  <p class="proj-breadcrumb">
+<main class="project-wrapper blender-page">
+  <nav class="proj-breadcrumb" aria-label="Breadcrumb">
     <a href="projects.html">Projects</a>
-    <span class="dot">•</span>
-    Sustainable Product Engineering
-  </p>
+    <span class="dot" aria-hidden="true">/</span>
+    <span aria-current="page">Sustainable product engineering</span>
+  </nav>
 
-  <div class="project-header">
+  <header class="project-header">
     <h1>Sustainable Blender Redesign</h1>
-
     <p class="project-subtitle">
-      Eco-audit and redesign of a countertop blender, focused on reducing lifetime energy use,
-      carbon emissions, and material impact while preserving product performance.
+      An eco-audit and redesign study of a countertop blender, targeting
+      lifetime energy use, carbon emissions, materials, and packaging.
     </p>
 
-    <div class="project-meta">
-      <span class="pill">ME535</span>
-      <span class="pill">Eco-Audit</span>
-      <span class="pill">Product Redesign</span>
-      <span class="pill">Sustainable Manufacturing</span>
-      <span class="pill">Lifecycle Analysis</span>
-    </div>
-  </div>
+    <ul class="project-meta" aria-label="Project topics">
+      <li class="pill">ME535</li>
+      <li class="pill">Eco-audit</li>
+      <li class="pill">Product redesign</li>
+      <li class="pill">Lifecycle analysis</li>
+    </ul>
+  </header>
 
-  <section class="card">
-    <h2>Project Overview</h2>
+  <section class="card blender-section" aria-labelledby="overview-title">
+    <header class="section-header">
+      <h2 id="overview-title">Project overview</h2>
+      <p class="muted">
+        I evaluated an Oster Classic Series 8-Speed Blender and developed a
+        redesign intended to reduce its estimated lifecycle impact while
+        maintaining the same mechanical output.
+      </p>
+    </header>
 
     <p class="muted">
-      This project evaluated the lifecycle impact of an <strong>Oster Classic Series 8-Speed Blender</strong>
-      and proposed an engineering redesign to reduce energy use and carbon emissions. The functional unit
-      was defined as operating a 700 W blender for 5 minutes per day, 7 days per week, over a 15-year lifetime.
+      The functional unit assumed a 700 W blender operating for five minutes
+      per day, seven days per week, over a 15-year product life. Lifecycle
+      impacts and material comparisons were evaluated using ANSYS Granta
+      EduPack eco-audit tools.
     </p>
 
     <div class="notes-grid">
-      <div class="notes-card">
-        <h3 class="notes-title">Baseline Product</h3>
+      <article class="notes-card">
+        <h3 class="notes-title">Baseline product</h3>
         <ul class="list">
           <li>Oster Classic Series 8-Speed Blender</li>
           <li>700 W motor</li>
-          <li>Glass pitcher, plastic base, stainless steel blades</li>
-          <li>15-year assumed product life</li>
+          <li>Glass pitcher, plastic base, and stainless steel blades</li>
+          <li>Assumed 15-year product life</li>
         </ul>
-      </div>
+      </article>
 
-      <div class="notes-card">
-        <h3 class="notes-title">Primary Finding</h3>
+      <article class="notes-card">
+        <h3 class="notes-title">Main finding</h3>
         <p class="muted">
-          The use phase dominated the lifecycle impact, contributing approximately
-          <strong>92% of lifetime CO₂</strong> and <strong>93% of lifetime energy use</strong>.
+          The use phase accounted for approximately 93% of estimated lifetime
+          energy use and 92% of estimated lifetime CO₂ emissions. This made
+          operating efficiency the main redesign opportunity.
         </p>
-      </div>
+      </article>
     </div>
-
-  <p class="muted">
-  Lifecycle impacts and material comparisons were evaluated using
-  <strong>ANSYS Granta EduPack</strong> eco-audit tools.
-</p>
-
   </section>
 
-    
-  <section class="card blender-product-card">
-    <h2>Baseline Product and Functional Unit</h2>
-
-    <p class="muted">
-      The blender was treated as a common household product used for family-scale smoothie preparation.
-      Its major components include a borosilicate glass pitcher, stainless steel blades, plastic base housing,
-      copper/steel motor assembly, and silicone seals.
-    </p>
+  <section class="card blender-section" aria-labelledby="baseline-title">
+    <header class="section-header">
+      <h2 id="baseline-title">Baseline blender and eco-audit</h2>
+      <p class="muted">
+        The evaluated blender included a borosilicate glass pitcher, stainless
+        steel blades, a plastic base housing, a copper and steel motor assembly,
+        and silicone seals.
+      </p>
+    </header>
 
     <figure class="blender-product-figure">
-      <img src="images/blender_product.png" alt="Oster countertop blender used for eco-audit">
+      <img
+        src="images/blender_product.png"
+        alt="Oster countertop blender used as the baseline product in the eco-audit"
+        loading="lazy"
+      />
       <figcaption>
-        Baseline countertop blender used for lifecycle evaluation and redesign.
+        Baseline blender used for the lifecycle evaluation.
       </figcaption>
     </figure>
-  </section>
-
-  <section class="card">
-    <h2>Eco-Audit Findings</h2>
-
-    <p class="muted">
-      The eco-audit showed that material production, manufacturing, transportation, and disposal were small
-      compared with the energy consumed during product operation. This meant the most effective redesign
-      strategy was to reduce electrical losses during blending rather than only reducing material mass.
-    </p>
 
     <div class="notes-grid">
-      <div class="notes-card">
-        <h3 class="notes-title">Baseline Impact</h3>
+      <article class="notes-card">
+        <h3 class="notes-title">Estimated baseline impact</h3>
         <ul class="list">
-          <li><strong>Energy:</strong> approximately 4000 MJ over product life</li>
-          <li><strong>CO₂:</strong> approximately 187 kg CO₂-eq over product life</li>
-          <li><strong>Dominant phase:</strong> product use</li>
+          <li><strong>Lifetime energy:</strong> approximately 4,000 MJ</li>
+          <li><strong>Lifetime emissions:</strong> approximately 187 kg CO₂-eq</li>
+          <li><strong>Largest contributor:</strong> product use</li>
         </ul>
-      </div>
+      </article>
 
-      <div class="notes-card">
-        <h3 class="notes-title">Design Implication</h3>
+      <article class="notes-card">
+        <h3 class="notes-title">Redesign implication</h3>
         <p class="muted">
-          Because the use phase dominated, the redesign prioritized motor efficiency and blending efficiency
-          before secondary material and packaging improvements.
+          Since operation dominated the estimated impact, improving electrical
+          efficiency was the primary strategy. Material and packaging changes
+          were treated as secondary opportunities.
         </p>
-      </div>
+      </article>
     </div>
 
     <figure class="blender-figure blender-figure-wide">
-      <img src="images/blender_audit_results.png" alt="Eco-audit results showing use phase dominates energy and CO2 impact">
+      <img
+        src="images/blender_audit_results.png"
+        alt="Eco-audit chart comparing lifecycle energy and carbon impacts across product stages"
+        loading="lazy"
+      />
       <figcaption>
-        Eco-audit results showing that the use phase dominates both energy demand and climate impact.
+        Eco-audit results showing the use phase as the largest estimated
+        contributor to energy use and climate impact.
       </figcaption>
     </figure>
   </section>
 
-  <section class="card">
-    <h2>Redesign Strategy</h2>
-
-    <p class="muted">
-      The primary redesign replaced the existing brushed universal motor with a higher-efficiency
-      brushless DC motor. The proposed motor change reduced the electrical input required to deliver
-      the same mechanical output power. Secondary improvements included recycled ABS housing material,
-      lower-impact packaging inserts, and reduced cardboard packaging mass.
-    </p>
+  <section class="card blender-section" aria-labelledby="redesign-title">
+    <header class="section-header">
+      <h2 id="redesign-title">Redesign strategy</h2>
+      <p class="muted">
+        The main proposal replaced the baseline brushed universal motor with a
+        higher-efficiency brushless DC (BLDC) motor. Secondary proposals
+        targeted the base housing and product packaging.
+      </p>
+    </header>
 
     <div class="notes-grid">
-      <div class="notes-card">
-        <h3 class="notes-title">Primary Improvement</h3>
+      <article class="notes-card">
+        <h3 class="notes-title">Motor proposal</h3>
         <p class="muted">
-          Replace the universal motor with a higher-efficiency BLDC motor, increasing estimated motor
-          efficiency from roughly 60–70% to roughly 80–90%.
+          The analysis assumed motor efficiency would increase from roughly
+          60–70% for the universal motor to roughly 80–90% for the BLDC motor.
+          The comparison used 65% and 85%, respectively.
         </p>
-      </div>
+      </article>
 
-      <div class="notes-card">
-        <h3 class="notes-title">Secondary Improvements</h3>
+      <article class="notes-card">
+        <h3 class="notes-title">Material and packaging proposals</h3>
         <ul class="list">
-          <li>Use 75% recycled ABS for the base housing</li>
-          <li>Replace plastic foam inserts with bamboo-based packaging</li>
-          <li>Reduce cardboard packaging mass by 50%</li>
+          <li>Use 75% recycled ABS for the base housing.</li>
+          <li>Replace plastic foam inserts with bamboo-based inserts.</li>
+          <li>Reduce cardboard packaging mass by 50%.</li>
         </ul>
-      </div>
+      </article>
     </div>
 
     <figure class="blender-figure blender-figure-wide">
-      <img src="images/blender_motor_comparison.png" alt="Brushed motor and brushless DC motor comparison">
+      <img
+        src="images/blender_motor_comparison.png"
+        alt="Comparison of the baseline brushed motor and proposed brushless DC motor"
+        loading="lazy"
+      />
       <figcaption>
-        Motor redesign concept comparing the baseline universal motor with the proposed BLDC motor.
+        Baseline universal motor and proposed BLDC motor.
       </figcaption>
     </figure>
   </section>
 
-  <section class="card">
-    <h2>Energy and Carbon Reduction</h2>
-
-    <p class="muted">
-      The redesign assumed the baseline 700 W input motor operated at 65% efficiency, producing about
-      455 W of mechanical output power. With an 85% efficient BLDC motor, the same output power would
-      require about 535 W of electrical input, corresponding to an estimated 24% reduction in use-phase energy.
-    </p>
+  <section class="card blender-section" aria-labelledby="impact-title">
+    <header class="section-header">
+      <h2 id="impact-title">Estimated energy and carbon reduction</h2>
+      <p class="muted">
+        The motor comparison estimated the input needed to provide the same
+        mechanical output. At 65% efficiency, a 700 W input corresponds to
+        approximately 455 W of mechanical output. At 85% efficiency, delivering
+        that output would require approximately 535 W of input.
+      </p>
+    </header>
 
     <div class="notes-grid">
-      <div class="notes-card">
-        <h3 class="notes-title">Use-Phase Reduction</h3>
+      <article class="notes-card">
+        <h3 class="notes-title">Estimated use-phase change</h3>
         <ul class="list">
-          <li><strong>Energy:</strong> 3730 MJ → 2849.7 MJ</li>
+          <li><strong>Energy:</strong> 3,730 MJ → 2,849.7 MJ</li>
           <li><strong>Energy saved:</strong> 880.3 MJ</li>
           <li><strong>CO₂:</strong> 171 kg → 130.6 kg</li>
           <li><strong>CO₂ avoided:</strong> 40.4 kg</li>
         </ul>
-      </div>
+      </article>
 
-      <div class="notes-card">
-        <h3 class="notes-title">Total Estimated Reduction</h3>
+      <article class="notes-card">
+        <h3 class="notes-title">Estimated total change</h3>
         <p class="muted">
-          Including secondary material and packaging improvements, the redesign produced an estimated
-          <strong>42.29 kg CO₂</strong> and <strong>937.89 MJ</strong> lifetime reduction, or about
-          <strong>25.1%</strong> overall improvement.
+          Including the proposed material and packaging changes, the analysis
+          estimated a lifetime reduction of 937.89 MJ and 42.29 kg CO₂, or
+          approximately 25.1% overall.
         </p>
-      </div>
+      </article>
     </div>
 
     <figure class="blender-figure blender-figure-wide">
-      <img src="images/blender_reduction_calc.png" alt="Energy and CO2 reduction calculation for blender redesign">
+      <img
+        src="images/blender_reduction_calc.png"
+        alt="Calculation summary of estimated blender energy and carbon reductions"
+        loading="lazy"
+      />
       <figcaption>
-        Calculation summary for use-phase energy and carbon reduction from the motor redesign.
+        Calculated use-phase energy and carbon reduction from the motor
+        efficiency change.
       </figcaption>
     </figure>
   </section>
 
-  <section class="card">
-    <h2>Material and Packaging Improvements</h2>
-
-    <p class="muted">
-      Secondary redesign changes targeted lower-impact materials and reduced packaging mass. These changes
-      had a smaller effect than the motor redesign, but they improved material circularity and reduced
-      packaging-related embodied energy.
-    </p>
+  <section class="card blender-section" aria-labelledby="materials-title">
+    <header class="section-header">
+      <h2 id="materials-title">Material and packaging proposals</h2>
+      <p class="muted">
+        The secondary changes targeted recycled housing material and reduced
+        packaging impact. Their estimated contribution was smaller than the
+        motor-efficiency proposal.
+      </p>
+    </header>
 
     <figure class="blender-figure blender-figure-wide">
-      <img src="images/blender_secondary_improvements.png" alt="Secondary material and packaging improvements table">
+      <img
+        src="images/blender_secondary_improvements.png"
+        alt="Table summarizing proposed recycled ABS and packaging changes"
+        loading="lazy"
+      />
       <figcaption>
-        Secondary improvements from recycled ABS housing, bamboo packaging inserts, and reduced cardboard mass.
+        Proposed recycled ABS housing, bamboo-based packaging inserts, and
+        reduced cardboard mass.
       </figcaption>
     </figure>
   </section>
 
-  <section class="card">
-    <h2>Cost and Tradeoffs</h2>
+  <section class="card blender-section" aria-labelledby="cost-title">
+    <header class="section-header">
+      <h2 id="cost-title">Cost and tradeoffs</h2>
+      <p class="muted">
+        The redesign increased the estimated unit cost by approximately
+        <strong>$7.58</strong>, or <strong>10.8%</strong> compared with the
+        assumed $69.99 retail price. The motor replacement accounted for most
+        of the increase; the packaging changes slightly reduced material cost.
+      </p>
+    </header>
 
     <p class="muted">
-      The redesign increased estimated unit cost by approximately <strong>$7.58</strong>, or
-      <strong>10.8%</strong> relative to a $69.99 retail product. Most of the added cost came from the
-      BLDC motor replacement, while packaging changes slightly reduced material cost.
-    </p>
-
-    <p class="muted">
-      The main engineering tradeoff was balancing consumer affordability with lifetime energy savings.
-      Because the use phase dominated the eco-audit, the added motor cost was the most meaningful
-      sustainability intervention despite increasing the product’s upfront cost.
+      The main tradeoff was balancing upfront cost against estimated lifetime
+      energy savings. Because the use phase dominated the eco-audit, the motor
+      change was the primary sustainability intervention despite its added
+      cost.
     </p>
   </section>
 
-  <section class="card">
-    <h2>My Role</h2>
-
-    <p class="muted">
-      I focused on the redesign strategy and impact calculations, including the motor-efficiency improvement,
-      secondary material substitutions, estimated energy and CO₂ reductions, and cost tradeoff analysis.
-    </p>
+  <section class="card blender-section" aria-labelledby="role-title">
+    <header class="section-header">
+      <h2 id="role-title">My contribution</h2>
+      <p class="muted">
+        I focused on the redesign strategy and impact calculations, including
+        the motor-efficiency comparison, material substitutions, estimated
+        energy and CO₂ reductions, and cost tradeoff.
+      </p>
+    </header>
 
     <ul class="list">
-      <li>Identified use-phase energy consumption as the primary redesign target.</li>
-      <li>Evaluated BLDC motor replacement as the main performance-preserving efficiency improvement.</li>
-      <li>Estimated lifetime energy and CO₂ reductions from motor efficiency changes.</li>
-      <li>Compared secondary improvements using recycled ABS and lower-impact packaging materials.</li>
-      <li>Assessed cost increase relative to expected sustainability benefit.</li>
+      <li>Identified use-phase energy as the primary redesign target.</li>
+      <li>
+        Evaluated BLDC motor replacement as the main efficiency proposal.
+      </li>
+      <li>
+        Estimated lifetime energy and CO₂ changes from the motor-efficiency
+        assumptions.
+      </li>
+      <li>
+        Compared recycled ABS and lower-impact packaging proposals.
+      </li>
+      <li>
+        Assessed the proposed cost increase against the estimated impact
+        reduction.
+      </li>
     </ul>
   </section>
 
-  <section class="card">
-    <h2>Outcome</h2>
-
-    <p class="muted">
-      The final redesign reduced estimated lifetime energy use and CO₂ emissions by approximately
-      <strong>25%</strong> while increasing unit cost by approximately <strong>10.8%</strong>. The project
-      demonstrated how eco-audit results can guide engineering redesign decisions by identifying the
-      lifecycle stage where changes produce the greatest impact.
-    </p>
+  <section class="card blender-section" aria-labelledby="outcome-title">
+    <header class="section-header">
+      <h2 id="outcome-title">Outcome</h2>
+      <p class="muted">
+        Under the project’s assumptions, the redesign was estimated to reduce
+        lifetime energy use and CO₂ emissions by approximately 25%, with an
+        estimated unit cost increase of approximately 10.8%. The project showed
+        how an eco-audit can help focus redesign effort on the lifecycle stage
+        with the greatest estimated impact.
+      </p>
+    </header>
 
     <figure class="blender-figure blender-figure-wide">
-      <img src="images/blender_summary.png" alt="Summary of sustainable blender redesign outcomes">
+      <img
+        src="images/blender_summary.png"
+        alt="Summary of the blender redesign proposals, estimated impact reduction, and cost tradeoff"
+        loading="lazy"
+      />
       <figcaption>
-        Summary of the redesign strategy, estimated impact reduction, and cost tradeoff.
+        Summary of the proposed redesign, estimated impact reduction, and cost
+        tradeoff.
       </figcaption>
     </figure>
   </section>
 
-  <div class="project-footer">
-    <a class="btn btn-ghost" href="projects.html">← Back to Projects</a>
-  </div>
-
-</div>
+  <nav class="project-footer" aria-label="Project navigation">
+    <a class="btn btn-ghost" href="projects.html">Back to projects</a>
+  </nav>
+</main>
