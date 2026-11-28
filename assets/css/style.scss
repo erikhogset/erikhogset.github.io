@@ -12,8 +12,8 @@
   --color-page: #fff;
   --color-surface: #fff;
   --color-surface-muted: #f7f7f8;
-  --color-text: #171717;
-  --color-heading: #303944;
+  --color-text: #414a55;
+  --color-heading: #252e39;
   --color-nav: #59636f;
   --color-muted: #5f6368;
   --color-border: #e2e5e9;
@@ -60,7 +60,7 @@ body {
   color: var(--color-text);
   font-family: "Open Sans", "Segoe UI", sans-serif;
   font-size: 1rem;
-  line-height: 1.65;
+  line-height: 1.7;
 }
 
 img,
@@ -172,6 +172,14 @@ h4 {
   font-weight: 750;
 }
 
+.main-content h2.microlabel {
+  margin: var(--space-5) 0 var(--space-2);
+  color: var(--color-muted);
+  font-size: 1.05rem;
+  font-weight: 650;
+  letter-spacing: 0;
+}
+
 p {
   margin: 0 0 var(--space-4);
 }
@@ -245,8 +253,21 @@ address {
    ========================================================= */
 
 .site-header {
+  position: relative;
   width: min(100% - 2 * var(--page-gutter), var(--content-width));
   margin-inline: auto;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+}
+
+.site-header::after {
+  position: absolute;
+  right: 50%;
+  bottom: 0;
+  width: 100vw;
+  border-bottom: 1px solid var(--color-border);
+  content: "";
+  transform: translateX(50%);
 }
 
 .topbar {
@@ -272,14 +293,14 @@ address {
 
 .brand {
   width: fit-content;
-  color: var(--color-text);
+  color: #343d48;
   font-size: 1.1rem;
   font-weight: 800;
   text-decoration: none;
 }
 
 .brand:hover {
-  color: var(--color-text);
+  color: #343d48;
 }
 
 .brand-sub {
@@ -1891,7 +1912,26 @@ address {
 @media (max-width: 700px) {
   .main-content {
     width: min(100% - 2rem, var(--content-width));
-    padding-top: 1.25rem;
+    padding-top: 1rem;
+    font-size: 1.0625rem;
+    line-height: 1.78;
+  }
+
+  .main-content p {
+    max-width: 68ch;
+    margin-bottom: 1.15rem;
+  }
+
+  .main-content h1 {
+    font-size: clamp(2.2rem, 9vw, 3rem);
+  }
+
+  .main-content h2 {
+    font-size: clamp(1.5rem, 6vw, 1.9rem);
+  }
+
+  .main-content h2.microlabel {
+    font-size: 1.05rem;
   }
 
   .projects-grid,
