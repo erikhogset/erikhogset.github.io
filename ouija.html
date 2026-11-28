@@ -2,299 +2,282 @@
 layout: default
 ---
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-L9ET9WREFZ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+<main class="project-wrapper ouija-page">
+  <nav class="proj-breadcrumb" aria-label="Breadcrumb">
+    <a href="projects.html">Projects</a>
+    <span class="dot" aria-hidden="true">/</span>
+    <span aria-current="page">Electromechanical design</span>
+  </nav>
 
-  gtag('config', 'G-L9ET9WREFZ');
-</script>
+  <header class="project-header">
+    <h1>Automated Electromechanical Ouija Board</h1>
+    <p class="project-subtitle">
+      A mechatronic system that turns spoken prompts and AI-generated text
+      into physical motion across a laser-engraved board.
+    </p>
 
-<!-- TOPBAR -->
-<div class="topbar">
-  <div class="topbar-left">
-    <a class="brand" href="./">Erik Hogset</a>
-    <span class="brand-sub">Mechanical Engineering • Boston University</span>
-  </div>
+    <ul class="project-meta" aria-label="Project topics">
+      <li class="pill">ME360</li>
+      <li class="pill">Mechatronics</li>
+      <li class="pill">Motion control</li>
+      <li class="pill">Fabrication</li>
+      <li class="pill">AI integration</li>
+    </ul>
+  </header>
 
-  <div class="topbar-right">
-    <a class="toplink" href="projects.html">Projects</a>
-    <a class="toplink" href="coursework.html">Academic Focus</a>
-    <a class="toplink" href="about.html">About</a>
-    <a class="toplink" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-  </div>
-</div>
+  <section class="card media-card ouija-demo" aria-labelledby="demo-title">
+    <header class="section-header">
+      <h2 id="demo-title">System demonstration</h2>
+      <p class="muted">
+        The system captures a spoken prompt, generates a response, maps its
+        characters to board coordinates, and moves a planchette to spell it
+        using an X–Y gantry.
+      </p>
+    </header>
 
-<hr />
+    <figure class="video-frame">
+      <video
+        controls
+        playsinline
+        preload="metadata"
+        poster="images/ouija-cover.png"
+      >
+        <source src="images/ouija.mp4" type="video/mp4" />
+        Your browser does not support the video.
+      </video>
+      <figcaption class="visually-hidden">
+        Demonstration of the automated Ouija board system.
+      </figcaption>
+    </figure>
+  </section>
 
-<div class="project-wrapper">
+  <section class="card ouija-section" aria-labelledby="challenge-title">
+    <header class="section-header">
+      <h2 id="challenge-title">Design challenge</h2>
+      <p class="muted">
+        The goal was to create a physical interface that translates digital
+        responses into visible mechanical motion. Rather than displaying a
+        response on a screen, the system uses a motion platform to spell it
+        across a Ouija-style board.
+      </p>
+      <p class="muted">
+        This required integrating voice input, AI-generated text, coordinate
+        mapping, and motion control into one electromechanical system.
+      </p>
+    </header>
 
-<p class="proj-breadcrumb">
-  <a href="projects.html">Projects</a>
-  <span class="dot">•</span>
-  Electromechanical Design
-</p>
+    <div class="grid-2">
+      <article>
+        <h3 class="h3">System goals</h3>
+        <ul class="list">
+          <li>Convert spoken prompts into physical output.</li>
+          <li>Map text responses to board coordinates.</li>
+          <li>Move the planchette across the board.</li>
+          <li>Package electronics and motion hardware in an enclosure.</li>
+        </ul>
+      </article>
 
-<!-- HEADER -->
-<div class="project-header">
-  <h1>Automated Electromechanical Ouija Board</h1>
-  <p class="project-subtitle">
-    A mechatronic system that converts voice prompts and AI-generated text into physical motion across a laser-engraved board.
-  </p>
-
-  <div class="project-meta">
-    <span class="pill">ME360</span>
-    <span class="pill">Mechatronics</span>
-    <span class="pill">Motion Control</span>
-    <span class="pill">Fabrication</span>
-    <span class="pill">AI Integration</span>
-  </div>
-</div>
-
-
-<!-- DEMO -->
-<div class="card media-card">
-  <h2>Demo</h2>
-
-  <p class="muted">
-    The system captures a spoken prompt, generates a response, maps characters to board coordinates,
-    and moves a planchette to spell the response across the board using an X–Y gantry.
-  </p>
-
-  <div class="video-frame">
-    <video controls playsinline preload="metadata" poster="images/ouija-cover.png">
-      <source src="images/ouija.mp4" type="video/mp4">
-      Your browser does not support the video tag.
-    </video>
-  </div>
-</div>
-
-
-<!-- PROBLEM -->
-<div class="card">
-  <h2>Problem</h2>
-
-  <p class="muted">
-    The goal of this project was to create a physical interface that could translate digital responses into visible mechanical motion.
-    Instead of displaying text on a screen, the system uses a motion platform to physically spell responses across a Ouija-style board.
-  </p>
-
-  <p class="muted">
-    This required integrating voice input, AI text generation, coordinate mapping, and motion control into a single electromechanical system.
-  </p>
-</div>
-
-
-<!-- DESIGN GOALS -->
-<div class="card">
-  <h2>Design Goals</h2>
-
-  <div class="grid-2">
-    <div>
-      <h3 class="h3">System Goals</h3>
-      <ul class="list">
-        <li>Convert spoken prompts into physical output</li>
-        <li>Translate text responses into board coordinates</li>
-        <li>Maintain accurate planar motion across the board</li>
-        <li>Integrate electronics and motion hardware inside an enclosure</li>
-      </ul>
+      <article>
+        <h3 class="h3">Experience goals</h3>
+        <ul class="list">
+          <li>Create a theatrical and engaging interaction.</li>
+          <li>Preserve the recognizable format of a Ouija board.</li>
+          <li>Make the system feel like a finished prototype.</li>
+          <li>Make the planchette motion appear smooth and intentional.</li>
+        </ul>
+      </article>
     </div>
+  </section>
 
-    <div>
-      <h3 class="h3">User Experience Goals</h3>
-      <ul class="list">
-        <li>Create a theatrical and engaging interaction</li>
-        <li>Preserve the recognizable format of a Ouija board</li>
-        <li>Make the system visually polished rather than purely experimental</li>
-        <li>Ensure motion appears smooth and intentional</li>
-      </ul>
-    </div>
-  </div>
-</div>
+  <section class="card ouija-section" aria-labelledby="role-title">
+    <header class="section-header">
+      <h2 id="role-title">My role</h2>
+      <p class="muted">
+        I led the system design and development, including the mechanical
+        platform, control software, and overall integration. Teammates
+        contributed supporting components, including several 3D-printed
+        structural connectors for the gantry frame.
+      </p>
+    </header>
 
+    <ul class="list">
+      <li>Designed and implemented the motion-control software pipeline.</li>
+      <li>Developed logic to convert AI-generated text into motion paths.</li>
+      <li>Designed and fabricated the laser-cut board, enclosure, and planchette.</li>
+      <li>Built and integrated the X–Y gantry and motor-control hardware.</li>
+      <li>Calibrated and tested the system, then iterated on its reliability.</li>
+      <li>
+        Integrated 3D-printed structural connectors made by teammates into the
+        gantry frame.
+      </li>
+    </ul>
+  </section>
 
-<!-- MY ROLE -->
-<div class="card">
-  <h2>My Role</h2>
+  <section class="card ouija-section" aria-labelledby="mechanical-title">
+    <header class="section-header">
+      <h2 id="mechanical-title">Mechanical system</h2>
+      <p class="muted">
+        A belt-driven X–Y gantry translates digital commands into planar
+        motion. Stepper motors move the gantry along two perpendicular axes,
+        carrying the planchette across the board.
+      </p>
+    </header>
 
-  <p class="muted">
-    I led the design and development of the system, building the mechanical platform,
-    writing the control software, and iterating on the overall system behavior.
-    While teammates assisted with some supporting components, I was responsible for the
-    core architecture and integration of the project.
-  </p>
-
-  <ul class="list">
-    <li>Designed and implemented the complete motion-control software pipeline.</li>
-    <li>Developed the system logic for converting AI-generated text into motion paths.</li>
-    <li>Designed and fabricated the laser-cut board, enclosure, and planchette.</li>
-    <li>Built and integrated the X–Y gantry motion system and motor control hardware.</li>
-    <li>Iterated on system calibration, testing, and reliability.</li>
-    <li>Collaborated with teammates who produced several 3D-printed structural connectors used in the gantry frame.</li>
-  </ul>
-</div>
-
-
-<!-- BUILD PHOTOS -->
-<div class="card">
-  <h2>Build Photos</h2>
-
-  <div class="photo-grid">
-
-    <figure class="photo">
-      <img src="images/ouija_2.jpeg" alt="Ouija board hero shot">
-      <figcaption>Final laser-engraved board and planchette.</figcaption>
+    <figure class="video-frame">
+      <video controls playsinline preload="metadata">
+        <source src="images/ouija_open.mp4" type="video/mp4" />
+        Your browser does not support the video.
+      </video>
+      <figcaption class="visually-hidden">
+        View of the Ouija board enclosure and internal gantry.
+      </figcaption>
     </figure>
 
-    <figure class="photo">
-      <img src="images/ouija_5.jpeg" alt="Laser cutter cutting the board">
-      <figcaption>Laser engraving the board graphics using an Epilog Fusion Edge.</figcaption>
-    </figure>
+    <div class="photo-grid one-row">
+      <figure class="photo">
+        <img
+          src="images/ouija_open.jpeg"
+          alt="Open enclosure showing the internal gantry and electronics"
+          loading="lazy"
+        />
+        <figcaption>Internal gantry and electronics layout.</figcaption>
+      </figure>
 
-    <figure class="photo">
-      <img src="images/ouija_6.jpeg" alt="Wide shot of laser cutter setup">
-      <figcaption>Fabrication and assembly of system components.</figcaption>
-    </figure>
+      <figure class="photo">
+        <img
+          src="images/ouija_1.jpeg"
+          alt="Top view of the board and planchette"
+          loading="lazy"
+        />
+        <figcaption>Board layout and planchette.</figcaption>
+      </figure>
+    </div>
+  </section>
 
-    <figure class="photo">
-      <img src="images/ouija_3.jpeg" alt="Selfie in lab with laser cutter">
-      <figcaption>In-lab fabrication and iteration.</figcaption>
-    </figure>
+  <section class="card ouija-section" aria-labelledby="fabrication-title">
+    <header class="section-header">
+      <h2 id="fabrication-title">Fabrication and build</h2>
+      <p class="muted">
+        Laser cutting and engraving produced the board graphics and enclosure
+        panels. This process enabled precise board markings and quick
+        fabrication of enclosure components.
+      </p>
+    </header>
 
-  </div>
-</div>
+    <div class="photo-grid">
+      <figure class="photo">
+        <img
+          src="images/ouija_2.jpeg"
+          alt="Completed laser-engraved board and planchette"
+          loading="lazy"
+        />
+        <figcaption>Completed board and planchette.</figcaption>
+      </figure>
 
+      <figure class="photo">
+        <img
+          src="images/ouija_5.jpeg"
+          alt="Laser cutter engraving the board"
+          loading="lazy"
+        />
+        <figcaption>Engraving board graphics with an Epilog Fusion Edge.</figcaption>
+      </figure>
 
-<!-- MECHANICAL SYSTEM -->
-<div class="card media-card">
-  <h2>Mechanical System</h2>
+      <figure class="photo">
+        <img
+          src="images/ouija_6.jpeg"
+          alt="Wide view of the laser cutter setup"
+          loading="lazy"
+        />
+        <figcaption>Laser-cutting setup during fabrication.</figcaption>
+      </figure>
 
-  <p class="muted">
-    The motion platform uses a belt-driven X–Y gantry to translate digital commands into planar motion.
-    Stepper motors drive the gantry along orthogonal axes, allowing the planchette to move precisely
-    across the board.
-  </p>
-
-  <div class="media-frame">
-    <video controls playsinline preload="metadata">
-      <source src="images/ouija_open.mp4" type="video/mp4">
-    </video>
-  </div>
-
-  <div class="photo-grid one-row">
-
-    <figure class="photo">
-      <img src="images/ouija_open.jpeg" alt="Inside enclosure showing gantry">
-      <figcaption>Internal gantry system and electronics layout.</figcaption>
-    </figure>
-
-    <figure class="photo">
-      <img src="images/ouija_1.jpeg" alt="Top view of board and planchette">
-      <figcaption>Top view of the board and planchette scale.</figcaption>
-    </figure>
-
-  </div>
-</div>
-
-
-<!-- LASER CUT PROCESS -->
-<div class="card media-card">
-  <h2>Fabrication Process</h2>
-
-  <p class="muted">
-    The board graphics and enclosure panels were produced using laser cutting and engraving.
-    This allowed precise board markings and rapid iteration of enclosure components.
-  </p>
-
-  <div class="media-frame">
-    <video controls playsinline preload="metadata">
-      <source src="images/ouija_lasercut.mp4" type="video/mp4">
-    </video>
-  </div>
-</div>
-
-
-<!-- ENGINEERING CHALLENGES -->
-<div class="card">
-  <h2>Engineering Challenges</h2>
-
-  <div class="grid-2">
-
-    <div>
-      <h3 class="h3">Motion Control</h3>
-      <ul class="list">
-        <li>Translating text characters into board coordinates</li>
-        <li>Ensuring smooth motion between letters</li>
-        <li>Maintaining consistent motion speed and accuracy</li>
-      </ul>
+      <figure class="photo">
+        <img
+          src="images/ouija_3.jpeg"
+          alt="Erik in the lab beside the laser cutter"
+          loading="lazy"
+        />
+        <figcaption>Fabrication and iteration in the lab.</figcaption>
+      </figure>
     </div>
 
-    <div>
-      <h3 class="h3">System Integration</h3>
-      <ul class="list">
-        <li>Coordinating voice input, AI output, and motion control</li>
-        <li>Packaging electronics and mechanical components in a compact enclosure</li>
-        <li>Calibrating the board geometry to match coordinate mapping</li>
-      </ul>
+    <figure class="video-frame">
+      <video controls playsinline preload="metadata">
+        <source src="images/ouija_lasercut.mp4" type="video/mp4" />
+        Your browser does not support the video.
+      </video>
+      <figcaption class="visually-hidden">
+        Video of the laser-cutting process for the board.
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="card ouija-section" aria-labelledby="challenges-title">
+    <header class="section-header">
+      <h2 id="challenges-title">Engineering challenges</h2>
+    </header>
+
+    <div class="grid-2">
+      <article>
+        <h3 class="h3">Motion control</h3>
+        <ul class="list">
+          <li>Translate text characters into board coordinates.</li>
+          <li>Move smoothly between character positions.</li>
+          <li>Maintain consistent motion speed and positioning.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3 class="h3">System integration</h3>
+        <ul class="list">
+          <li>Coordinate voice input, AI output, and motion control.</li>
+          <li>Package electronics and mechanics inside the enclosure.</li>
+          <li>Calibrate the board geometry to the coordinate mapping.</li>
+        </ul>
+      </article>
     </div>
+  </section>
 
-  </div>
-</div>
+  <section class="card ouija-section" aria-labelledby="outcome-title">
+    <header class="section-header">
+      <h2 id="outcome-title">Outcome</h2>
+      <p class="muted">
+        The final system demonstrated an electromechanical interface that
+        converts digital responses into visible physical motion. It brought
+        motion control, fabrication, and software integration together in an
+        interactive prototype.
+      </p>
+      <p class="muted">
+        The project strengthened my experience with mechatronics, motion
+        systems, fabrication, and system-level engineering.
+      </p>
+    </header>
 
+    <div class="grid-2">
+      <article>
+        <h3 class="h3">Hardware</h3>
+        <ul class="list">
+          <li>X–Y belt-driven gantry</li>
+          <li>Stepper motors and motion controller</li>
+          <li>Laser-cut enclosure and board</li>
+          <li>Custom planchette</li>
+        </ul>
+      </article>
 
-<!-- OUTCOME -->
-<div class="card">
-  <h2>Outcome</h2>
-
-  <p class="muted">
-    The final system successfully demonstrated an electromechanical interface that converts
-    digital responses into visible physical motion. The project combined motion control,
-    fabrication, and software integration to create an interactive system that bridges
-    digital AI responses and physical mechanical output.
-  </p>
-
-  <p class="muted">
-    This project strengthened my experience in mechatronics, motion systems,
-    fabrication, and system-level engineering.
-  </p>
-</div>
-
-
-<!-- TECHNICAL SUMMARY -->
-<div class="card">
-  <h2>Technical Summary</h2>
-
-  <div class="grid-2">
-
-    <div>
-      <h3 class="h3">Hardware</h3>
-      <ul class="list">
-        <li>X–Y belt-driven gantry system</li>
-        <li>Stepper motors and motion controller</li>
-        <li>Laser-cut enclosure and board</li>
-        <li>Custom planchette</li>
-      </ul>
+      <article>
+        <h3 class="h3">Software workflow</h3>
+        <ol class="list">
+          <li>Capture a voice prompt.</li>
+          <li>Generate a text response.</li>
+          <li>Map characters to board coordinates.</li>
+          <li>Generate motion commands for the gantry.</li>
+        </ol>
+      </article>
     </div>
+  </section>
 
-    <div>
-      <h3 class="h3">Software</h3>
-      <ul class="list">
-        <li>Voice prompt → text processing</li>
-        <li>AI response generation</li>
-        <li>Character-to-coordinate mapping</li>
-        <li>Motion command generation</li>
-      </ul>
-    </div>
-
-  </div>
-</div>
-
-
-<!-- FOOTER -->
-<div class="project-footer">
-  <a class="btn btn-ghost" href="projects.html">← Back to Projects</a>
-</div>
-
-</div>
+  <nav class="project-footer" aria-label="Project navigation">
+    <a class="btn btn-ghost" href="projects.html">Back to projects</a>
+  </nav>
+</main>
