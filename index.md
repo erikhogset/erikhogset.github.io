@@ -1,137 +1,161 @@
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-L9ET9WREFZ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-L9ET9WREFZ');
-</script> 
-
-<!-- TOPBAR -->
-<div class="topbar">
-  <div class="topbar-left">
-    <a class="brand" href="./">Erik Hogset</a>
-    <span class="brand-sub">Mechanical Engineering • Boston University</span>
-  </div>
-
-  <div class="topbar-right">
-    <a class="toplink" href="projects.html">Projects</a>
-    <a class="toplink" href="coursework.html">Academic Focus</a>
-    <a class="toplink" href="about.html">About</a>
-    <a class="toplink" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-  </div>
-</div>
-
-<hr />
-
-<!-- HERO -->
-<div class="hero">
-  <div class="hero-left">
-    <h1>I’m Erik.</h1>
-
-    <div class="kicker">Manufacturing &amp; Automation • Mechanical Design • Clean Energy Systems</div>
-
-    <p class="sub">
-     I'm a mechanical engineer who designs and builds systems, with experience in electromechanical 
-     prototyping, automated manufacturing, and hands-on fabrication. I'm particularly interested in 
-     clean energy and sustainable engineering. 
-    </p>
-
-    <div class="microlabel">Quick skills</div>
-    <div class="tag-row">
-      <span class="tag">CNC + CAM</span>
-      <span class="tag">SolidWorks / Fusion</span>
-      <span class="tag">MATLAB / Python</span>
-      <span class="tag">Prototyping</span>
+<header class="site-header">
+  <div class="topbar">
+    <div class="topbar-left">
+      <a class="brand" href="./">Erik Hogset</a>
+      <span class="brand-sub">Mechanical Engineering · Boston University</span>
     </div>
 
-    <div class="cta-row">
-      <a class="btn btn-primary" href="projects.html">View Projects</a>
-      <a class="btn btn-ghost" href="coursework.html">Academic Focus</a>
-      <a class="btn btn-ghost" href="about.html">About</a>
-      <a class="btn btn-ghost" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-    </div>
-
-    <div class="contact-line">
-      <a href="mailto:erikrh@bu.edu">erikrh@bu.edu</a>
-      &nbsp;•&nbsp;
-      <a href="https://linkedin.com/in/erikhogset">LinkedIn</a>
-    </div>
+    <nav class="topbar-right" aria-label="Main navigation">
+      <a class="toplink" href="projects.html">Projects</a>
+      <a class="toplink" href="coursework.html">Academic Focus</a>
+      <a class="toplink" href="about.html">About</a>
+      <a class="toplink" href="resume.pdf" target="_blank" rel="noopener">
+        Resume <span class="visually-hidden">(opens in a new tab)</span>
+      </a>
+    </nav>
   </div>
+</header>
 
-  <div class="hero-right">
-    <img class="profile-pic" src="images/profile.jpg" alt="Erik Hogset profile photo" />
-  </div>
-</div>
+<main class="home-page">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-left">
+      <h1 id="hero-title">I’m Erik.</h1>
 
-<hr />
+      <p class="kicker">
+        Manufacturing and automation · Mechanical design · Clean energy systems
+      </p>
 
-<!-- FEATURED -->
-<div class="featured">
-  <h2>Featured</h2>
+      <p class="sub">
+        I’m a mechanical engineer who designs and builds systems. My experience
+        includes electromechanical prototyping, automated manufacturing, and
+        hands-on fabrication. I’m especially interested in clean energy and
+        sustainable engineering.
+      </p>
 
- <!-- 1) Road Sign -->
-<div class="feat-item feat-with-image">
-
-  <div class="feat-text">
-    <div class="feat-title">Reactive Road Sign System</div>
-
-    <div class="feat-desc">
-      In-progress senior design retrofit mechanism using controlled rotation and sacrificial
-      breakaway to reduce wind-induced signpost damage.
-    </div>
-
-    <a class="read-more" href="road-sign-system.html">
-      Read more →
-    </a>
-  </div>
-
-  <a class="feat-image is-cad is-medium" href="road-sign-system.html">
-
-    <img class="img-default"
-         src="images/roadsign_card_assembled.png"
-         alt="Reactive Road Sign System assembled CAD" />
-
-    <img class="img-hover"
-         src="images/roadsign_card_exploded.png"
-         alt="Reactive Road Sign System exploded CAD" />
-
-  </a>
-
-</div>
-
-  <!-- 2) EPIC -->
-  <div class="feat-item feat-with-image">
-    <div class="feat-text">
-      <div class="feat-title">Engineering Product Innovation Center (EPIC)</div>
-      <div class="feat-desc">
-        Laboratory Assistant supporting student and faculty engineering projects through CNC machining,
-        additive manufacturing (FFF &amp; SLA), CAD-to-CAM workflows, and hands-on prototyping.
+      <div class="skills">
+        <h2 class="microlabel">Selected skills</h2>
+        <ul class="tag-row" aria-label="Skills">
+          <li class="tag">CNC and CAM</li>
+          <li class="tag">SolidWorks and Fusion</li>
+          <li class="tag">MATLAB and Python</li>
+          <li class="tag">Prototyping</li>
+        </ul>
       </div>
-      <a class="read-more" href="epic.html">Learn more →</a>
-    </div>
 
-    <a class="feat-image is-photo is-small" href="epic.html">
-      <img src="images/EPIC_shop.jpg" alt="EPIC machine shop" />
-    </a>
-  </div>
-
-  <!-- 3) ADML -->
-  <div class="feat-item feat-with-image">
-    <div class="feat-text">
-      <div class="feat-title">Automated Design &amp; Manufacturing Lab (ADML)</div>
-      <div class="feat-desc">
-        CAD-to-CAM + CNC prototyping in BU’s ADML, focused on manufacturable design and iterative testing.
+      <div class="cta-row">
+        <a class="btn btn-primary" href="projects.html">View projects</a>
       </div>
-      <a class="read-more" href="adml.html">Read more →</a>
+
+      <address class="contact-line">
+        <a href="mailto:erikrh@bu.edu">erikrh@bu.edu</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://linkedin.com/in/erikhogset">LinkedIn</a>
+      </address>
     </div>
 
-    <a class="feat-image is-photo is-medium" href="adml.html">
-      <img class="img-default" src="images/fishkit_closed.jpg"
-           alt="Machined lid on modular kit (closed)" />
-      <img class="img-hover" src="images/fishkit_open.jpg"
-           alt="Modular kit opened showing internal compartments" />
-    </a>
-  </div>
-</div>
+    <div class="hero-right">
+      <img
+        class="profile-pic"
+        src="images/profile.jpg"
+        alt="Erik Hogset"
+        width="320"
+        height="320"
+      />
+    </div>
+  </section>
+
+  <section class="featured" aria-labelledby="featured-title">
+    <h2 id="featured-title">Featured work</h2>
+
+    <article class="feat-item feat-with-image">
+      <div class="feat-text">
+        <h3 class="feat-title">
+          <a href="road-sign-system.html">Reactive Road Sign System</a>
+        </h3>
+        <p class="feat-desc">
+          An in-progress senior design retrofit mechanism that uses controlled
+          rotation and sacrificial breakaway to reduce wind-induced signpost damage.
+        </p>
+        <a class="read-more" href="road-sign-system.html">Explore the project</a>
+      </div>
+
+      <a class="feat-image is-cad is-medium"
+         href="road-sign-system.html"
+         aria-label="View the Reactive Road Sign System project">
+        <img
+          class="img-default"
+          src="images/roadsign_card_assembled.png"
+          alt="Assembled CAD model of the Reactive Road Sign System"
+          width="720"
+          height="380"
+        />
+        <img
+          class="img-hover"
+          src="images/roadsign_card_exploded.png"
+          alt=""
+          aria-hidden="true"
+          width="720"
+          height="380"
+        />
+      </a>
+    </article>
+
+    <article class="feat-item feat-with-image">
+      <div class="feat-text">
+        <h3 class="feat-title">
+          <a href="epic.html">Engineering Product Innovation Center (EPIC)</a>
+        </h3>
+        <p class="feat-desc">
+          As a Laboratory Assistant, I support student and faculty projects
+          through CNC machining, additive manufacturing, CAD-to-CAM workflows,
+          and hands-on prototyping.
+        </p>
+        <a class="read-more" href="epic.html">Explore the experience</a>
+      </div>
+
+      <a class="feat-image is-photo is-small"
+         href="epic.html"
+         aria-label="View the EPIC experience">
+        <img
+          src="images/EPIC_shop.jpg"
+          alt="Machine shop at Boston University’s Engineering Product Innovation Center"
+          width="720"
+          height="380"
+        />
+      </a>
+    </article>
+
+    <article class="feat-item feat-with-image">
+      <div class="feat-text">
+        <h3 class="feat-title">
+          <a href="adml.html">Automated Design &amp; Manufacturing Lab (ADML)</a>
+        </h3>
+        <p class="feat-desc">
+          CAD-to-CAM and CNC prototyping focused on manufacturable design and
+          iterative testing.
+        </p>
+        <a class="read-more" href="adml.html">Explore the project</a>
+      </div>
+
+      <a class="feat-image is-photo is-medium"
+         href="adml.html"
+         aria-label="View the ADML project">
+        <img
+          class="img-default"
+          src="images/fishkit_closed.jpg"
+          alt="Machined modular fishing kit, closed"
+          width="720"
+          height="380"
+        />
+        <img
+          class="img-hover"
+          src="images/fishkit_open.jpg"
+          alt=""
+          aria-hidden="true"
+          width="720"
+          height="380"
+        />
+      </a>
+    </article>
+  </section>
+</main> 
