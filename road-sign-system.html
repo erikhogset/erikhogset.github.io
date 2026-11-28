@@ -3,559 +3,705 @@ layout: default
 title: Reactive Road Sign System
 ---
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-L9ET9WREFZ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-L9ET9WREFZ');
-</script>
-
-<div class="topbar">
-  <div class="topbar-left">
-    <a class="brand" href="./">Erik Hogset</a>
-    <span class="brand-sub">Mechanical Engineering • Boston University</span>
-  </div>
-
-  <div class="topbar-right">
-    <a class="toplink" href="projects.html">Projects</a>
-    <a class="toplink" href="coursework.html">Academic Focus</a>
-    <a class="toplink" href="about.html">About</a>
-    <a class="toplink" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-  </div>
-</div>
-
-<hr />
-
-<div class="project-wrapper roadsign-page">
-
-  <p class="proj-breadcrumb">
+<main class="project-wrapper roadsign-page">
+  <nav class="proj-breadcrumb" aria-label="Breadcrumb">
     <a href="projects.html">Projects</a>
-    <span class="dot">•</span>
-    Senior Design / Mechanical Systems
-  </p>
+    <span class="dot" aria-hidden="true">/</span>
+    <span aria-current="page">Senior design · Mechanical systems</span>
+  </nav>
 
-  <div class="project-header">
+  <header class="project-header">
     <h1>Reactive Road Sign System</h1>
     <p class="project-subtitle">
-      Senior design retrofit mechanism developed to reduce wind-induced damage to roadside sign infrastructure
-      through controlled rotation and a sacrificial breakaway system.
+      A retrofit mechanism designed to reduce wind-induced damage to roadside
+      sign infrastructure through controlled rotation and a replaceable
+      breakaway pin.
     </p>
 
-    <div class="project-meta">
-      <span class="pill">Senior Design</span>
-      <span class="pill">Mechanical Systems</span>
-      <span class="pill">Structural Analysis</span>
-      <span class="pill">FEA</span>
-      <span class="pill">Experimental Testing</span>
-      <span class="pill">Retrofit System</span>
-    </div>
-  </div>
+    <ul class="project-meta" aria-label="Project topics">
+      <li class="pill">Senior design</li>
+      <li class="pill">Mechanical systems</li>
+      <li class="pill">Structural analysis</li>
+      <li class="pill">FEA</li>
+      <li class="pill">Experimental testing</li>
+      <li class="pill">Retrofit system</li>
+    </ul>
+  </header>
 
-  <section class="card roadsign-intro-card">
+  <section class="card roadsign-intro-card" aria-labelledby="design-status-title">
     <div class="roadsign-intro-grid">
       <div class="roadsign-intro-text">
-        <h2>Final Design Status</h2>
+        <h2 id="design-status-title">Design status</h2>
 
         <p class="muted">
-          The final design, named <strong>PostSure</strong>, is an inline retrofit mechanism designed
-          for existing roadway signposts. The system combines a torsional spring for controlled rotation
-          about the post axis under moderate wind loading with a sacrificial breakaway pin that releases
-          the mechanism under extreme wind loading.
+          The final concept, named <strong>PostSure</strong>, is an inline
+          retrofit for existing roadway signposts. A torsional spring allows
+          controlled rotation under moderate wind loading. Under more extreme
+          loading, a sacrificial pin is designed to release the mechanism.
         </p>
 
         <p class="muted">
-          The project was completed through analytical modeling, finite element analysis, prototype
-          fabrication, and scaled experimental testing to determine the required breakaway pin geometry.
+          The project combined analytical modeling, finite element analysis,
+          prototype fabrication, and scaled destructive testing to develop a
+          relationship between pin groove diameter and failure moment.
         </p>
       </div>
 
       <figure class="roadsign-cover-figure">
-        <img src="images/roadsign_fig01_install_render.png" alt="Rendered installation of PostSure retrofit system on roadway signpost">
+        <img
+          src="images/roadsign_fig01_install_render.png"
+          alt="PostSure retrofit mechanism installed in a roadway signpost"
+          loading="lazy"
+        />
         <figcaption>
-          Final rendered installation of the PostSure retrofit mechanism integrated into a standard roadway signpost.
+          Rendered installation of PostSure on a standard roadway signpost.
         </figcaption>
       </figure>
     </div>
 
     <div class="notes-grid">
-      <div class="notes-card">
-        <h3 class="notes-title">Engineering Outcomes</h3>
+      <article class="notes-card">
+        <h3 class="notes-title">Project work</h3>
         <ul class="list">
-          <li>Designed a controlled breakaway joint for wind-responsive signpost protection</li>
-          <li>Developed analytical wind-load and pin stress models</li>
-          <li>Used COMSOL FEA to evaluate stress trends and peak stress locations</li>
-          <li>Built a functional prototype and custom steel test fixture</li>
-          <li>Validated a pin-sizing relationship through destructive testing</li>
+          <li>Designed a wind-responsive breakaway mechanism.</li>
+          <li>Developed analytical wind-load and pin-stress models.</li>
+          <li>Used COMSOL FEA to compare stress trends and locations.</li>
+          <li>Built a prototype and custom steel test fixture.</li>
+          <li>Tested the relationship between groove diameter and failure moment.</li>
         </ul>
-      </div>
+      </article>
 
-      <div class="notes-card">
-        <h3 class="notes-title">Key Result</h3>
+      <article class="notes-card">
+        <h3 class="notes-title">Key estimate</h3>
         <p class="muted">
-          Experimental testing showed a strong nonlinear relationship between groove diameter and
-          failure moment. The final power-law model estimated a required groove diameter of
+          A power-law fit to the test data estimated a groove diameter of
           <strong>0.783 ± 0.12 in</strong> for the governing wind-loading case.
+          This estimate is outside the directly tested range and requires
+          full-scale validation.
         </p>
-      </div>
+      </article>
     </div>
   </section>
 
-  <section class="card">
-    <h2>System Overview</h2>
+  <section class="card roadsign-section" aria-labelledby="system-overview-title">
+    <header class="section-header">
+      <h2 id="system-overview-title">System overview</h2>
+      <p class="muted">
+        Conventional roadside signs are rigidly mounted, transmitting
+        aerodynamic loads directly into the signpost and foundation. Under
+        extreme wind events, this loading can cause permanent deformation,
+        structural failure, or damage to the supporting infrastructure.
+      </p>
+      <p class="muted">
+        PostSure places a mechanical retrofit inline with the signpost load
+        path. It is intended to respond differently under normal, moderate,
+        and extreme wind conditions, directing extreme loading toward a
+        replaceable component.
+      </p>
+    </header>
 
     <p class="muted">
-      Conventional roadside signs are rigidly mounted, which means aerodynamic loads from
-      extreme wind events are transmitted directly into the signpost and foundation. Under
-      hurricane-level loading, this can lead to permanent deformation, structural failure, or
-      uprooting of the supporting infrastructure.
-    </p>
-
-    <p class="muted">
-      The goal of this project was to develop a <strong>mechanical retrofit system</strong>
-      that redirects damaging loads into replaceable components rather than the structural
-      post itself. The mechanism is installed inline within the signpost load path and is
-      designed to respond differently under low-wind, triggered, and failure conditions.
-    </p>
-
-    <p class="muted">
-      All structural calculations assume a standard <strong>30-inch octagonal stop sign</strong>
-      mounted with the <strong>bottom of the sign approximately 7 ft above ground</strong>.
-      These assumptions define the projected wind-loading area and the moment arm used
-      in the analytical model.
+      Structural calculations assumed a standard
+      <strong>30-inch octagonal stop sign</strong>, with the bottom of the sign
+      approximately <strong>7 ft above ground</strong>. These assumptions
+      define the projected wind-loading area and moment arm used in the
+      analytical model.
     </p>
   </section>
 
-  <section class="card roadsign-design-card">
-    <h2>Final Design</h2>
-
-    <p class="muted">
-      The final PostSure design consists of an inline U-joint assembly installed directly in the
-      signpost load path. The system is divided into two main mechanisms: a rotational unit that
-      allows limited sign reorientation under moderate wind loading, and a restricted joint assembly
-      that releases through sacrificial pin failure under extreme loading.
-    </p>
+  <section class="card roadsign-design-card" aria-labelledby="final-design-title">
+    <header class="section-header">
+      <h2 id="final-design-title">Final design</h2>
+      <p class="muted">
+        The PostSure concept uses an inline U-joint assembly in the signpost
+        load path. A rotational unit allows limited reorientation under
+        moderate wind loading. A restricted joint assembly uses a sacrificial
+        pin to release the mechanism under extreme loading.
+      </p>
+    </header>
 
     <div class="roadsign-design-grid">
       <figure class="design-figure cad">
-        <img src="images/roadsign_fig01_install_render.png" alt="Rendered installation of PostSure on roadway signpost">
-        <figcaption>Rendered installation of the final PostSure retrofit system on a standard signpost.</figcaption>
+        <img
+          src="images/roadsign_fig01_install_render.png"
+          alt="Rendered installation of PostSure on a roadway signpost"
+          loading="lazy"
+        />
+        <figcaption>
+          Rendered installation on a standard signpost.
+        </figcaption>
       </figure>
 
       <figure class="design-figure cad">
-        <img src="images/roadsign_fig06_operating_conditions.jpg" alt="Operating conditions with and without PostSure">
-        <figcaption>Operating states: rigid, triggered rotation, and breakaway collapse.</figcaption>
+        <img
+          src="images/roadsign_fig06_operating_conditions.jpg"
+          alt="Illustration of the rigid, rotation, and breakaway operating states"
+          loading="lazy"
+        />
+        <figcaption>
+          Operating states: rigid, triggered rotation, and breakaway.
+        </figcaption>
       </figure>
 
       <figure class="design-figure cad">
-        <img src="images/roadsign_fig28_top_yoke_photo1.jpg" alt="Final PostSure prototype assembly">
-        <figcaption>Final prototype assembly showing the upper signpost interface and restricted joint.</figcaption>
+        <img
+          src="images/roadsign_fig28_top_yoke_photo1.jpg"
+          alt="PostSure prototype showing the upper signpost interface and restricted joint"
+          loading="lazy"
+        />
+        <figcaption>
+          Prototype assembly showing the upper signpost interface and joint.
+        </figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="card">
-    <h2>How the Mechanism Works</h2>
+  <section class="card roadsign-section" aria-labelledby="mechanism-title">
+    <header class="section-header">
+      <h2 id="mechanism-title">How the mechanism works</h2>
+    </header>
 
     <div class="notes-grid">
-      <div class="notes-card">
-        <h3 class="notes-title">1. Rigid State</h3>
+      <article class="notes-card">
+        <h3 class="notes-title">1. Rigid state</h3>
         <p class="muted">
-          Under normal and low-wind conditions, the mechanism behaves like a conventional rigid
-          signpost. The sacrificial pin remains intact, the U-joint is constrained, and the sign
-          remains upright and readable.
+          Under normal and low-wind conditions, the mechanism behaves like a
+          conventional rigid signpost. The sacrificial pin remains intact, the
+          U-joint is constrained, and the sign stays upright.
         </p>
-      </div>
+      </article>
 
-      <div class="notes-card">
-        <h3 class="notes-title">2. Triggered Rotation</h3>
+      <article class="notes-card">
+        <h3 class="notes-title">2. Triggered rotation</h3>
         <p class="muted">
-          Under moderate hurricane-force wind loading, the torsional spring allows the sign to rotate
-          up to ±15° about the post axis. This reduces the projected area normal to the wind direction
-          while maintaining sign visibility.
+          Under moderate wind loading, the torsional spring allows the sign to
+          rotate up to ±15° about the post axis. This reduces the projected
+          area normal to the wind while maintaining sign visibility.
         </p>
-      </div>
+      </article>
 
-      <div class="notes-card">
-        <h3 class="notes-title">3. Breakaway Failure</h3>
+      <article class="notes-card">
+        <h3 class="notes-title">3. Breakaway</h3>
         <p class="muted">
-          Under extreme wind loading, the sacrificial pin fractures at a predetermined threshold,
-          releasing the constrained U-joint. The sign can then rotate downward into a lower-stress
-          configuration until the storm passes and the pin is replaced.
+          Under extreme wind loading, the sacrificial pin is designed to
+          fracture at a predetermined threshold and release the constrained
+          U-joint. The sign can then rotate downward into a lower-stress
+          position. The pin would need to be replaced before the system is
+          returned to service.
         </p>
-      </div>
+      </article>
     </div>
   </section>
 
-  <section class="card">
-    <h2>Core Mechanical Assembly</h2>
-
-    <p class="muted">
-      The center block forms the core of the restricted U-joint assembly. It defines the two rotational
-      axes used after breakaway failure, while the central through-hole allows the sacrificial pin to
-      constrain motion before failure.
-    </p>
+  <section class="card roadsign-section" aria-labelledby="center-block-title">
+    <header class="section-header">
+      <h2 id="center-block-title">Core mechanical assembly</h2>
+      <p class="muted">
+        The center block forms the core of the restricted U-joint assembly. It
+        defines the rotational axes after breakaway, while a central through
+        hole allows the sacrificial pin to constrain motion before failure.
+      </p>
+    </header>
 
     <div class="road-gallery road-gallery-3">
       <figure>
-        <img src="images/roadsign_fig21_center_block_assembly.jpg" alt="Center block assembly">
-        <figcaption>Center block assembly</figcaption>
+        <img
+          src="images/roadsign_fig21_center_block_assembly.jpg"
+          alt="Center block assembly"
+          loading="lazy"
+        />
+        <figcaption>Center block assembly.</figcaption>
       </figure>
 
       <figure>
-        <img src="images/roadsign_fig22_center_block_in_yoke.jpg" alt="Center block installed in yoke">
-        <figcaption>Center block installed in yoke</figcaption>
+        <img
+          src="images/roadsign_fig22_center_block_in_yoke.jpg"
+          alt="Center block installed in the yoke"
+          loading="lazy"
+        />
+        <figcaption>Center block installed in the yoke.</figcaption>
       </figure>
 
       <figure>
-        <img src="images/roadsign_fig24_center_block_photo.jpg" alt="Center block prototype photo">
-        <figcaption>Prototype assembly view</figcaption>
+        <img
+          src="images/roadsign_fig24_center_block_photo.jpg"
+          alt="Photograph of the center block prototype assembly"
+          loading="lazy"
+        />
+        <figcaption>Prototype assembly view.</figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="card">
-    <h2>Top Yoke and Signpost Interface</h2>
-
-    <p class="muted">
-      The top yoke connects the upper signpost section to the restricted joint. Its square pocket and
-      through-hole pattern allow compatibility with common signpost geometries while keeping the
-      sacrificial pin concentric with the rest of the assembly.
-    </p>
+  <section class="card roadsign-section" aria-labelledby="yoke-title">
+    <header class="section-header">
+      <h2 id="yoke-title">Top yoke and signpost interface</h2>
+      <p class="muted">
+        The top yoke connects the upper signpost section to the restricted
+        joint. Its square pocket and through-hole pattern were designed to
+        interface with common signpost geometries and keep the sacrificial pin
+        aligned with the assembly.
+      </p>
+    </header>
 
     <div class="road-gallery road-gallery-2">
       <figure>
-        <img src="images/roadsign_fig27_top_yoke_assembly.jpg" alt="Top yoke installed in assembly">
-        <figcaption>Top yoke installed in CAD assembly</figcaption>
+        <img
+          src="images/roadsign_fig27_top_yoke_assembly.jpg"
+          alt="Top yoke installed in the CAD assembly"
+          loading="lazy"
+        />
+        <figcaption>Top yoke in the CAD assembly.</figcaption>
       </figure>
 
       <figure>
-        <img src="images/roadsign_fig28_top_yoke_photo1.jpg" alt="Top yoke prototype photo">
-        <figcaption>Top yoke prototype assembly</figcaption>
+        <img
+          src="images/roadsign_fig28_top_yoke_photo1.jpg"
+          alt="Photograph of the top yoke prototype assembly"
+          loading="lazy"
+        />
+        <figcaption>Top yoke prototype assembly.</figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="card">
-    <h2>My Role</h2>
-
-    <p class="muted">
-      This project was completed as part of a <strong>two-person senior design team</strong>.
-      My primary contributions focused on analytical modeling, spring sizing, materials selection,
-      prototype planning, test data analysis, and project documentation, while collaborating closely
-      with my teammate on iterative design development.
-    </p>
+  <section class="card roadsign-section" aria-labelledby="role-title">
+    <header class="section-header">
+      <h2 id="role-title">My role</h2>
+      <p class="muted">
+        This project was completed by a two-person senior design team. My
+        primary contributions focused on analytical modeling, spring sizing,
+        materials selection, prototype planning, test-data analysis, and
+        documentation. I collaborated with my teammate on iterative design
+        development.
+      </p>
+    </header>
 
     <ul class="list">
-      <li>Developed analytical wind-load and moment models for the mechanism</li>
-      <li>Derived the combined bending and shear stress framework used to evaluate breakaway pin loading</li>
-      <li>Performed torsional spring sizing for the partial-rotation trigger condition</li>
-      <li>Supported COMSOL FEA interpretation for breakaway pin stress trends and peak stress locations</li>
-      <li>Contributed to prototype planning, tolerancing decisions, and test fixture development</li>
-      <li>Processed experimental data to relate groove diameter to failure moment for pin sizing</li>
-      <li>Prepared major portions of the final design report and supporting documentation</li>
+      <li>Developed analytical wind-load and moment models.</li>
+      <li>
+        Derived the combined bending and shear stress framework for the
+        breakaway pin.
+      </li>
+      <li>
+        Sized the torsional spring for the partial-rotation trigger condition.
+      </li>
+      <li>
+        Interpreted COMSOL FEA stress trends and peak stress locations.
+      </li>
+      <li>
+        Contributed to prototype planning, tolerancing, and test-fixture
+        development.
+      </li>
+      <li>
+        Processed experimental data relating groove diameter to failure moment.
+      </li>
+      <li>
+        Prepared major portions of the final design report and supporting
+        documentation.
+      </li>
     </ul>
   </section>
 
-  <section class="card">
-    <h2>Engineering Analysis</h2>
+  <section class="card roadsign-section" aria-labelledby="analysis-title">
+    <header class="section-header">
+      <h2 id="analysis-title">Engineering analysis</h2>
+      <p class="muted">
+        Analytical modeling converted aerodynamic loading on the sign face
+        into internal stresses in the breakaway mechanism. Wind force acting
+        at the sign centroid creates a moment at the joint. That moment is
+        converted into an equivalent transverse force in the pin, modeled as a
+        short circular beam under combined bending and shear.
+      </p>
+    </header>
 
     <p class="muted">
-      Analytical modeling was used to convert aerodynamic loading on the sign face into internal
-      stresses within the breakaway mechanism. The wind force acting at the sign centroid creates a
-      moment about the joint, which is then converted into an equivalent transverse force in the
-      breakaway pin. The pin is modeled as a short circular beam subjected to combined bending and shear.
-    </p>
-
-    <p class="muted">
-      <strong>Variable definitions:</strong>
-      <strong>F<sub>wind</sub></strong> = aerodynamic force on the sign face,
-      <strong>h</strong> = distance from the sign centroid to the mechanism joint,
-      <strong>d</strong> = breakaway pin diameter,
-      <strong>L<sub>eff</sub></strong> = effective pin span,
-      <strong>α</strong> = internal moment fraction used to bound bending stress.
+      <strong>Variables:</strong>
+      <strong>F<sub>wind</sub></strong> = aerodynamic force on the sign face;
+      <strong>h</strong> = distance from the sign centroid to the mechanism
+      joint; <strong>d</strong> = breakaway pin diameter;
+      <strong>L<sub>eff</sub></strong> = effective pin span; and
+      <strong>α</strong> = internal moment fraction used to bound bending
+      stress.
     </p>
 
     <div class="equation-grid">
-      <div class="equation-card">
-        <h3 class="equation-title">Wind Moment</h3>
-        <div class="equation-block">
-          <span class="eq">M<sub>wind</sub> = F<sub>wind</sub>h</span>
-        </div>
-        <p class="muted">
-          Wind loading on the sign face is converted into a bending moment at the mechanism.
-        </p>
-      </div>
-
-      <div class="equation-card">
-        <h3 class="equation-title">Equivalent Pin Force</h3>
-        <div class="equation-block">
-          <span class="eq">F<sub>pin</sub> = <span class="frac"><span>F<sub>wind</sub>h</span><span>L<sub>eff</sub></span></span></span>
-        </div>
-        <p class="muted">
-          The joint moment is converted into an equivalent transverse force in the breakaway pin.
-        </p>
-      </div>
-
-      <div class="equation-card">
-        <h3 class="equation-title">Bending Stress</h3>
-        <div class="equation-block">
-          <span class="eq">σ<sub>b</sub> = <span class="frac"><span>32αF<sub>wind</sub>h</span><span>πd<sup>3</sup></span></span></span>
-        </div>
-        <p class="muted">
-          A bounded internal moment fraction α is used to estimate the bending stress in the pin.
-        </p>
-      </div>
-
-      <div class="equation-card">
-        <h3 class="equation-title">Maximum Shear Stress</h3>
-        <div class="equation-block">
-          <span class="eq">τ<sub>max</sub> = <span class="frac"><span>16F<sub>wind</sub>h</span><span>3πd<sup>2</sup>L<sub>eff</sub></span></span></span>
-        </div>
-        <p class="muted">
-          Shear stress is included because the pin behaves as a short beam under lateral loading.
-        </p>
-      </div>
-
-      <div class="equation-card equation-card-wide">
-        <h3 class="equation-title">Combined Stress Criterion</h3>
+      <article class="equation-card">
+        <h3 class="equation-title">Wind moment</h3>
         <div class="equation-block">
           <span class="eq">
-            σ<sub>1</sub> =
-            √[
-            (<span class="frac"><span>16αF<sub>wind</sub>h</span><span>πd<sup>3</sup></span></span>)<sup>2</sup>
+            M<sub>wind</sub> = F<sub>wind</sub>h
+          </span>
+        </div>
+        <p class="muted">
+          Converts wind loading on the sign face to a moment at the mechanism.
+        </p>
+      </article>
+
+      <article class="equation-card">
+        <h3 class="equation-title">Equivalent pin force</h3>
+        <div class="equation-block">
+          <span class="eq">
+            F<sub>pin</sub> =
+            <span class="frac">
+              <span>F<sub>wind</sub>h</span>
+              <span>L<sub>eff</sub></span>
+            </span>
+          </span>
+        </div>
+        <p class="muted">
+          Converts the joint moment to an equivalent transverse pin force.
+        </p>
+      </article>
+
+      <article class="equation-card">
+        <h3 class="equation-title">Bending stress</h3>
+        <div class="equation-block">
+          <span class="eq">
+            σ<sub>b</sub> =
+            <span class="frac">
+              <span>32αF<sub>wind</sub>h</span>
+              <span>πd<sup>3</sup></span>
+            </span>
+          </span>
+        </div>
+        <p class="muted">
+          Estimates pin bending stress using a bounded internal moment
+          fraction α.
+        </p>
+      </article>
+
+      <article class="equation-card">
+        <h3 class="equation-title">Maximum shear stress</h3>
+        <div class="equation-block">
+          <span class="eq">
+            τ<sub>max</sub> =
+            <span class="frac">
+              <span>16F<sub>wind</sub>h</span>
+              <span>3πd<sup>2</sup>L<sub>eff</sub></span>
+            </span>
+          </span>
+        </div>
+        <p class="muted">
+          Includes shear stress from lateral loading on the short pin.
+        </p>
+      </article>
+
+      <article class="equation-card equation-card-wide">
+        <h3 class="equation-title">Combined stress criterion</h3>
+        <div class="equation-block">
+          <span class="eq">
+            σ<sub>1</sub> = √[
+            (<span class="frac">
+              <span>16αF<sub>wind</sub>h</span>
+              <span>πd<sup>3</sup></span>
+            </span>)<sup>2</sup>
             +
-            (<span class="frac"><span>16F<sub>wind</sub>h</span><span>3πd<sup>2</sup>L<sub>eff</sub></span></span>)<sup>2</sup>
+            (<span class="frac">
+              <span>16F<sub>wind</sub>h</span>
+              <span>3πd<sup>2</sup>L<sub>eff</sub></span>
+            </span>)<sup>2</sup>
             ]
           </span>
         </div>
         <p class="muted">
-          Maximum principal stress was used to combine bending and shear effects for candidate pin geometries.
+          Combines bending and shear effects using maximum principal stress
+          for candidate pin geometries.
         </p>
-      </div>
+      </article>
     </div>
   </section>
 
-  <section class="card">
-    <h2>Torsional Spring Sizing</h2>
-
-    <p class="muted">
-      The torsional spring was sized independently from the breakaway pin. The spring controls the
-      triggered rotation condition, where the sign begins to reorient under moderate wind loading.
-      The model treats the spring as linear over the small angular range of interest and uses a trigger
-      angle of 3° with a maximum stop angle of 15°.
-    </p>
+  <section class="card roadsign-section" aria-labelledby="spring-title">
+    <header class="section-header">
+      <h2 id="spring-title">Torsional spring sizing</h2>
+      <p class="muted">
+        The torsional spring controls the triggered rotation condition and was
+        sized independently of the breakaway pin. The model assumes a linear
+        spring over the angular range of interest, with a trigger angle of 3°
+        and a maximum stop angle of 15°.
+      </p>
+    </header>
 
     <div class="equation-grid spring-grid">
-      <div class="equation-card">
-        <h3 class="equation-title">Rotational Moment</h3>
+      <article class="equation-card">
+        <h3 class="equation-title">Rotational moment</h3>
         <div class="equation-block">
-          <span class="eq">M<sub>rot</sub> = F<sub>trig</sub>r<sub>offset</sub></span>
+          <span class="eq">
+            M<sub>rot</sub> = F<sub>trig</sub>r<sub>offset</sub>
+          </span>
         </div>
-      </div>
+      </article>
 
-      <div class="equation-card">
-        <h3 class="equation-title">Spring Torque</h3>
+      <article class="equation-card">
+        <h3 class="equation-title">Spring torque</h3>
         <div class="equation-block">
-          <span class="eq">T<sub>spring</sub> = k<sub>θ</sub>θ</span>
+          <span class="eq">
+            T<sub>spring</sub> = k<sub>θ</sub>θ
+          </span>
         </div>
-      </div>
+      </article>
 
-      <div class="equation-card">
-        <h3 class="equation-title">Required Spring Rate</h3>
+      <article class="equation-card">
+        <h3 class="equation-title">Required spring rate</h3>
         <div class="equation-block">
-          <span class="eq">k<sub>θ</sub> = <span class="frac"><span>F<sub>trig</sub>r<sub>offset</sub></span><span>θ<sub>trig</sub></span></span></span>
+          <span class="eq">
+            k<sub>θ</sub> =
+            <span class="frac">
+              <span>F<sub>trig</sub>r<sub>offset</sub></span>
+              <span>θ<sub>trig</sub></span>
+            </span>
+          </span>
         </div>
-      </div>
+      </article>
     </div>
 
     <p class="muted">
-      Using the nominal aerodynamic offset case, the selected spring constant was approximately
-      <strong>2.43 × 10<sup>4</sup> lb·in/rad</strong>, balancing stability below the trigger
-      condition with a manageable torque at the rotational stop.
+      For the nominal aerodynamic offset case, the selected spring constant was
+      approximately <strong>2.43 × 10<sup>4</sup> lb·in/rad</strong>. This
+      value was chosen to balance stability below the trigger condition with
+      manageable torque at the rotational stop.
     </p>
   </section>
 
-  <section class="card">
-    <h2>Finite Element Analysis</h2>
-
-    <p class="muted">
-      Finite element analysis was used to compare stress distributions in representative rigid and
-      non-rigid center-block configurations under ultimate wind loading. The simulations were treated as
-      comparative stress estimates used to verify stress locations and guide breakaway pin sizing.
-    </p>
+  <section class="card roadsign-section" aria-labelledby="fea-title">
+    <header class="section-header">
+      <h2 id="fea-title">Finite element analysis</h2>
+      <p class="muted">
+        COMSOL FEA compared stress distributions in representative rigid and
+        non-rigid center-block configurations under ultimate wind loading. The
+        simulations provided comparative stress estimates to check stress
+        locations and inform breakaway pin sizing.
+      </p>
+    </header>
 
     <div class="road-gallery road-gallery-3">
       <figure>
-        <img src="images/roadsign_fig45_fea_rigid.jpg" alt="Rigid center block FEA stress distribution">
-        <figcaption>Rigid center-block stress distribution</figcaption>
+        <img
+          src="images/roadsign_fig45_fea_rigid.jpg"
+          alt="FEA stress distribution for the rigid center-block configuration"
+          loading="lazy"
+        />
+        <figcaption>Rigid center-block stress distribution.</figcaption>
       </figure>
 
       <figure>
-        <img src="images/roadsign_fig46_fea_nonrigid.jpg" alt="Non-rigid center block FEA stress distribution">
-        <figcaption>Non-rigid center-block stress distribution</figcaption>
+        <img
+          src="images/roadsign_fig46_fea_nonrigid.jpg"
+          alt="FEA stress distribution for the non-rigid center-block configuration"
+          loading="lazy"
+        />
+        <figcaption>Non-rigid center-block stress distribution.</figcaption>
       </figure>
 
       <figure>
-        <img src="images/roadsign_fig48_fea_diameter_fit.jpg" alt="FEA diameter fit plot">
-        <figcaption>Peak stress versus pin diameter</figcaption>
+        <img
+          src="images/roadsign_fig48_fea_diameter_fit.jpg"
+          alt="FEA plot relating pin diameter to peak stress"
+          loading="lazy"
+        />
+        <figcaption>Peak stress versus pin diameter.</figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="card">
-    <h2>Prototype Fabrication</h2>
-
-    <p class="muted">
-      Prototype components were fabricated using a combination of additive manufacturing and shop-based
-      machining. PETG printed components were used to evaluate assembly geometry and joint motion, while
-      machined steel components were used for the destructive test fixture and sacrificial pin specimens.
-      This allowed the team to validate the overall mechanism while focusing the experimental work on
-      controlled pin failure behavior.
-    </p>
+  <section class="card roadsign-section" aria-labelledby="fabrication-title">
+    <header class="section-header">
+      <h2 id="fabrication-title">Prototype fabrication</h2>
+      <p class="muted">
+        Additive manufacturing and shop machining were used to build and test
+        the prototype. PETG components helped evaluate assembly geometry and
+        joint motion. Machined steel components were used for the destructive
+        test fixture and sacrificial pin specimens.
+      </p>
+    </header>
 
     <div class="road-gallery road-gallery-3">
       <figure>
-        <img src="images/roadsign_fig33_sleeves_installed.jpg" alt="Sleeves installed in assembly">
-        <figcaption>Sleeves installed to locate the sacrificial pin</figcaption>
+        <img
+          src="images/roadsign_fig33_sleeves_installed.jpg"
+          alt="Sleeves installed in the prototype assembly"
+          loading="lazy"
+        />
+        <figcaption>Sleeves locate the sacrificial pin.</figcaption>
       </figure>
 
       <figure>
-        <img src="images/roadsign_fig35_pin_cad.jpg" alt="Sacrificial pin CAD">
-        <figcaption>Sacrificial pin geometry</figcaption>
+        <img
+          src="images/roadsign_fig35_pin_cad.jpg"
+          alt="CAD model of the sacrificial pin"
+          loading="lazy"
+        />
+        <figcaption>Sacrificial pin geometry.</figcaption>
       </figure>
 
       <figure>
-        <img src="images/roadsign_fig37_pin_section.jpg" alt="Sacrificial pin section view">
-        <figcaption>Section view showing the controlled failure location</figcaption>
+        <img
+          src="images/roadsign_fig37_pin_section.jpg"
+          alt="Section view of the sacrificial pin showing its groove"
+          loading="lazy"
+        />
+        <figcaption>Section view showing the intended failure location.</figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="card">
-    <h2>Experimental Validation</h2>
-
-    <p class="muted">
-      Scaled destructive testing was conducted to characterize the relationship between sacrificial pin
-      groove diameter and failure moment. A custom steel fixture constrained the signpost while a hanging
-      load was applied until fracture occurred at the pin groove.
-    </p>
+  <section class="card roadsign-section" aria-labelledby="testing-title">
+    <header class="section-header">
+      <h2 id="testing-title">Experimental validation</h2>
+      <p class="muted">
+        Scaled destructive tests characterized the relationship between
+        sacrificial pin groove diameter and failure moment. A custom steel
+        fixture constrained the signpost while a hanging load was applied
+        until the pin fractured at its groove.
+      </p>
+    </header>
 
     <div class="road-gallery road-gallery-2">
       <figure>
-        <img src="images/roadsign_fig48_fixture_bracket.jpg" alt="Custom steel fixture bracket">
-        <figcaption>Custom steel fixture bracket</figcaption>
+        <img
+          src="images/roadsign_fig48_fixture_bracket.jpg"
+          alt="Custom steel test fixture bracket"
+          loading="lazy"
+        />
+        <figcaption>Custom steel fixture bracket.</figcaption>
       </figure>
 
       <figure>
-        <img src="images/roadsign_fig49_fixture_plate.jpg" alt="Custom steel fixture plate">
-        <figcaption>Custom steel fixture plate</figcaption>
+        <img
+          src="images/roadsign_fig49_fixture_plate.jpg"
+          alt="Custom steel test fixture plate"
+          loading="lazy"
+        />
+        <figcaption>Custom steel fixture plate.</figcaption>
       </figure>
     </div>
 
     <div class="road-gallery road-gallery-2">
       <figure>
-        <img src="images/roadsign_fig53_test_setup.jpg" alt="Experimental breakaway test setup">
-        <figcaption>Breakaway pin test setup</figcaption>
+        <img
+          src="images/roadsign_fig53_test_setup.jpg"
+          alt="Experimental setup for testing sacrificial pin failure"
+          loading="lazy"
+        />
+        <figcaption>Breakaway pin test setup.</figcaption>
       </figure>
 
       <figure>
-        <img src="images/roadsign_fig54_load_application.jpg" alt="Bucket and garnet load application">
-        <figcaption>Load application using bucket and garnet</figcaption>
+        <img
+          src="images/roadsign_fig54_load_application.jpg"
+          alt="Bucket and garnet used to apply load during testing"
+          loading="lazy"
+        />
+        <figcaption>Load applied using a bucket and garnet.</figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="card">
-    <h2>Final Demonstration Video</h2>
+  <section class="card roadsign-section" aria-labelledby="video-title">
+    <header class="section-header">
+      <h2 id="video-title">Final project video</h2>
+      <p class="muted">
+        The video summarizes the PostSure concept, operating states, prototype
+        development, analysis, and experimental evaluation of the breakaway
+        pin.
+      </p>
+    </header>
 
-    <p class="muted">
-      The final project video summarizes the PostSure design intent, operating states, prototype
-      development, analytical modeling, and experimental validation process used to evaluate the
-      breakaway pin behavior.
-    </p>
-
-    <div class="video-wrapper">
+    <figure class="video-wrapper">
       <iframe
         class="project-video"
         src="https://www.youtube.com/embed/4Mkh-Uj_QpQ"
-        title="Reactive Road Sign System Final Video"
-        frameborder="0"
+        title="Reactive Road Sign System final project video"
+        loading="lazy"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        allowfullscreen>
-      </iframe>
-    </div>
+        allowfullscreen
+      ></iframe>
+    </figure>
   </section>
 
-  <section class="card">
-    <h2>Test Results</h2>
+  <section class="card roadsign-section" aria-labelledby="results-title">
+    <header class="section-header">
+      <h2 id="results-title">Test results</h2>
+      <p class="muted">
+        Failure moment increased nonlinearly with measured groove diameter. A
+        power-law fit captured the experimental trend with
+        <strong>R² = 0.947</strong>. The fitted relationship was used to
+        extrapolate a preliminary groove diameter for the governing wind-load
+        case.
+      </p>
+    </header>
 
-    <p class="muted">
-      Failure moment increased nonlinearly with measured groove diameter. A power-law fit captured the
-      experimental trend with <strong>R² = 0.947</strong>, supporting the bending-dominated failure model.
-      The fitted relationship was then used to extrapolate a preliminary design groove diameter for the
-      final wind-loading condition.
-    </p>
-
-<div class="road-gallery road-gallery-results">
-        <figure>
-        <img src="images/roadsign_fig561_failure_moment_fit.jpg" alt="Failure moment versus measured groove diameter">
-        <figcaption>Failure moment versus groove diameter</figcaption>
+    <div class="road-gallery road-gallery-results">
+      <figure>
+        <img
+          src="images/roadsign_fig561_failure_moment_fit.jpg"
+          alt="Power-law fit of failure moment versus measured groove diameter"
+          loading="lazy"
+        />
+        <figcaption>Failure moment versus groove diameter.</figcaption>
       </figure>
 
       <figure>
-        <img src="images/roadsign_fig571_required_pin_diameter.jpg" alt="Required groove diameter extrapolation">
-        <figcaption>Required groove diameter extrapolation</figcaption>
+        <img
+          src="images/roadsign_fig571_required_pin_diameter.jpg"
+          alt="Extrapolation used to estimate the required pin groove diameter"
+          loading="lazy"
+        />
+        <figcaption>Estimated required groove diameter.</figcaption>
       </figure>
     </div>
 
     <p class="muted">
-      The final estimate was <strong>0.783 ± 0.12 in</strong>. Because this diameter lies outside the
-      directly tested range, it was interpreted as a first-order sizing estimate and a target for future
-      full-scale validation rather than a fully validated final pin size.
+      The estimate was <strong>0.783 ± 0.12 in</strong>. Because it lies
+      outside the directly tested range, it is a first-order sizing estimate
+      and a target for future full-scale validation, rather than a fully
+      validated final pin size.
     </p>
   </section>
 
-  <section class="card">
-    <h2>Materials & Design Constraints</h2>
+  <section class="card roadsign-section" aria-labelledby="constraints-title">
+    <header class="section-header">
+      <h2 id="constraints-title">Materials and design constraints</h2>
+    </header>
 
     <div class="notes-grid">
-      <div class="notes-card">
-        <h3 class="notes-title">Material Strategy</h3>
+      <article class="notes-card">
+        <h3 class="notes-title">Material strategy</h3>
         <p class="muted">
-          The final product concept prioritizes corrosion resistance, serviceability, and predictable
-          replacement of the sacrificial pin. The prototype used available printed and machined components
-          to validate mechanism behavior and develop the experimental pin-sizing method.
+          The product concept prioritizes corrosion resistance, serviceability,
+          and predictable replacement of the sacrificial pin. Printed and
+          machined prototype components were used to evaluate the mechanism
+          and develop the experimental pin-sizing method.
         </p>
-      </div>
+      </article>
 
-      <div class="notes-card">
-        <h3 class="notes-title">Key Constraints</h3>
+      <article class="notes-card">
+        <h3 class="notes-title">Design constraints</h3>
         <p class="muted">
-          The design had to remain compatible with standard square tube and U-channel signpost
-          infrastructure, preserve roadway mounting requirements, survive high-corrosion outdoor
-          environments, and remain practical to fabricate, test, reset, and service.
+          The design had to interface with standard square-tube and U-channel
+          signpost infrastructure, preserve roadway mounting requirements, and
+          remain practical to fabricate, test, reset, and service in
+          high-corrosion outdoor environments.
         </p>
-      </div>
+      </article>
     </div>
   </section>
 
-  <section class="card">
-    <h2>Expected Impact</h2>
-
-    <p class="muted">
-      The final PostSure design demonstrates a feasible approach for improving roadway sign resilience
-      by shifting extreme wind failure into a low-cost replaceable component rather than the signpost or
-      foundation. The project produced a validated foundation for future full-scale testing and shows how
-      passive mechanical design can improve infrastructure resilience without requiring full replacement
-      of existing roadside systems.
-    </p>
+  <section class="card roadsign-section" aria-labelledby="impact-title">
+    <header class="section-header">
+      <h2 id="impact-title">Expected impact</h2>
+      <p class="muted">
+        PostSure explores a way to shift extreme-wind failure toward a
+        replaceable component instead of the signpost or foundation. The
+        project developed a mechanical concept and a pin-sizing method for
+        future full-scale testing, with the goal of improving resilience
+        without replacing the entire roadside sign system.
+      </p>
+    </header>
   </section>
 
-  <div class="project-footer">
-    <a class="btn btn-ghost" href="projects.html">← Back to Projects</a>
-  </div>
-
-</div>
+  <nav class="project-footer" aria-label="Project navigation">
+    <a class="btn btn-ghost" href="projects.html">Back to projects</a>
+  </nav>
+</main>
