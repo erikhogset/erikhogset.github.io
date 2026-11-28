@@ -1,277 +1,262 @@
 ---
 layout: default
 title: Projects
---- 
+---
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-L9ET9WREFZ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-L9ET9WREFZ');
-</script>
- 
-<!-- TOPBAR -->
-<div class="topbar">
-  <div class="topbar-left">
-    <a class="brand" href="./">Erik Hogset</a>
-    <span class="brand-sub">Mechanical Engineering • Boston University</span>
-  </div>
-
-  <div class="topbar-right">
-    <a class="toplink" href="projects.html">Projects</a>
-    <a class="toplink" href="coursework.html">Academic Focus</a>
-    <a class="toplink" href="about.html">About</a>
-    <a class="toplink" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-  </div>
-</div>
-
-<hr />
-
-<div class="project-wrapper">
-
-  <div class="project-header">
+<main class="projects-wrapper">
+  <header class="projects-header">
     <h1>Projects</h1>
-
-    <p class="project-subtitle">
-      Selected mechanical engineering projects spanning sustainable design,
-      manufacturing automation, electromechanical systems, structural analysis,
-      and rapid prototyping.
+    <p class="projects-intro">
+      Selected work in mechanical design, manufacturing, automation, and
+      sustainable engineering. These projects range from physical prototypes
+      and manufacturing systems to structural analysis and lifecycle studies.
     </p>
-  </div>
+  </header>
 
-  <div class="projects-grid">
-
-    <!-- Project 1: Road Sign -->
+  <section class="projects-grid" aria-label="Selected projects">
     <article class="project-card">
-      <a class="project-card-link" href="road-sign-system.html">
-
+      <a
+        class="project-card-link"
+        href="road-sign-system.html"
+        aria-label="View Reactive Road Sign System project"
+      >
         <div class="project-media project-media--cover">
-          <img class="img-default"
-               src="images/roadsign_card_assembled.png"
-               alt="Reactive Road Sign System assembled CAD" />
-
-          <img class="img-hover"
-               src="images/roadsign_card_exploded.png"
-               alt="Reactive Road Sign System exploded CAD" />
+          <img
+            class="img-default"
+            src="images/roadsign_card_assembled.png"
+            alt=""
+            aria-hidden="true"
+            loading="lazy"
+          />
+          <img
+            class="img-hover"
+            src="images/roadsign_card_exploded.png"
+            alt=""
+            aria-hidden="true"
+            loading="lazy"
+          />
         </div>
 
         <div class="project-body">
-
           <div class="project-topline">
-            <span class="project-tag">Senior Design</span>
-            <span class="project-meta">Wind loads • Mechanisms • Structural analysis</span>
+            <span class="project-tag">Senior design</span>
+            <span class="project-meta">Wind loads · Mechanisms · Analysis</span>
           </div>
 
-          <h3 class="project-title">Reactive Road Sign System</h3>
+          <h2 class="project-title">Reactive Road Sign System</h2>
 
           <p class="project-desc">
-            Retrofit roadway sign mechanism designed to reduce storm damage using
-            controlled rotation and sacrificial breakaway behavior. Includes wind-load
+            A roadway sign retrofit concept using controlled rotation and a
+            sacrificial breakaway pin. The project included wind-load
             modeling, FEA, prototype development, and destructive pin testing.
           </p>
 
-          <div class="project-footer">
-            <span class="project-cta">View project →</span>
-          </div>
-
+          <span class="project-cta">View project <span aria-hidden="true">→</span></span>
         </div>
       </a>
     </article>
 
-    <!-- Project 2: ADML fish kit -->
     <article class="project-card">
-      <a class="project-card-link" href="adml.html">
-
+      <a
+        class="project-card-link"
+        href="adml.html"
+        aria-label="View Compact Fishing Kit Prototype project"
+      >
         <div class="project-media project-media--cover">
-          <img class="img-default"
-               src="images/fishkit_closed.jpg"
-               alt="Compact fishing kit closed" />
-
-          <img class="img-hover"
-               src="images/fishkit_open.jpg"
-               alt="Compact fishing kit opened" />
+          <img
+            class="img-default"
+            src="images/fishkit_closed.jpg"
+            alt=""
+            aria-hidden="true"
+            loading="lazy"
+          />
+          <img
+            class="img-hover"
+            src="images/fishkit_open.jpg"
+            alt=""
+            aria-hidden="true"
+            loading="lazy"
+          />
         </div>
 
         <div class="project-body">
-
           <div class="project-topline">
             <span class="project-tag">ME345</span>
-            <span class="project-meta">CAD-to-CAM • CNC • Automation</span>
+            <span class="project-meta">CNC · CAM · Automation</span>
           </div>
 
-          <h3 class="project-title">Compact Fishing Kit Prototype</h3>
+          <h2 class="project-title">Compact Fishing Kit Prototype</h2>
 
           <p class="project-desc">
-            Automated manufacturing project integrating CNC machining, robot routing,
-            pallet transport, and BUMES cell-level control logic within BU’s ADML
-            manufacturing system.
+            A two-part product and automated manufacturing workflow integrating
+            CNC machining, robotic handling, pallet routing, and BUMES cell
+            control logic at BU’s ADML.
           </p>
 
-          <div class="project-footer">
-            <span class="project-cta">View project →</span>
-          </div>
-
+          <span class="project-cta">View project <span aria-hidden="true">→</span></span>
         </div>
       </a>
     </article>
 
-    <!-- Project 3: Additive Manufacturing -->
     <article class="project-card">
-      <a class="project-card-link" href="additive.html">
-
+      <a
+        class="project-card-link"
+        href="additive.html"
+        aria-label="View Additive Manufacturing Projects"
+      >
         <div class="project-media project-media--cover project-media--quad">
-
-          <div class="media-default">
-            <img src="images/additive_1print.jpg"
-                 alt="FFF print flying sea turtle" />
-
-            <img src="images/additive_4print.jpeg"
-                 alt="FFF printed anemometer and weather vane" />
+          <div class="media-default" aria-hidden="true">
+            <img src="images/additive_1print.jpg" alt="" loading="lazy" />
+            <img src="images/additive_4print.jpeg" alt="" loading="lazy" />
           </div>
-
-          <div class="media-hover">
-            <img src="images/additive_2printb.jpeg"
-                 alt="SLA printed Klein bottle" />
-
-            <img src="images/additive_3print.jpeg"
-                 alt="Structural annulus test print" />
+          <div class="media-hover" aria-hidden="true">
+            <img src="images/additive_2printb.jpeg" alt="" loading="lazy" />
+            <img src="images/additive_3print.jpeg" alt="" loading="lazy" />
           </div>
-
         </div>
 
         <div class="project-body">
-
           <div class="project-topline">
             <span class="project-tag">ME557</span>
-            <span class="project-meta">FFF + SLA • Design-for-print • Testing</span>
+            <span class="project-meta">FFF · SLA · Testing</span>
           </div>
 
-          <h3 class="project-title">Additive Manufacturing Projects</h3>
+          <h2 class="project-title">Additive Manufacturing Projects</h2>
 
           <p class="project-desc">
-            Series of FFF and SLA additive manufacturing projects exploring print
-            strategy, functional assemblies, design-for-manufacture, and structural behavior.
+            A collection of FFF and SLA projects exploring print strategy,
+            functional assemblies, constrained geometry, and structural
+            performance.
           </p>
 
-          <div class="project-footer">
-            <span class="project-cta">View project →</span>
-          </div>
-
+          <span class="project-cta">View projects <span aria-hidden="true">→</span></span>
         </div>
       </a>
     </article>
 
-    <!-- Project 4: Ouija -->
     <article class="project-card">
-      <a class="project-card-link" href="ouija.html">
-
+      <a
+        class="project-card-link"
+        href="ouija.html"
+        aria-label="View Automated Electromechanical Ouija Board project"
+      >
         <div class="project-media project-media--cover">
-          <img class="img-default"
-               src="images/ouija_1.jpeg"
-               alt="Electromechanical Ouija board closed" />
-
-          <img class="img-hover"
-               src="images/ouija_open.jpeg"
-               alt="Electromechanical Ouija board internal mechanism" />
+          <img
+            class="img-default"
+            src="images/ouija_1.jpeg"
+            alt=""
+            aria-hidden="true"
+            loading="lazy"
+          />
+          <img
+            class="img-hover"
+            src="images/ouija_open.jpeg"
+            alt=""
+            aria-hidden="true"
+            loading="lazy"
+          />
         </div>
 
         <div class="project-body">
-
           <div class="project-topline">
             <span class="project-tag">ME360</span>
-            <span class="project-meta">Mechatronics • Motion control</span>
+            <span class="project-meta">Mechatronics · Motion control</span>
           </div>
 
-          <h3 class="project-title">Automated Electromechanical Ouija Board</h3>
+          <h2 class="project-title">Automated Electromechanical Ouija Board</h2>
 
           <p class="project-desc">
-            Voice-controlled X–Y electromechanical motion system translating AI-generated
-            responses into physical planchette movement through automated gantry control.
+            A voice-prompted X–Y motion system that maps AI-generated text to
+            board coordinates and moves a planchette to spell the response.
           </p>
 
-          <div class="project-footer">
-            <span class="project-cta">View project →</span>
-          </div>
-
+          <span class="project-cta">View project <span aria-hidden="true">→</span></span>
         </div>
       </a>
     </article>
 
-    <!-- Project 5: Lamp -->
     <article class="project-card">
-      <a class="project-card-link" href="lamp.html">
-
-<div class="project-media project-media--cover project-media--contain">
-  <img class="img-default"
-               src="images/lamp_2.png"
-               alt="Smart desk lamp prototype" />
-
-          <img class="img-hover"
-               src="images/lamp_1.png"
-               alt="Smart desk lamp internal hinge and electronics" />
+      <a
+        class="project-card-link"
+        href="lamp.html"
+        aria-label="View Smart Desk Lamp project"
+      >
+        <div class="project-media project-media--cover project-media--contain">
+          <img
+            class="img-default"
+            src="images/lamp_2.png"
+            alt=""
+            aria-hidden="true"
+            loading="lazy"
+          />
+          <img
+            class="img-hover"
+            src="images/lamp_1.png"
+            alt=""
+            aria-hidden="true"
+            loading="lazy"
+          />
         </div>
 
         <div class="project-body">
-
           <div class="project-topline">
             <span class="project-tag">EK210</span>
-            <span class="project-meta">Embedded systems • Product design</span>
+            <span class="project-meta">Sensors · Product design</span>
           </div>
 
-          <h3 class="project-title">Smart Motion-Activated Desk Lamp</h3>
+          <h2 class="project-title">Smart Desk Lamp</h2>
 
           <p class="project-desc">
-            Adaptive desk lamp integrating ambient light sensing, real-time scheduling,
-            and adjustable low-friction mechanical positioning for accessibility-focused use.
+            A lamp prototype combining gesture-based mode selection,
+            ambient-light brightness adjustment, time-based blue-light
+            control, and a manually adjustable head.
           </p>
 
-          <div class="project-footer">
-            <span class="project-cta">View project →</span>
-          </div>
-
+          <span class="project-cta">View project <span aria-hidden="true">→</span></span>
         </div>
       </a>
     </article>
 
-    <!-- Project 6: Sustainable Blender -->
     <article class="project-card">
-      <a class="project-card-link" href="blender.html">
-
-<div class="project-media project-media--cover project-media--contain">
-  <img class="img-default"
-               src="images/blender_product.png"
-               alt="Countertop blender used for eco-audit study" />
-
-          <img class="img-hover"
-               src="images/blender_motor_comparison.png"
-               alt="BLDC motor redesign comparison" />
+      <a
+        class="project-card-link"
+        href="blender.html"
+        aria-label="View Sustainable Blender Redesign project"
+      >
+        <div class="project-media project-media--cover project-media--contain">
+          <img
+            class="img-default"
+            src="images/blender_product.png"
+            alt=""
+            aria-hidden="true"
+            loading="lazy"
+          />
+          <img
+            class="img-hover"
+            src="images/blender_motor_comparison.png"
+            alt=""
+            aria-hidden="true"
+            loading="lazy"
+          />
         </div>
 
         <div class="project-body">
-
           <div class="project-topline">
             <span class="project-tag">ME535</span>
-            <span class="project-meta">Eco-audit • Sustainable redesign</span>
+            <span class="project-meta">Eco-audit · Sustainable design</span>
           </div>
 
-          <h3 class="project-title">Sustainable Blender Redesign</h3>
+          <h2 class="project-title">Sustainable Blender Redesign</h2>
 
           <p class="project-desc">
-            Lifecycle eco-audit and redesign of a countertop blender focused on reducing
-            use-phase energy demand, embodied carbon, and packaging impact through motor
-            and material improvements.
+            A lifecycle eco-audit and redesign study targeting use-phase energy,
+            emissions, and packaging impact through proposed motor and material
+            changes.
           </p>
 
-          <div class="project-footer">
-            <span class="project-cta">View project →</span>
-          </div>
-
+          <span class="project-cta">View project <span aria-hidden="true">→</span></span>
         </div>
       </a>
     </article>
-
-  </div>
-</div>
+  </section>
+</main>
