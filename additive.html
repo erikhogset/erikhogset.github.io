@@ -1,391 +1,428 @@
 ---
 layout: default
 ---
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-L9ET9WREFZ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'G-L9ET9WREFZ');
-</script>
-
-
-<!-- TOPBAR -->
-<div class="topbar">
-  <div class="topbar-left">
-    <a class="brand" href="./">Erik Hogset</a>
-    <span class="brand-sub">Mechanical Engineering • Boston University</span>
-  </div>
-
-  <div class="topbar-right">
-    <a class="toplink" href="projects.html">Projects</a>
-    <a class="toplink" href="coursework.html">Academic Focus</a>
-    <a class="toplink" href="about.html">About</a>
-    <a class="toplink" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-  </div>
-</div>
-
-<hr />
-
-<div class="project-wrapper additive-page">
-  <p class="proj-breadcrumb">
+<main class="project-wrapper additive-page">
+  <nav class="proj-breadcrumb" aria-label="Breadcrumb">
     <a href="projects.html">Projects</a>
-    <span class="dot">•</span>
-    Additive Manufacturing
-  </p>
+    <span class="dot" aria-hidden="true">/</span>
+    <span aria-current="page">Additive Manufacturing</span>
+  </nav>
 
-  <!-- Page Header -->
-  <div class="project-header">
-    <h1>Additive Manufacturing Projects</h1>
+  <header class="project-header">
+    <h1>Selected Additive Manufacturing Projects</h1>
     <p class="project-subtitle">
-      FFF and SLA projects exploring print strategy, tolerancing, structural performance, and design for additive manufacturing.
+      Projects from Boston University’s ME557 course exploring FFF and SLA
+      through print tuning, functional mechanisms, constrained geometry, and
+      load testing.
     </p>
 
-    <div class="project-meta">
-      <span class="pill">ME557</span>
-      <span class="pill">FFF</span>
-      <span class="pill">SLA</span>
-      <span class="pill">Print Tuning</span>
-    </div>
-  </div>
+    <ul class="project-meta" aria-label="Project topics">
+      <li class="pill">ME557</li>
+      <li class="pill">FFF</li>
+      <li class="pill">SLA</li>
+      <li class="pill">Design and testing</li>
+    </ul>
+  </header>
 
-  <!-- OVERVIEW -->
-  <div class="card">
-    <h2>Overview</h2>
-
-    <p class="muted">
-      These projects were completed as part of <strong>ME557 Additive Manufacturing</strong> at Boston University.
-      Together they explore different additive manufacturing methods and design strategies, including articulated FFF prints,
-      SLA geometry, generative design, and functional printed mechanisms.
-    </p>
+  <section class="card additive-project" aria-labelledby="turtle-title">
+    <header class="additive-project-header">
+      <h2 id="turtle-title">Articulated Sea Turtle</h2>
+      <p class="project-subtitle">
+        FFF printing, joint fit, and assembly on a Creality Ender-3.
+      </p>
+    </header>
 
     <p class="muted">
-      Across these builds I focused on print orientation, tolerancing, support strategy, post-processing,
-      and designing parts that take advantage of the capabilities of additive manufacturing rather than conventional fabrication.
-    </p>
-  </div>
-
-  <!-- ===================== -->
-  <!-- Project 1: Sea Turtle -->
-  <!-- ===================== -->
-  <div class="card media-card">
-    <h2>Flying Sea Turtle — FFF Print & Assembly</h2>
-
-    <p class="muted">
-      Multi-part print produced on a Creality Ender-3 FFF printer, focusing on printer calibration,
-      assembly tolerances, and post-print assembly rather than original part design.
+      I printed and assembled this articulated design. My work focused on print
+      setup, joint clearance, and post-print assembly rather than creating the
+      original geometry.
     </p>
 
     <p class="muted">
-      <strong>Design credit:</strong>
-      <a href="https://amaochan.work/" target="_blank" rel="noopener">amaochan.work</a>
-      — original STL design. My contribution focused on fabrication, print tuning, and successful operation.
+      <strong>Original design:</strong>
+      <a href="https://amaochan.work/" target="_blank" rel="noopener">
+        amaochan.work
+      </a>
     </p>
 
     <div class="turtle-media">
-      <div class="turtle-video">
-        <video class="media-video" controls playsinline preload="metadata" muted>
+      <figure class="turtle-video">
+        <video
+          class="media-video"
+          controls
+          playsinline
+          preload="metadata"
+          muted
+        >
           <source src="images/additive_1.mp4" type="video/mp4" />
-          Your browser does not support the video tag.
+          Your browser does not support the video.
         </video>
-        <p class="media-caption muted">Motion demo showing assembly motion </p>
-      </div>
+        <figcaption class="media-caption muted">
+          Demonstration of the assembled print’s motion.
+        </figcaption>
+      </figure>
 
       <div class="turtle-stack">
         <figure class="mini-fig">
-          <img src="images/additive_1print.jpg" alt="Flying sea turtle FFF print assembled" />
+          <img
+            src="images/additive_1print.jpg"
+            alt="Assembled articulated sea turtle print"
+            loading="lazy"
+          />
           <figcaption>Assembled print</figcaption>
         </figure>
 
         <figure class="mini-fig">
-          <img src="images/additive_1printing.jpeg" alt="Flying sea turtle printing on Ender-3 FFF printer" />
-          <figcaption>Printing on Ender-3</figcaption>
+          <img
+            src="images/additive_1printing.jpeg"
+            alt="Sea turtle parts printing on a Creality Ender-3"
+            loading="lazy"
+          />
+          <figcaption>Printing on the Ender-3</figcaption>
         </figure>
 
         <figure class="mini-fig">
-          <img src="images/additive_1printer.jpeg" alt="Ender-3 printer and printed parts" />
+          <img
+            src="images/additive_1printer.jpeg"
+            alt="Ender-3 printer with printed parts"
+            loading="lazy"
+          />
           <figcaption>Printer setup</figcaption>
         </figure>
       </div>
     </div>
 
-    <div class="notes-block">
-      <div class="notes-header">
-        <h3 class="h3">Technical Notes</h3>
-        <p class="muted">What I tuned on the printer and what changed print-to-print.</p>
-      </div>
+    <section class="notes-block" aria-labelledby="turtle-notes-title">
+      <header class="notes-header">
+        <h3 id="turtle-notes-title">Print setup and joint fit</h3>
+        <p class="muted">
+          Process adjustments focused on producing moving joints that assembled
+          and operated smoothly.
+        </p>
+      </header>
 
-        <div class="notes-card">
-          <h4 class="notes-title">Technical Notes</h4>
-          <p>
-            This print focused on calibration and process control rather than geometry design.
-            Print orientation was selected to place layer lines along the primary joint axes,
-            improving articulation durability and reducing the likelihood of layer separation during motion.
-          </p>
-          <p>
-            Support structures were minimized around the joint regions to prevent binding after removal.
-            Printer tuning included adjusting extrusion flow, temperature, and retraction to achieve
-            consistent joint clearances and smooth articulation without modifying the original STL.
-          </p>
-        
-          <div class="badge-row">
-            <span class="additive-badge">Ender FFF</span>
-            <span class="additive-badge">Assembly</span>
-            <span class="additive-badge">Print tuning</span>
-          </div>
-        </div>
-      </div>
-  </div>
+      <div class="notes-grid">
+        <article class="notes-card">
+          <h4 class="notes-title">Process focus</h4>
+          <ul class="list">
+            <li>Printer calibration and print consistency</li>
+            <li>Clearance around articulated joints</li>
+            <li>Support placement and post-print assembly</li>
+          </ul>
+        </article>
 
-  <!-- ===================== -->
-  <!-- Project 2: Klein Bottle (SLA) -->
-  <!-- ===================== -->
-  <div class="card media-card">
-    <h2>Klein Bottle — SLA Design & Print</h2>
+        <article class="notes-card">
+          <h4 class="notes-title">Fabrication notes</h4>
+          <p>
+            Print orientation and support placement were selected to help keep
+            the joint regions clear after support removal. Printer settings
+            were tuned to produce consistent clearances and smooth articulation
+            without changing the original STL geometry.
+          </p>
+          <ul class="badge-row" aria-label="Project methods">
+            <li class="additive-badge">FFF</li>
+            <li class="additive-badge">Assembly</li>
+            <li class="additive-badge">Print tuning</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </section>
+
+  <section class="card additive-project" aria-labelledby="klein-title">
+    <header class="additive-project-header">
+      <h2 id="klein-title">Klein Bottle Representation</h2>
+      <p class="project-subtitle">
+        SLA modeling and printing within a 40 × 40 × 40 mm size constraint.
+      </p>
+    </header>
 
     <p class="muted">
-      SLA-printed Klein bottle designed to fit within a <strong>40 × 40 × 40 mm size constraint</strong> and demonstrate a continuous
-      internal channel impossible to machine using conventional subtractive manufacturing. Printed in
-      <strong>Formlabs Draft Grey Resin</strong>.
+      I modeled and SLA printed this Klein bottle representation in Formlabs
+      Draft Grey Resin. The model highlights a continuous internal passage and
+      explores how complex enclosed geometry can be oriented and post-processed.
     </p>
 
     <div class="klein-media">
       <figure class="klein-hero">
-        <img src="images/additive_2printb.jpeg" alt="Klein bottle print with backlight revealing internal channel" />
-        <figcaption>Backlit photo revealing the internal channel geometry.</figcaption>
+        <img
+          src="images/additive_2printb.jpeg"
+          alt="Backlit Klein bottle model showing its internal passage"
+          loading="lazy"
+        />
+        <figcaption>
+          Backlighting makes the internal passage visible.
+        </figcaption>
       </figure>
 
       <div class="klein-stack">
         <figure class="klein-tile">
-          <img src="images/additive_2cada.png" alt="CAD view highlighting internal channel" />
-          <figcaption>CAD — internal channel highlighted</figcaption>
+          <img
+            src="images/additive_2cada.png"
+            alt="CAD view highlighting the model’s internal passage"
+            loading="lazy"
+          />
+          <figcaption>CAD view of the internal passage</figcaption>
         </figure>
 
         <figure class="klein-tile">
-          <img src="images/additive_2cadb.png" alt="CAD alternate view of Klein bottle" />
-          <figcaption>CAD — alternate view</figcaption>
+          <img
+            src="images/additive_2cadb.png"
+            alt="Alternate CAD view of the Klein bottle model"
+            loading="lazy"
+          />
+          <figcaption>Alternate CAD view</figcaption>
         </figure>
 
         <figure class="klein-tile rounded">
-          <img src="images/additive_2printa.jpeg" alt="Printed Klein bottle in standard lighting" />
-          <figcaption>Print — standard lighting</figcaption>
+          <img
+            src="images/additive_2printa.jpeg"
+            alt="Printed Klein bottle model under standard lighting"
+            loading="lazy"
+          />
+          <figcaption>Printed model under standard lighting</figcaption>
         </figure>
       </div>
     </div>
 
-    <div class="notes-block">
-      <div class="notes-header">
-        <h3 class="h3">Technical Notes</h3>
-        <p class="muted">Design intent, print strategy, and post-processing decisions.</p>
-      </div>
+    <section class="notes-block" aria-labelledby="klein-notes-title">
+      <header class="notes-header">
+        <h3 id="klein-notes-title">Geometry and post-processing</h3>
+        <p class="muted">
+          Modeling, support placement, and finishing within the size constraint.
+        </p>
+      </header>
 
       <div class="notes-grid">
-        <div class="notes-card">
-          <h4 class="notes-title">What I Focused On</h4>
+        <article class="notes-card">
+          <h4 class="notes-title">Design and print focus</h4>
           <ul class="list">
-            <li>CAD modeling of the internal feature within the printed geometry</li>
-            <li>Print orientation and support reduction to limit support marks</li>
-            <li>Sanding and post-processing to improve finish, with minor surface scarring</li>
+            <li>Modeling the internal feature within the size constraint</li>
+            <li>Choosing print orientation to manage supports</li>
+            <li>Finishing the surface while preserving the passage</li>
           </ul>
-        </div>
-        <div class="notes-card">
-          <h4 class="notes-title">Technical Notes</h4>
-          <p>
-            The Klein bottle geometry was modeled to maintain a continuous internal channel while
-            remaining within the 40 × 40 × 40 mm build volume constraint. Print orientation was
-            selected to minimize supports within the interior passage and reduce surface artifacts
-            on the exterior curvature.
-          </p>
-          <p>
-            After printing, the part underwent washing, UV curing, and light sanding to remove
-            support marks and improve surface finish. Backlighting was used to visually confirm
-            the continuity of the internal channel, demonstrating a geometry that cannot be
-            produced using conventional subtractive methods.
-          </p>
-        
-          <div class="badge-row">
-            <span class="additive-badge">SLA</span>
-            <span class="additive-badge">Draft Grey</span>
-            <span class="additive-badge">Form 3</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+        </article>
 
-  <!-- ===================== -->
-  <!-- Project 3: Mass–Performance Structure -->
-  <!-- ===================== -->
-  <div class="card media-card">
-    <h2>Mass–Performance Structure — Fusion Generative Design, FFF Print & Compression Test</h2>
+        <article class="notes-card">
+          <h4 class="notes-title">Post-processing</h4>
+          <p>
+            The part was washed, UV cured, and lightly sanded to remove support
+            marks and improve the surface finish. The backlit view makes the
+            passage visible through the printed model.
+          </p>
+          <ul class="badge-row" aria-label="Project methods and materials">
+            <li class="additive-badge">SLA</li>
+            <li class="additive-badge">Draft Grey Resin</li>
+            <li class="additive-badge">Form 3</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </section>
+
+  <section class="card additive-project" aria-labelledby="compression-title">
+    <header class="additive-project-header">
+      <h2 id="compression-title">Generative Design Compression Test</h2>
+      <p class="project-subtitle">
+        Fusion 360 Generative Design, PETG printing, and compressive testing.
+      </p>
+    </header>
 
     <p class="muted">
-      Compression structure developed by defining a full allowable <em>design space</em> between constrained faces,
-      then using <strong>Autodesk Fusion 360 Generative Design</strong> to remove material while preserving load paths.
-      The resulting geometry was manufactured via FFF in <strong>PETG</strong> and validated under compressive loading,
-      successfully withstanding a <strong>2000 N compressive load</strong>.
+      I defined a design space between constrained faces and used Autodesk
+      Fusion 360 Generative Design to explore material layouts for the load
+      conditions. I printed the resulting structure in PETG and tested it under
+      compression. It sustained a <strong>2,000 N load</strong> without
+      structural failure.
     </p>
 
     <div class="gen-media">
-      <div class="gen-main">
+      <figure class="gen-main">
         <img
           src="images/additive_3print.jpeg"
-          alt="Final PETG structure printed from Fusion Generative Design result"
+          alt="PETG structure printed from a Fusion 360 generative design result"
+          loading="lazy"
         />
-        <p class="media-caption muted">
-          Final PETG print produced from the Fusion generative design result.
-        </p>
-      </div>
+        <figcaption class="media-caption muted">
+          Final PETG print.
+        </figcaption>
+      </figure>
 
       <div class="gen-grid">
         <figure>
-          <img src="images/additive_3cada.png" alt="Starting design space top view" />
-          <figcaption>Starting design space — top</figcaption>
+          <img
+            src="images/additive_3cada.png"
+            alt="Top view of the initial design space"
+            loading="lazy"
+          />
+          <figcaption>Initial design space, top view</figcaption>
         </figure>
 
         <figure>
-          <img src="images/additive_3cadb.png" alt="Starting design space bottom view" />
-          <figcaption>Starting design space — bottom</figcaption>
+          <img
+            src="images/additive_3cadb.png"
+            alt="Bottom view of the initial design space"
+            loading="lazy"
+          />
+          <figcaption>Initial design space, bottom view</figcaption>
         </figure>
 
         <figure>
-          <img src="images/additive_3cadc.png" alt="Generative result top view" />
-          <figcaption>Generative result — top</figcaption>
+          <img
+            src="images/additive_3cadc.png"
+            alt="Top view of the generative design result"
+            loading="lazy"
+          />
+          <figcaption>Generative result, top view</figcaption>
         </figure>
 
         <figure>
-          <img src="images/additive_3cadd.png" alt="Generative result bottom view" />
-          <figcaption>Generative result — bottom</figcaption>
+          <img
+            src="images/additive_3cadd.png"
+            alt="Bottom view of the generative design result"
+            loading="lazy"
+          />
+          <figcaption>Generative result, bottom view</figcaption>
         </figure>
       </div>
     </div>
 
-    <div class="notes-block">
-      <div class="notes-header">
-        <h3 class="h3">Technical Notes</h3>
-        <p class="muted">Design space definition, loading setup, and print strategy.</p>
-      </div>
+    <section class="notes-block" aria-labelledby="compression-notes-title">
+      <header class="notes-header">
+        <h3 id="compression-notes-title">Design constraints and test result</h3>
+        <p class="muted">
+          The design space, load conditions, print, and compression test.
+        </p>
+      </header>
 
       <div class="notes-grid">
-        <div class="notes-card">
-          <h4 class="notes-title">What I Focused On</h4>
+        <article class="notes-card">
+          <h4 class="notes-title">Design process</h4>
           <ul class="list">
-            <li>Defining an appropriate design space spanning the constrained faces</li>
-            <li>Applying compression loads and boundary conditions in Fusion Generative Design</li>
-            <li>Orienting print layers to support compressive load paths</li>
+            <li>Defined the design space between constrained faces</li>
+            <li>Applied compression loads and boundary conditions in Fusion 360</li>
+            <li>Printed the selected geometry in PETG</li>
           </ul>
-        </div>
+        </article>
 
-        <div class="notes-card">
-          <h4 class="notes-title">Technical Notes</h4>
+        <article class="notes-card">
+          <h4 class="notes-title">Test result</h4>
           <p>
-            A design space was defined between two constrained faces representing the load
-            application surfaces. Compressive loading conditions and fixed boundary constraints
-            were applied in Fusion 360 Generative Design to identify material layouts capable of
-            sustaining the required load.
+            The printed structure sustained a 2 kN compressive load during
+            testing without structural failure.
           </p>
-          <p>
-            The resulting geometry was printed in PETG with layer orientation aligned with the
-            primary compressive load direction to reduce the risk of layer separation. The final
-            structure successfully sustained a 2 kN compressive load during testing without
-            structural failure.
-          </p>
-        
-          <div class="badge-row">
-            <span class="additive-badge">Generative design</span>
-            <span class="additive-badge">PETG</span>
-            <span class="additive-badge">Compression test</span>
-          </div>
-        </div>
+          <ul class="badge-row" aria-label="Project methods and materials">
+            <li class="additive-badge">Generative design</li>
+            <li class="additive-badge">PETG</li>
+            <li class="additive-badge">Compression test</li>
+          </ul>
+        </article>
       </div>
-    </div>
-  </div>
+    </section>
+  </section>
 
-  <!-- ===================== -->
-  <!-- Project 4: Anemometer + Weather Vane -->
-  <!-- ===================== -->
-  <div class="card media-card additive-anemometer">
-    <h2>Anemometer + Weather Vane — FFF Design & Print</h2>
+  <section
+    class="card media-card additive-project additive-anemometer"
+    aria-labelledby="anemometer-title"
+  >
+    <header class="additive-project-header">
+      <h2 id="anemometer-title">Anemometer and Weather Vane</h2>
+      <p class="project-subtitle">
+        FFF design and printing in PLA, with bearing integration and airflow
+        testing.
+      </p>
+    </header>
 
     <p class="muted">
-      Functional anemometer and vane assembly printed in <strong>PLA</strong>.
-      The design emphasizes bearing integration, press-fit tolerances, low-friction rotation,
-      and stable vane alignment under low-speed airflow.
+      I designed and printed a functional anemometer and weather vane assembly
+      in PLA. The project focused on bearing integration, press-fit tolerances,
+      and smooth rotation. During wind-tunnel testing, the vane aligned with
+      the airflow and the rotor turned.
     </p>
 
     <div class="anemo-media-vertical">
-      <div class="anemo-video">
+      <figure class="anemo-video">
         <video controls playsinline preload="metadata">
           <source src="images/additive_4.mp4" type="video/mp4" />
-          Your browser does not support the video tag.
+          Your browser does not support the video.
         </video>
-        <p class="media-caption muted">
-          Wind tunnel test demonstrating vane alignment and rotor response under airflow.
-        </p>
-      </div>
+        <figcaption class="media-caption muted">
+          Wind-tunnel test showing vane alignment and rotor response.
+        </figcaption>
+      </figure>
 
       <div class="anemo-image-row">
         <figure>
-          <img src="images/additive_4print.jpeg" alt="Assembled anemometer and weather vane" />
-          <figcaption>Assembled print — full mechanism</figcaption>
+          <img
+            src="images/additive_4print.jpeg"
+            alt="Assembled anemometer and weather vane"
+            loading="lazy"
+          />
+          <figcaption>Assembled mechanism</figcaption>
         </figure>
 
         <figure>
-          <img src="images/additive_4cad.png" alt="Anemometer CAD assembly" />
-          <figcaption>CAD assembly — bearing and shaft layout</figcaption>
+          <img
+            src="images/additive_4cad.png"
+            alt="CAD assembly showing the anemometer bearing and shaft layout"
+            loading="lazy"
+          />
+          <figcaption>CAD assembly and shaft layout</figcaption>
         </figure>
 
         <figure>
-          <img src="images/additive_4rotor.png" alt="Rotor press-fit bearing detail" />
-          <figcaption>Rotor detail — press-fit bearing seated between stacked rotors</figcaption>
+          <img
+            src="images/additive_4rotor.png"
+            alt="Press-fit bearing detail between the rotor components"
+            loading="lazy"
+          />
+          <figcaption>Press-fit bearing detail</figcaption>
         </figure>
       </div>
     </div>
 
-    <div class="notes-block">
-      <div class="notes-header">
-        <h3 class="h3">Technical Notes</h3>
-        <p class="muted">Bearing fit, shaft alignment, and airflow-driven rotation.</p>
-      </div>
+    <section class="notes-block" aria-labelledby="anemometer-notes-title">
+      <header class="notes-header">
+        <h3 id="anemometer-notes-title">Bearing fit and rotation</h3>
+        <p class="muted">
+          Design considerations for bearing retention and smooth movement.
+        </p>
+      </header>
 
       <div class="notes-grid">
-        <div class="notes-card">
-          <h4 class="notes-title">What I Focused On</h4>
+        <article class="notes-card">
+          <h4 class="notes-title">Design focus</h4>
           <ul class="list">
             <li>Press-fit tolerances for bearing integration</li>
-            <li>Low-friction rotation and shaft alignment</li>
-            <li>Balancing rotating mass for smooth response</li>
+            <li>Shaft alignment and low-friction rotation</li>
+            <li>Rotor balance and response to airflow</li>
           </ul>
-        </div>
-        
-        <div class="notes-card">
-          <h4 class="notes-title">Technical Notes</h4>
-          <p>
-            The rotor assembly was designed around press-fit bearings to allow low-friction
-            rotation without additional fastening hardware. Shaft alignment and bearing tolerances
-            were tuned to ensure smooth rotation while maintaining sufficient interference to
-            prevent bearing movement during operation.
-          </p>
-          <p>
-            Mass distribution across the rotor arms was balanced to reduce vibration and improve
-            responsiveness under low airflow conditions. During wind tunnel testing the vane
-            reliably aligned with the flow direction and the rotor rotated smoothly with minimal friction.
-          </p>
-        
-          <div class="badge-row">
-            <span class="additive-badge">PLA</span>
-            <span class="additive-badge">Bearing fit</span>
-            <span class="additive-badge">Functional mechanism</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+        </article>
 
-  <!-- Footer CTA -->
-  <div class="project-footer">
-    <a class="btn btn-ghost" href="projects.html">← Back to Projects</a>
-  </div>
-</div>
+        <article class="notes-card">
+          <h4 class="notes-title">Assembly and testing</h4>
+          <p>
+            The rotor assembly uses press-fit bearings for rotation without
+            additional fastening hardware. Shaft alignment and bearing
+            tolerances were tuned to retain the bearings while allowing the
+            rotor to turn smoothly.
+          </p>
+          <p>
+            In wind-tunnel testing, the vane aligned with the flow direction
+            and the rotor turned under airflow.
+          </p>
+          <ul class="badge-row" aria-label="Project methods and materials">
+            <li class="additive-badge">FFF</li>
+            <li class="additive-badge">PLA</li>
+            <li class="additive-badge">Functional mechanism</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </section>
+
+  <nav class="project-footer" aria-label="Project navigation">
+    <a class="btn btn-ghost" href="projects.html">Back to projects</a>
+  </nav>
+</main>
