@@ -2,248 +2,287 @@
 layout: default
 ---
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-L9ET9WREFZ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-L9ET9WREFZ');
-</script>
-
-<!-- TOPBAR -->
-<div class="topbar">
-  <div class="topbar-left">
-    <a class="brand" href="./">Erik Hogset</a>
-    <span class="brand-sub">Mechanical Engineering • Boston University</span>
-  </div>
-
-  <div class="topbar-right">
-    <a class="toplink" href="projects.html">Projects</a>
-    <a class="toplink" href="coursework.html">Academic Focus</a>
-    <a class="toplink" href="about.html">About</a>
-    <a class="toplink" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-  </div>
-</div>
-
-<hr />
-
-<div class="project-wrapper epic-page">
-
-  <!-- Breadcrumb -->
-  <p class="proj-breadcrumb">
+<main class="project-wrapper epic-page">
+  <nav class="proj-breadcrumb" aria-label="Breadcrumb">
     <a href="about.html">About</a>
-    <span class="dot">•</span>
-    EPIC Lab Assistant
-  </p>
+    <span class="dot" aria-hidden="true">/</span>
+    <span aria-current="page">EPIC Lab Assistant</span>
+  </nav>
 
-  <!-- Header -->
-  <div class="project-header">
+  <header class="project-header">
     <h1>Engineering Product Innovation Center (EPIC)</h1>
     <p class="project-subtitle">
-      Lab Assistant • Boston University
+      Lab Assistant · Boston University
     </p>
 
-    <div class="project-meta">
-      <span class="pill">Prototyping</span>
-      <span class="pill">Manufacturing</span>
-      <span class="pill">CNC Machining</span>
-      <span class="pill">3D Printing</span>
-      <span class="pill">Fabrication</span>
-    </div>
-  </div>
+    <ul class="project-meta" aria-label="Areas of experience">
+      <li class="pill">Prototyping</li>
+      <li class="pill">Manufacturing</li>
+      <li class="pill">CNC machining</li>
+      <li class="pill">3D printing</li>
+      <li class="pill">Fabrication</li>
+    </ul>
+  </header>
 
-  <!-- Cover -->
-  <div class="project-cover">
-    <img src="images/EPIC_shop.jpg" alt="Boston University EPIC lab workspace">
-  </div>
+  <figure class="project-cover">
+    <img
+      src="images/EPIC_shop.jpg"
+      alt="Workspace in Boston University’s Engineering Product Innovation Center"
+      loading="lazy"
+    />
+    <figcaption class="visually-hidden">
+      The EPIC prototyping and fabrication workspace.
+    </figcaption>
+  </figure>
 
-  <!-- Overview -->
-  <div class="card">
-    <h2>Overview</h2>
+  <section class="card epic-section" aria-labelledby="overview-title">
+    <header class="section-header">
+      <h2 id="overview-title">About the role</h2>
+      <p class="muted">
+        Boston University’s Engineering Product Innovation Center is a
+        hands-on prototyping and fabrication environment supporting student
+        design and manufacturing projects. As a Lab Assistant, I help students
+        move from a design concept toward a physical prototype by supporting
+        fabrication workflows, answering process questions, and helping them
+        use equipment safely.
+      </p>
+    </header>
+
     <p class="muted">
-      Boston University’s Engineering Product Innovation Center (EPIC) is a hands-on prototyping
-      and fabrication environment that supports student design, manufacturing, and iterative product
-      development. As a lab assistant, I help students move from concept to physical prototype by
-      supporting fabrication workflows, answering process questions, and helping them use equipment
-      safely and effectively.
+      The role has strengthened my understanding of how design decisions affect
+      manufacturability, setup, iteration, and assembly. It has also given me
+      experience working across a range of tools and processes in a
+      collaborative shop environment. EPIC includes the Automated Design and
+      Manufacturing Laboratory (ADML), which supports advanced automation and
+      manufacturing-system projects.
     </p>
+  </section>
 
-    <p class="muted">
-      The role has strengthened my understanding of how design choices affect manufacturability,
-      setup, iteration speed, and assembly. It has also given me experience working across a wide
-      range of tools and processes in a collaborative shop environment. EPIC also includes the
-      Automated Design and Manufacturing Laboratory (ADML), which supports more advanced automation
-      and manufacturing-system project work.
-    </p>
-  </div>
-
-  <!-- Featured photo row -->
-  <div class="card">
-    <h2>EPIC in Practice</h2>
+  <section class="card epic-section" aria-labelledby="work-title">
+    <header class="section-header">
+      <h2 id="work-title">EPIC in practice</h2>
+    </header>
 
     <div class="epic-feature-grid">
       <figure class="photo">
-        <img src="images/EPIC_candid1.jpg" alt="Erik working in EPIC">
-        <figcaption>Working in the EPIC shop while supporting student fabrication and machining activities.</figcaption>
+        <img
+          src="images/EPIC_candid1.jpg"
+          alt="Erik working in the EPIC shop"
+          loading="lazy"
+        />
+        <figcaption>
+          Supporting student fabrication and machining work in the EPIC shop.
+        </figcaption>
       </figure>
 
       <figure class="photo">
-        <img src="images/EPIC_candid2.png" alt="Erik in EPIC with students">
-        <figcaption>Hands-on support in the lab environment alongside student project work.</figcaption>
+        <img
+          src="images/EPIC_candid2.png"
+          alt="Erik in the EPIC lab with students"
+          loading="lazy"
+        />
+        <figcaption>
+          Hands-on support alongside student project work.
+        </figcaption>
       </figure>
     </div>
-  </div>
+  </section>
 
-  <!-- Responsibilities -->
-  <div class="card">
-    <h2>Responsibilities</h2>
+  <section class="card epic-section" aria-labelledby="responsibilities-title">
+    <header class="section-header">
+      <h2 id="responsibilities-title">Responsibilities</h2>
+    </header>
 
     <ul class="list">
-      <li>Support students during prototyping and fabrication across machining, additive manufacturing, and cutting processes</li>
-      <li>Guide safe setup and operation of fabrication equipment during student project work</li>
-      <li>Troubleshoot issues related to geometry, tooling, print setup, fixturing, and assembly</li>
-      <li>Help students choose appropriate manufacturing processes for their design constraints</li>
-      <li>Maintain a safe, organized, and efficient lab environment while supporting daily operations</li>
+      <li>
+        Support student projects across machining, additive manufacturing, and
+        cutting processes.
+      </li>
+      <li>
+        Help students set up and operate fabrication equipment safely.
+      </li>
+      <li>
+        Troubleshoot geometry, tooling, print setup, fixturing, and assembly
+        issues.
+      </li>
+      <li>
+        Help students choose manufacturing processes that fit their design
+        constraints.
+      </li>
+      <li>
+        Support daily lab operations and help maintain an organized workspace.
+      </li>
     </ul>
-  </div>
+  </section>
 
-  <!-- Capabilities -->
-  <div class="card">
-    <h2>Fabrication Capabilities</h2>
-
-    <p class="muted">
-      Through my work at EPIC, I’ve supported student projects across machining, additive manufacturing,
-      laser-based fabrication, and general shop workflows. The lab environment has given me
-      exposure to both the technical and practical sides of physical product development. A full list of
-      EPIC fabrication equipment can be found on the 
-      <a class="external-link" href="https://www.bu.edu/epic/equipment/" target="_blank" rel="noopener">
-        BU EPIC equipment page →
-      </a>
-    </p>
+  <section class="card epic-section" aria-labelledby="capabilities-title">
+    <header class="section-header">
+      <h2 id="capabilities-title">Fabrication capabilities</h2>
+      <p class="muted">
+        My work at EPIC has involved student projects spanning machining,
+        additive manufacturing, laser-based fabrication, and general shop
+        workflows. For the complete equipment list, see the
+        <a
+          class="external-link"
+          href="https://www.bu.edu/epic/equipment/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          BU EPIC equipment page
+          <span aria-hidden="true">↗</span>
+          <span class="visually-hidden">(opens in a new tab)</span>
+        </a>.
+      </p>
+    </header>
 
     <div class="epic-capability-grid">
-
-      <div class="epic-capability-card">
-        <h3>CNC Machining</h3>
+      <article class="epic-capability-card">
+        <h3>CNC machining</h3>
         <ul class="list">
           <li>CNC milling workflows</li>
           <li>CAM-based part production</li>
           <li>Fixture setup and machining support</li>
           <li>Prototype components in metal and plastic</li>
         </ul>
-      </div>
+      </article>
 
-      <div class="epic-capability-card">
-        <h3>Manual Machining</h3>
+      <article class="epic-capability-card">
+        <h3>Manual machining</h3>
         <ul class="list">
           <li>Bridgeport milling workflows</li>
           <li>Manual lathe operations</li>
           <li>Part modification and refinement</li>
           <li>Hands-on machining support</li>
         </ul>
-      </div>
+      </article>
 
-      <div class="epic-capability-card">
-        <h3>Additive Manufacturing</h3>
+      <article class="epic-capability-card">
+        <h3>Additive manufacturing</h3>
         <ul class="list">
-          <li>FFF / SLA 3D printing</li>
+          <li>FFF and SLA 3D printing</li>
           <li>Print setup and troubleshooting</li>
           <li>Rapid prototype iteration</li>
           <li>Basic post-processing and cleanup</li>
         </ul>
-      </div>
+      </article>
 
-      <div class="epic-capability-card">
-        <h3>2D Fabrication & Forming</h3>
+      <article class="epic-capability-card">
+        <h3>2D fabrication and forming</h3>
         <ul class="list">
           <li>Laser cutting and engraving</li>
           <li>Waterjet 2D cutting</li>
           <li>Sheet metal cutting and forming</li>
           <li>Material preparation and flat-part production</li>
         </ul>
-      </div>
+      </article>
 
-      <div class="epic-capability-card">
-        <h3>Shop Support & Iteration</h3>
+      <article class="epic-capability-card">
+        <h3>Shop support and iteration</h3>
         <ul class="list">
           <li>Fabrication method selection</li>
           <li>Assembly support</li>
           <li>Prototype refinement</li>
           <li>Process-based troubleshooting</li>
         </ul>
-      </div>
+      </article>
 
-      <div class="epic-capability-card">
-        <h3>Automation & Manufacturing Systems</h3>
+      <article class="epic-capability-card">
+        <h3>Automation and manufacturing systems</h3>
         <ul class="list">
           <li>Exposure to ADML workflows</li>
           <li>Automated manufacturing system concepts</li>
           <li>Multi-step fabrication planning</li>
-          <li>Manufacturing cell-based project support</li>
+          <li>Manufacturing-cell project support</li>
         </ul>
-      </div>
-
+      </article>
     </div>
-  </div>
+  </section>
 
-  <!-- Equipment gallery -->
-  <div class="card">
-    <h2>Equipment & Lab Environment</h2>
+  <section class="card epic-section" aria-labelledby="equipment-title">
+    <header class="section-header">
+      <h2 id="equipment-title">Equipment and lab environment</h2>
+    </header>
 
     <div class="photo-grid">
       <figure class="photo">
-        <img src="images/EPIC_CNC_mill.jpg" alt="HAAS VF-2 CNC mill in EPIC">
-        <figcaption>HAAS VF-2 CNC vertical mill used for precision CNC machining of aluminum and plastic components for student design projects.</figcaption>
+        <img
+          src="images/EPIC_CNC_mill.jpg"
+          alt="HAAS VF-2 CNC mill in EPIC"
+          loading="lazy"
+        />
+        <figcaption>
+          HAAS VF-2 CNC vertical mill used for student machining projects in
+          aluminum and plastic.
+        </figcaption>
       </figure>
 
       <figure class="photo">
-        <img src="images/EPIC_mills.jpg" alt="Manual Bridgeport milling machines in EPIC">
-        <figcaption>Manual Bridgeport milling machines used for hands-on machining, part modification, and manual milling workflows.</figcaption>
+        <img
+          src="images/EPIC_mills.jpg"
+          alt="Manual Bridgeport milling machines in EPIC"
+          loading="lazy"
+        />
+        <figcaption>
+          Bridgeport mills for hands-on machining, part modification, and
+          manual milling workflows.
+        </figcaption>
       </figure>
 
       <figure class="photo">
-        <img src="images/EPIC_laser.png" alt="Epilog CO2 laser cutter in EPIC">
-        <figcaption>Epilog CO₂ laser cutter during an engraving operation, used for rapid 2D fabrication in wood, acrylic, and other sheet materials.</figcaption>
+        <img
+          src="images/EPIC_laser.png"
+          alt="Epilog CO₂ laser cutter in EPIC"
+          loading="lazy"
+        />
+        <figcaption>
+          Epilog CO₂ laser cutter used for engraving and 2D fabrication in
+          sheet materials.
+        </figcaption>
       </figure>
 
       <figure class="photo">
-        <img src="images/EPIC_FFF.png" alt="Bambu X1C FFF printers in EPIC">
-        <figcaption>Bambu X1C FFF printers used for fast prototype iteration and small-batch 3D printed parts.</figcaption>
+        <img
+          src="images/EPIC_FFF.png"
+          alt="Bambu X1C FFF printers in EPIC"
+          loading="lazy"
+        />
+        <figcaption>
+          Bambu X1C FFF printers used for prototype iteration and small-batch
+          printed parts.
+        </figcaption>
       </figure>
     </div>
-  </div>
+  </section>
 
-  <!-- Growth -->
-  <div class="card">
-    <h2>How the Role Strengthened My Engineering Perspective</h2>
+  <section class="card epic-section" aria-labelledby="growth-title">
+    <header class="section-header">
+      <h2 id="growth-title">What I’ve learned</h2>
+    </header>
 
     <div class="grid-2">
-      <div>
-        <h3 class="h3">Manufacturing Awareness</h3>
+      <article>
+        <h3 class="h3">Manufacturing awareness</h3>
         <p class="muted">
-          Working in EPIC has strengthened my understanding of design for manufacturing by showing how
-          real fabrication constraints affect part geometry, setup decisions, tolerances, and the speed
-          of iteration. Supporting many different student projects has made me more thoughtful about
-          choosing processes that are both practical and efficient.
+          Working in EPIC has shown me how fabrication constraints affect part
+          geometry, setup, tolerances, and iteration time. Supporting different
+          student projects has made me more thoughtful about selecting
+          processes that are practical as well as technically suitable.
         </p>
-      </div>
+      </article>
 
-      <div>
-        <h3 class="h3">Technical Communication</h3>
+      <article>
+        <h3 class="h3">Technical communication</h3>
         <p class="muted">
-          Helping students who are new to machining or prototyping has reinforced the importance of clear
-          communication, patience, and process-based problem solving. It has also improved my ability to
-          explain manufacturing decisions in a hands-on engineering environment.
+          Helping students who are new to machining and prototyping has
+          strengthened my ability to explain processes clearly, communicate
+          patiently, and approach problems methodically in a hands-on
+          engineering environment.
         </p>
-      </div>
+      </article>
     </div>
-  </div>
+  </section>
 
-  <!-- Footer -->
-  <div class="project-footer">
-    <a class="btn btn-ghost" href="about.html">← Back to About</a>
-  </div>
-
-</div>
+  <nav class="project-footer" aria-label="Page navigation">
+    <a class="btn btn-ghost" href="about.html">Back to About</a>
+  </nav>
+</main>
