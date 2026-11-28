@@ -97,7 +97,7 @@ title: Erik Hogset
           through CNC machining, additive manufacturing, CAD-to-CAM workflows,
           and hands-on prototyping.
         </p>
-        <a class="read-more" href="epic.html">Explore the experience</a>
+        <a class="read-more" href="epic.html">Explore more</a>
       </div>
 
       <a class="feat-image is-photo is-small"
