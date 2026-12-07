@@ -3,6 +3,13 @@ layout: default
 title: Erik Hogset
 ---
 
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NMG3JG3F"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
 <div class="home-page">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-left">
