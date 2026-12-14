@@ -67,7 +67,7 @@ title: Erik Hogset
           <a href="road-sign-system.html">Reactive Road Sign System</a>
         </h3>
         <p class="feat-desc">
-          An in-progress senior design retrofit mechanism that uses controlled
+          Senior design capstone project designing a retrofit mechanism that uses controlled
           rotation and sacrificial breakaway to reduce wind-induced signpost damage.
         </p>
         <a class="read-more" href="road-sign-system.html">Explore the project</a>
