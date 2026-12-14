@@ -100,7 +100,7 @@ title: Erik Hogset
           <a href="epic.html">Engineering Product Innovation Center (EPIC)</a>
         </h3>
         <p class="feat-desc">
-          As a Laboratory Assistant, I support student and faculty projects
+          As a Laboratory Assistant, I supported student and faculty projects
           through CNC machining, additive manufacturing, CAD-to-CAM workflows,
           and hands-on prototyping.
         </p>
