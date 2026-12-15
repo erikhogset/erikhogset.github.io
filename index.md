@@ -30,7 +30,7 @@ title: Erik Hogset
         <h2 class="microlabel">Selected skills</h2>
         <ul class="tag-row" aria-label="Skills">
           <li class="tag">CNC and CAM</li>
-          <li class="tag">SolidWorks and Fusion</li>
+          <li class="tag">SolidWorks and Fusion 360</li>
           <li class="tag">MATLAB and Python</li>
           <li class="tag">Prototyping</li>
         </ul>
