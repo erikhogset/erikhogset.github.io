@@ -1575,8 +1575,8 @@ address {
 }
 
 .ultrasonic-figure img {
-  max-height: 21rem;
-  padding: 0.5rem;
+  max-height: 32rem;
+  padding: 0.25rem;
   object-fit: contain;
 }
 
@@ -1639,8 +1639,8 @@ address {
 .ultrasonic-value {
   margin-bottom: var(--space-1);
   color: var(--color-heading, #252e39);
-  font-size: clamp(1.35rem, 2.3vw, 1.8rem);
-  font-weight: 800;
+  font-size: clamp(1.15rem, 1.8vw, 1.45rem);
+  font-weight: 700;
   line-height: 1.25;
   font-variant-numeric: tabular-nums;
 }
