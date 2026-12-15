@@ -1,0 +1,215 @@
+---
+layout: default
+title: Ultrasonic Measurement System
+---
+
+<div class="project-wrapper fishing-page ultrasonic-page">
+  <nav class="proj-breadcrumb" aria-label="Breadcrumb">
+    <a href="projects.html">Projects</a>
+    <span class="dot" aria-hidden="true">/</span>
+    <span aria-current="page">Instrumentation and testing</span>
+  </nav>
+
+  <header class="project-header">
+    <h1>Ultrasonic Measurement System</h1>
+    <p class="project-subtitle">
+      A non-contact pulse-echo system for measuring the motion and dynamic
+      response of a motor-driven mass-spring oscillator, developed for ME310:
+      Instrumentation.
+    </p>
+
+    <ul class="project-meta" aria-label="Project topics">
+      <li class="pill">ME310</li>
+      <li class="pill">Instrumentation</li>
+      <li class="pill">Ultrasonic sensing</li>
+      <li class="pill">MATLAB</li>
+      <li class="pill">System characterization</li>
+    </ul>
+  </header>
+
+  <section class="card fishing-section" aria-labelledby="system-title">
+    <header class="section-header">
+      <h2 id="system-title">Measurement system</h2>
+      <p class="muted">
+        An air-coupled ultrasonic transducer measured the distance to the
+        oscillating plate without contacting it. A band-pass filter conditioned
+        the signal before data acquisition, while an oscilloscope monitored the
+        filtered and unfiltered signals.
+      </p>
+    </header>
+
+    <div class="ultrasonic-setup-grid">
+      <figure class="ultrasonic-figure">
+        <img
+          src="images/ultrasonic-system-schematic.png"
+          alt="ME310 system schematic showing the ultrasonic transducer above the oscillating mass, spring, Scotch-yoke drive, and motor"
+          loading="lazy"
+        />
+        <figcaption>
+          Team schematic of the mechanical oscillator and non-contact ultrasonic sensor.
+        </figcaption>
+      </figure>
+
+      <div>
+        <h3 class="h3">From echo to displacement</h3>
+        <p class="muted">
+          MATLAB scripts identified each transmitted pulse and its returning
+          echo. The time delay gave the distance to the plate; subtracting the
+          trial mean produced a displacement trace for the moving mass.
+        </p>
+        <ul class="list">
+          <li>Air-coupled pulse-echo ultrasonic transducer</li>
+          <li>Analog band-pass filter and oscilloscope</li>
+          <li>National Instruments DAQ sampled at 125 kHz</li>
+        </ul>
+      </div>
+    </div>
+
+    <figure class="ultrasonic-response-figure">
+      <img
+        src="images/ultrasonic-wiring.png"
+        alt="Measurement signal path connecting the ultrasonic transducer, band-pass filter, oscilloscope, National Instruments DAQ, and computer"
+        loading="lazy"
+      />
+      <figcaption>
+        The transducer’s pulse-echo signal passed through an analog band-pass
+        filter; the oscilloscope monitored the signal while the DAQ recorded it
+        for MATLAB analysis.
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="card fishing-section" aria-labelledby="displacement-title">
+    <header class="section-header">
+      <h2 id="displacement-title">Measured motion</h2>
+      <p class="muted">
+        I converted each pulse-echo time delay into the distance between the
+        sensor and the moving plate. Subtracting the mean distance from each
+        trial produced the zero-centered displacement signal used to calculate
+        amplitude and frequency response.
+      </p>
+    </header>
+
+    <figure class="ultrasonic-displacement-figure">
+      <img
+        src="images/ultrasonic-displacement-traces.png"
+        alt="Six measured ten-second sensor-to-plate position traces at drive frequencies from about 1.0 to 3.7 hertz"
+        loading="lazy"
+      />
+      <figcaption>
+        Measured sensor-to-plate distance over ten seconds at six drive
+        frequencies. The oscillation around each trace’s mean is the
+        displacement used in the response analysis.
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="card fishing-section" aria-labelledby="role-title">
+    <header class="section-header">
+      <h2 id="role-title">My role</h2>
+      <p class="muted">
+        I worked on a four-person team, writing MATLAB scripts for data
+        acquisition and processing. I was also responsible for the project’s
+        full uncertainty analysis.
+      </p>
+    </header>
+
+    <ul class="list">
+      <li>
+        Collected 51 ten-second trials while sweeping motor control settings
+        from 20 to 70 and back down.
+      </li>
+      <li>
+        Processed pulse and echo timing to calculate displacement, then used
+        peak and FFT analysis to estimate oscillation frequency.
+      </li>
+      <li>
+        Mapped motor settings to measured frequency response and compared the
+        results with a second-order system model.
+      </li>
+      <li>
+        Traced uncertainty through the spring-constant regression,
+        displacement measurements, and response calculations.
+      </li>
+    </ul>
+  </section>
+
+  <section class="card fishing-section" aria-labelledby="results-title">
+    <header class="section-header">
+      <h2 id="results-title">System response</h2>
+      <p class="muted">
+        Static loading established the spring stiffness; driven trials showed
+        how the oscillator’s displacement changed with excitation frequency.
+        The measured response peaked near resonance and declined at higher
+        frequencies.
+      </p>
+    </header>
+
+    <div class="ultrasonic-results" aria-label="Key results">
+      <article class="notes-card ultrasonic-result">
+        <h3 class="notes-title">Spring stiffness</h3>
+        <p class="ultrasonic-value">84.62 ± 8.42 N/m</p>
+        <p class="muted">From a linear fit to force-deflection measurements.</p>
+      </article>
+
+      <article class="notes-card ultrasonic-result">
+        <h3 class="notes-title">Resonance frequency</h3>
+        <p class="ultrasonic-value">15.89 ± 0.318 rad/s</p>
+        <p class="muted">Estimated from the measured frequency response.</p>
+      </article>
+
+      <article class="notes-card ultrasonic-result">
+        <h3 class="notes-title">Driven measurements</h3>
+        <p class="ultrasonic-value">51 trials</p>
+        <p class="muted">Ten seconds per trial, sampled at 125 kHz.</p>
+      </article>
+    </div>
+
+    <figure class="ultrasonic-response-figure">
+      <img
+        src="images/ultrasonic-frequency-response.png"
+        alt="Measured and theoretical magnitude ratio versus angular frequency, with the response peaking near 16 radians per second"
+        loading="lazy"
+      />
+      <figcaption>
+        Frequency-response sweep: blue circles show increasing-frequency
+        trials, red crosses show decreasing-frequency trials, and the green
+        curve is the second-order model. The measured magnitude ratio peaked
+        near 4.6 at resonance; error bars show the analyzed measurement
+        uncertainty.
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="card fishing-section" aria-labelledby="limitations-title">
+    <header class="section-header">
+      <h2 id="limitations-title">Measurement challenges</h2>
+    </header>
+
+    <div class="notes-grid">
+      <article class="notes-card">
+        <h3 class="notes-title">Sampling and aliasing</h3>
+        <p class="muted">
+          The transducer’s 200 kHz pulse signal exceeded the DAQ’s 125 kHz
+          sampling rate, introducing aliasing and making pulse timing harder to
+          resolve. Signal smoothing, envelope-based peak detection, and a
+          time-windowed echo search helped identify pulse-echo pairs.
+        </p>
+      </article>
+
+      <article class="notes-card">
+        <h3 class="notes-title">Uncertainty analysis</h3>
+        <p class="muted">
+          I assessed how force-deflection scatter, timing resolution, and
+          displacement processing affected the calculated system properties.
+          This helped distinguish measured trends from the limits of the
+          instrumentation and analysis.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <nav class="project-footer" aria-label="Project navigation">
+    <a class="btn btn-ghost" href="projects.html">Back to projects</a>
+  </nav>
+</div>
