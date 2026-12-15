@@ -1552,7 +1552,157 @@ address {
 }
 
 /* =========================================================
-   12. Sustainable blender page
+   12. Ultrasonic measurement project
+   ========================================================= */
+
+.ultrasonic-setup-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: var(--space-5);
+  align-items: center;
+}
+
+.ultrasonic-figure img,
+.ultrasonic-response-figure img,
+.ultrasonic-wiring-figure img,
+.ultrasonic-motion-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-small);
+  background: #fff;
+}
+
+.ultrasonic-figure img {
+  max-height: 21rem;
+  padding: 0.5rem;
+  object-fit: contain;
+}
+
+.ultrasonic-wiring-figure {
+  width: min(100%, 48rem);
+  margin: var(--space-5) auto 0;
+}
+
+.ultrasonic-wiring-figure img {
+  max-height: 19rem;
+  object-fit: contain;
+}
+
+.ultrasonic-motion-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-5);
+}
+
+.ultrasonic-motion-figure {
+  min-width: 0;
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-small);
+  background: var(--color-surface-muted);
+}
+
+.ultrasonic-motion-figure img {
+  background: #fff;
+}
+
+.ultrasonic-motion-figure figcaption {
+  margin-top: var(--space-2);
+  font-weight: 650;
+  text-align: center;
+}
+
+.ultrasonic-more-trials {
+  margin-top: var(--space-4);
+}
+
+.ultrasonic-more-trials summary {
+  color: var(--color-heading, #252e39);
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.ultrasonic-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+}
+
+.ultrasonic-result {
+  padding: var(--space-4);
+}
+
+.ultrasonic-value {
+  margin-bottom: var(--space-1);
+  color: var(--color-heading, #252e39);
+  font-size: clamp(1.35rem, 2.3vw, 1.8rem);
+  font-weight: 800;
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums;
+}
+
+.ultrasonic-result .muted {
+  margin-bottom: 0;
+  font-size: 0.94rem;
+}
+
+.ultrasonic-response-figure {
+  margin-top: var(--space-5);
+}
+
+.ultrasonic-uncertainty {
+  margin-top: var(--space-5);
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-small);
+  background: var(--color-surface-muted);
+}
+
+.ultrasonic-uncertainty summary {
+  color: var(--color-heading, #252e39);
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.ultrasonic-table-wrap {
+  margin-top: var(--space-3);
+  overflow-x: auto;
+}
+
+.ultrasonic-parameter-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+
+.ultrasonic-parameter-table th,
+.ultrasonic-parameter-table td {
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.ultrasonic-parameter-table thead th {
+  color: var(--color-heading, #252e39);
+}
+
+.ultrasonic-uncertainty-note {
+  margin: var(--space-3) 0 0;
+  font-size: 0.94rem;
+}
+
+.ultrasonic-page .project-header {
+  margin-bottom: var(--space-6);
+}
+
+/* =========================================================
+   13. Sustainable blender page
    ========================================================= */
 
 .blender-page .blender-product-figure,
@@ -2024,6 +2174,19 @@ address {
   }
 
   .roadsign-cover-figure img,
+  .ultrasonic-setup-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ultrasonic-motion-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ultrasonic-figure {
+    width: min(100%, 34rem);
+    margin-inline: auto;
+  }
+
   .design-figure img {
     height: auto;
     max-height: 32rem;
@@ -2105,5 +2268,11 @@ address {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+@media (max-width: 700px) {
+  .ultrasonic-motion-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 }

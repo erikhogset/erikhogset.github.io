@@ -14,8 +14,8 @@ title: Ultrasonic Measurement System
     <h1>Ultrasonic Measurement System</h1>
     <p class="project-subtitle">
       A non-contact pulse-echo system for measuring the motion and dynamic
-      response of a motor-driven mass-spring oscillator, developed for ME310:
-      Instrumentation.
+      response of a damped, second-order mass-spring oscillator, developed for
+      ME310: Instrumentation.
     </p>
 
     <ul class="project-meta" aria-label="Project topics">
@@ -46,7 +46,7 @@ title: Ultrasonic Measurement System
           loading="lazy"
         />
         <figcaption>
-          Team schematic of the mechanical oscillator and non-contact ultrasonic sensor.
+          Team schematic of the oscillator and non-contact ultrasonic sensor.
         </figcaption>
       </figure>
 
@@ -65,7 +65,7 @@ title: Ultrasonic Measurement System
       </div>
     </div>
 
-    <figure class="ultrasonic-response-figure">
+    <figure class="ultrasonic-wiring-figure">
       <img
         src="images/ultrasonic-wiring.png"
         alt="Measurement signal path connecting the ultrasonic transducer, band-pass filter, oscilloscope, National Instruments DAQ, and computer"
@@ -81,27 +81,71 @@ title: Ultrasonic Measurement System
 
   <section class="card fishing-section" aria-labelledby="displacement-title">
     <header class="section-header">
-      <h2 id="displacement-title">Measured motion</h2>
+      <h2 id="displacement-title">Measured displacement</h2>
       <p class="muted">
         I converted each pulse-echo time delay into the distance between the
-        sensor and the moving plate. Subtracting the mean distance from each
-        trial produced the zero-centered displacement signal used to calculate
-        amplitude and frequency response.
+        sensor and moving plate. Subtracting each trial’s mean distance gave a
+        zero-centered displacement signal. These examples show how the measured
+        oscillation changed as the drive frequency increased.
       </p>
     </header>
 
-    <figure class="ultrasonic-displacement-figure">
-      <img
-        src="images/ultrasonic-displacement-traces.png"
-        alt="Six measured ten-second sensor-to-plate position traces at drive frequencies from about 1.0 to 3.7 hertz"
-        loading="lazy"
-      />
-      <figcaption>
-        Measured sensor-to-plate distance over ten seconds at six drive
-        frequencies. The oscillation around each trace’s mean is the
-        displacement used in the response analysis.
-      </figcaption>
-    </figure>
+    <div class="ultrasonic-motion-grid">
+      <figure class="ultrasonic-motion-figure">
+        <img
+          src="images/ultrasonic-trial-03.png"
+          alt="Measured sensor-to-plate distance over ten seconds during trial 3"
+          loading="lazy"
+        />
+        <figcaption>Trial 3 · 1.0019 Hz</figcaption>
+      </figure>
+      <figure class="ultrasonic-motion-figure">
+        <img
+          src="images/ultrasonic-trial-14.png"
+          alt="Measured sensor-to-plate distance over ten seconds during trial 14"
+          loading="lazy"
+        />
+        <figcaption>Trial 14 · 2.5057 Hz</figcaption>
+      </figure>
+      <figure class="ultrasonic-motion-figure">
+        <img
+          src="images/ultrasonic-trial-22.png"
+          alt="Measured sensor-to-plate distance over ten seconds during trial 22"
+          loading="lazy"
+        />
+        <figcaption>Trial 22 · 3.6971 Hz</figcaption>
+      </figure>
+    </div>
+
+    <details class="ultrasonic-more-trials">
+      <summary>View three additional measured trials</summary>
+      <div class="ultrasonic-motion-grid">
+        <figure class="ultrasonic-motion-figure">
+          <img
+            src="images/ultrasonic-trial-06.png"
+            alt="Measured sensor-to-plate distance over ten seconds during trial 6"
+            loading="lazy"
+          />
+          <figcaption>Trial 6 · 1.4973 Hz</figcaption>
+        </figure>
+        <figure class="ultrasonic-motion-figure">
+          <img
+            src="images/ultrasonic-trial-10.png"
+            alt="Measured sensor-to-plate distance over ten seconds during trial 10"
+            loading="lazy"
+          />
+          <figcaption>Trial 10 · 1.9969 Hz</figcaption>
+        </figure>
+        <figure class="ultrasonic-motion-figure">
+          <img
+            src="images/ultrasonic-trial-18.png"
+            alt="Measured sensor-to-plate distance over ten seconds during trial 18"
+            loading="lazy"
+          />
+          <figcaption>Trial 18 · 3.19947 Hz</figcaption>
+        </figure>
+      </div>
+    </details>
   </section>
 
   <section class="card fishing-section" aria-labelledby="role-title">
@@ -138,10 +182,10 @@ title: Ultrasonic Measurement System
     <header class="section-header">
       <h2 id="results-title">System response</h2>
       <p class="muted">
-        Static loading established the spring stiffness; driven trials showed
-        how the oscillator’s displacement changed with excitation frequency.
-        The measured response peaked near resonance and declined at higher
-        frequencies.
+        We modeled the apparatus as a damped second-order system. Static loading
+        and driven trials provided estimates of spring stiffness, natural
+        frequency, damping ratio, and damping coefficient. The measured
+        response peaked near resonance and declined at higher frequencies.
       </p>
     </header>
 
@@ -159,11 +203,79 @@ title: Ultrasonic Measurement System
       </article>
 
       <article class="notes-card ultrasonic-result">
-        <h3 class="notes-title">Driven measurements</h3>
-        <p class="ultrasonic-value">51 trials</p>
-        <p class="muted">Ten seconds per trial, sampled at 125 kHz.</p>
+        <h3 class="notes-title">Damping ratio</h3>
+        <p class="ultrasonic-value">0.10895 ± 0.00131</p>
+        <p class="muted">Estimated from the frequency-response quality factor.</p>
+      </article>
+
+      <article class="notes-card ultrasonic-result">
+        <h3 class="notes-title">Damping coefficient</h3>
+        <p class="ultrasonic-value">1.008 ± 0.052 N·s/m</p>
+        <p class="muted">Estimated from the frequency-response quality factor.</p>
       </article>
     </div>
+
+    <details class="ultrasonic-uncertainty">
+      <summary>View parameter estimates from both methods</summary>
+      <div class="ultrasonic-table-wrap">
+        <table class="ultrasonic-parameter-table">
+          <thead>
+            <tr>
+              <th scope="col">Parameter</th>
+              <th scope="col">Method</th>
+              <th scope="col">Estimate ± uncertainty</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Spring stiffness, k</th>
+              <td>Force–deflection fit</td>
+              <td>84.62 ± 8.42 N/m</td>
+            </tr>
+            <tr>
+              <th scope="row">Natural frequency, ω<sub>n</sub></th>
+              <td>Frequency-response resonance</td>
+              <td>15.89 ± 0.318 rad/s</td>
+            </tr>
+            <tr>
+              <th scope="row">Natural frequency, ω<sub>n</sub></th>
+              <td>Spring stiffness and mass</td>
+              <td>18.29 ± 0.91 rad/s</td>
+            </tr>
+            <tr>
+              <th scope="row">Natural frequency, ω<sub>n</sub></th>
+              <td>Log decrement</td>
+              <td>17.192 ± 1.45 rad/s</td>
+            </tr>
+            <tr>
+              <th scope="row">Damping ratio, ζ</th>
+              <td>Frequency-response quality factor</td>
+              <td>0.10895 ± 0.00131</td>
+            </tr>
+            <tr>
+              <th scope="row">Damping ratio, ζ</th>
+              <td>Log decrement</td>
+              <td>0.02208 ± 0.00321</td>
+            </tr>
+            <tr>
+              <th scope="row">Damping coefficient, c</th>
+              <td>Frequency-response quality factor</td>
+              <td>1.008 ± 0.052 N·s/m</td>
+            </tr>
+            <tr>
+              <th scope="row">Damping coefficient, c</th>
+              <td>Log decrement</td>
+              <td>0.204 ± 0.031 N·s/m</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted ultrasonic-uncertainty-note">
+        The damping estimates differed between the frequency-response and
+        free-decay methods. The report discusses sensitivity to peak selection,
+        noise, and the ultrasonic signal’s sampling limitations.
+      </p>
+    </details>
 
     <figure class="ultrasonic-response-figure">
       <img
